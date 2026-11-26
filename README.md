@@ -28,4 +28,4 @@ Tautan memakai versi tag `tugas-1`. Uji tiap tautan setelah Release terbit.
 | `kamus-data.md` | Penjelasan kolom sampel |
 | `scripts/` | Skrip pengambilan data PIHPS dan pembuat dasbor |
 | `dashboard/` | Dasbor satu berkas HTML, dibuka di browser |
-| `DRAFT AWAL.md` | Instruksi untuk AI |
+| `CLAUDE.md` | Instruksi untuk AI |
