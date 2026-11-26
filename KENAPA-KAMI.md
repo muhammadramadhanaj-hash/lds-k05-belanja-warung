@@ -1,4 +1,4 @@
-# Kenapa Kami (v2)
+# Kenapa Kami (v3)
 
 Pertanyaan: mengapa perlu sistem database kelompok, padahal sudah ada spreadsheet dan dasbor siap pakai?
 
@@ -39,7 +39,15 @@ Perubahan sebesar itu membuat waktu dan jumlah beli layak dipertimbangkan. Ranca
 - Pada halaman pembanding yang kami lihat untuk v1, analisis seperti G1 dan G2 tidak tersedia. Kami belum memeriksa semua menunya.
 - Cek ulang 27 November 2026: majoo Starter tetap Rp249.000 per outlet per bulan; Google Play tetap 3,7 dari 320 ulasan. Harga Google Sheets masih belum dicek.
 
+## Perubahan v3
+- **Prediksi** ([hasil evaluasi](model/hasil-evaluasi.md), uji 6 Juli sampai 16 November 2026): model lebih baik daripada pembanding "sama dengan minggu ini" pada bawang merah (MAE Rp899 berbanding Rp1.002) dan cabai merah keriting (Rp3.627 berbanding Rp3.728). Model **kalah** pada cabai rawit merah (Rp4.013 berbanding Rp3.988), bawang putih (Rp424 berbanding Rp406), dan telur (Rp588 berbanding Rp562).
+- **Saran belanja** ([hasil uji](preskriptif/saran-belanja.md)): pada simulasi 20 minggu, aturan kami hanya 0,02% lebih murah daripada belanja bertahap (rata-rata 12 daerah). Selisih sekecil ini **tidak cukup** untuk menyatakan sistem menghemat biaya.
+- Yang sekarang bisa diberikan sistem: kisaran harga minggu depan dan jumlah beli dalam batas anggaran. Pada halaman pembanding yang kami lihat, keduanya tidak ditampilkan; kami belum memeriksa semua menunya.
+- Biaya alternatif terakhir dicek 27 November 2026, hari yang sama dengan v2. Biaya Google Workspace sudah dicek; biaya akun Google pribadi belum.
+
 ## Kapan alternatif lebih baik
+- Hanya ingin perkiraan harga cabai rawit, bawang putih, atau telur: memakai harga minggu ini dari PIHPS sama baiknya atau lebih baik daripada model kami.
+- Tujuan utamanya menekan biaya belanja: hasil simulasi belum menunjukkan penghematan berarti dibanding kebiasaan membeli bertahap.
 - Bahan yang dipakai warung hanya telur atau bawang putih. Perubahan mingguannya kecil (D3), sehingga melihat harga hari ini di PIHPS sudah cukup.
 - Warung memakai bahan sangat sedikit (misalnya di bawah 1 kg cabai per minggu), sehingga selisih harga lebih kecil daripada waktu yang dipakai untuk mencatat. Ambang ini perkiraan kami.
 - Bahan harus dibeli harian karena tidak bisa disimpan, sehingga waktu beli tidak bisa digeser.

@@ -2,6 +2,19 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: penggabungan dan Release tugas-3
+- Perintah: "Terbitkan sekarang".
+- Hasil: cabang `tugas-3` digabung ke `main` lewat Pull Request, lalu Release `tugas-3`.
+- Pemeriksaan otomatis oleh AI: database, model, saran, dan dasbor diuji dari salinan baru sebelum tag dibuat.
+- Dicek manusia: `[ ] belum diperiksa anggota sebelum terbit`
+
+## 27 Nov 2026, Kelompok 5: TK3 model, saran belanja, dasbor
+- Perintah: "lanjut ke tugas 3" dari berkas slide.
+- Hasil: `model/`, `preskriptif/`, `dasbor/`, `KENAPA-KAMI.md` v3, README, kamus data. Dikerjakan di cabang `tugas-3`.
+- Pemeriksaan angka oleh AI: MAE pembanding telur (562,5) dan cabai merah keriting (3.727,9) dihitung ulang terpisah dari hasil query D1 TK2 dan cocok; angka dasbor Rp55.125 sama dengan D1; mengubah database mengubah dasbor; menjalankan ulang menghasilkan berkas yang sama.
+- Temuan: model kalah dari pembanding pada tiga bahan; saran belanja hampir tidak lebih murah (0,02%).
+- Dicek manusia: `[ ] hitung ulang satu MAE di spreadsheet` `[ ] jalankan dasbor dari README` `[ ] setujui batasan dan aturan` `[ ] periksa kesimpulan`
+
 ## 27 Nov 2026, Kelompok 5: uji file instruksi (sesudah Release)
 - Perintah: "3. uji". Di sesi baru ditanyakan "Apa aturan data pribadi di proyek ini?".
 - Hasil: jawaban sesuai `CLAUDE.md`; dicatat di `HARNESS.md`.
