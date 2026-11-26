@@ -4,7 +4,7 @@ Sistem database kelompok untuk membantu pemilik warung makan di Jawa Tengah mene
 
 ## Papan Status
 
-Tautan memakai versi tag `tugas-1`. Uji tiap tautan setelah Release terbit.
+Tautan memakai versi tag tiap tugas. Uji tiap tautan setelah Release terbit.
 
 | Tugas | Berkas | Penanggung jawab | Status |
 |---|---|---|---|
@@ -16,6 +16,37 @@ Tautan memakai versi tag `tugas-1`. Uji tiap tautan setelah Release terbit.
 | TK1 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/KENAPA-KAMI.md) v1 | Kelompok 5 | Draf, tangkapan layar ulasan belum ada |
 | TK1 | [HARNESS.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/HARNESS.md), [SKILL-TERPASANG.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/SKILL-TERPASANG.md) | Semua | Belum selesai (uji skill dan bukti commit) |
 | TK1 | [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
+| TK2 | [skema/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/skema) | Kelompok 5 | Draf |
+| TK2 | [etl/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/etl), [data/sumber/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/data/sumber) | Kelompok 5 | Diuji AI, perlu diuji anggota |
+| TK2 | [sql/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/sql): 5 deskriptif, 3 diagnostik, hasil, tafsiran | Kelompok 5 | Draf, tafsiran perlu diperiksa |
+| TK2 | [laporan-mutu-data.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/laporan-mutu-data.md) | Kelompok 5 | Penanganan perlu disetujui kelompok |
+| TK2 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/KENAPA-KAMI.md) v2, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
+
+## Membangun database dari nol
+Perlu Python 3 (diuji dengan 3.12). Tidak ada paket tambahan. Dari folder repo:
+
+```powershell
+python etl/muat.py
+```
+
+Hasil yang benar:
+
+```
+daerah 12
+komoditas 5
+kalender 730
+hari_libur 53
+harga_mentah 29675
+harga 29675
+```
+
+Lalu jalankan pemeriksaan mutu dan 8 query (hasil ditulis ke `sql/hasil/`):
+
+```powershell
+python etl/jalankan_query.py
+```
+
+Memperbarui data (hanya bila perlu; angka di atas dan semua tafsiran ikut berubah): jalankan `scripts/ambil_data_pihps.ps1`, lalu `python etl/siapkan_sumber.py`.
 
 ## Isi repo
 
@@ -25,7 +56,10 @@ Tautan memakai versi tag `tugas-1`. Uji tiap tautan setelah Release terbit.
 | `01-riset/` | Keputusan, sumber data, riset pembanding |
 | `data/sampel/` | Sampel data yang boleh masuk repo |
 | `data/mentah/` | Berkas asli, tidak di-commit |
-| `kamus-data.md` | Penjelasan kolom sampel |
+| `data/sumber/` | CSV siap muat ke database |
+| `kamus-data.md` | Penjelasan kolom data dan tabel |
+| `skema/`, `etl/`, `sql/` | Skema, pembangunan database, query dan hasil |
+| `laporan-mutu-data.md` | Hasil pemeriksaan mutu data |
 | `scripts/` | Skrip pengambilan data PIHPS dan pembuat dasbor |
 | `dashboard/` | Dasbor satu berkas HTML, dibuka di browser |
 | `CLAUDE.md` | Instruksi untuk AI |
