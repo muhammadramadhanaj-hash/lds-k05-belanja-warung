@@ -22,6 +22,36 @@ Tautan memakai versi tag tiap tugas. Uji tiap tautan setelah Release terbit.
 | TK2 | [laporan-mutu-data.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/laporan-mutu-data.md) | Kelompok 5 | Penanganan perlu disetujui kelompok |
 | TK2 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/KENAPA-KAMI.md) v2, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
 
+| TK3 | [model/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/model), [hasil evaluasi](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/model/hasil-evaluasi.md) | Kelompok 5 | Draf; satu angka MAE perlu dicek anggota |
+| TK3 | [preskriptif/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/preskriptif) | Kelompok 5 | Draf; batasan masih asumsi simulasi |
+| TK3 | [dasbor/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/dasbor) | Kelompok 5 | Versi pertama, dijalankan lokal |
+| TK3 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/KENAPA-KAMI.md) v3, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
+
+## Menjalankan dasbor
+Perlu Python 3 dan `numpy`. Dari folder repo:
+
+```powershell
+pip install numpy
+```
+
+```powershell
+python etl/muat.py
+```
+
+```powershell
+python model/latih.py
+```
+
+```powershell
+python preskriptif/saran_belanja.py
+```
+
+```powershell
+python dasbor/app.py
+```
+
+Buka http://127.0.0.1:8501. Tekan Ctrl+C untuk berhenti. Dasbor membaca `harga.sqlite` setiap halaman dimuat dan hanya bisa dibuka dari komputer yang menjalankannya.
+
 ## Membangun database dari nol
 Perlu Python 3 (diuji dengan 3.12). Tidak ada paket tambahan. Dari folder repo:
 
@@ -61,5 +91,8 @@ Memperbarui data (hanya bila perlu; angka di atas dan semua tafsiran ikut beruba
 | `skema/`, `etl/`, `sql/` | Skema, pembangunan database, query dan hasil |
 | `laporan-mutu-data.md` | Hasil pemeriksaan mutu data |
 | `scripts/` | Skrip pengambilan data PIHPS dan pembuat dasbor |
-| `dashboard/` | Dasbor satu berkas HTML, dibuka di browser |
+| `model/` | Skrip prediksi dan hasil evaluasi |
+| `preskriptif/` | Saran belanja |
+| `dasbor/` | Dasbor TK3 yang membaca database |
+| `dashboard/` | Dasbor awal satu berkas HTML (data tertanam) |
 | `CLAUDE.md` | Instruksi untuk AI |
