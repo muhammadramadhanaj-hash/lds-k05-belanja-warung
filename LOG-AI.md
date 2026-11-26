@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: pasang dan uji skill (sesudah Release)
+- Perintah: unduh skill resmi xlsx dan pdf (disetujui pengguna).
+- Hasil: `.claude/skills/xlsx`, `.claude/skills/pdf`, `01-riset/uji-skill/`, `SKILL-TERPASANG.md`.
+- Pemeriksaan otomatis oleh AI: uji pdf tanpa beda terukur (25/25 nilai pada keduanya); xlsx belum diuji.
+- Dicek manusia: `[ ] baca SKILL.md dan skrip` `[ ] jalankan ulang uji`
+
 ## 27 Nov 2026, Kelompok 5: penggabungan dan Release tugas-2
 - Perintah: "Terbitkan sekarang".
 - Hasil: cabang `tugas-2` digabung ke `main` lewat Pull Request, lalu Release `tugas-2`.
