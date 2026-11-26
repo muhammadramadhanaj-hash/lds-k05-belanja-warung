@@ -1,4 +1,4 @@
-# CLAUDE.md
+# DRAFT AWAL.md
 
 ## Tujuan proyek
 Sistem database dan dasbor harga bahan pangan untuk 12 kabupaten/kota Jawa Tengah yang tersedia di PIHPS, untuk membantu pemilik warung makan menentukan jumlah cabai rawit merah, cabai merah keriting, bawang merah, bawang putih, dan telur ayam yang dibeli tiap minggu.
