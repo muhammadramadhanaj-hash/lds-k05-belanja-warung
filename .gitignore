@@ -1,0 +1,14 @@
+# Rahasia dan data mentah
+.env
+data/mentah/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Keluaran uji skill
+output/
+data-detective-output/

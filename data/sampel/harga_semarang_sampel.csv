@@ -1,0 +1,316 @@
+tanggal,kode_komoditas,nama_komoditas,harga,satuan,kota
+2026-09-01,com_10,Telur Ayam Ras Segar,26000,kg,Kota Semarang
+2026-09-01,com_11,Bawang Merah Ukuran Sedang,26750,kg,Kota Semarang
+2026-09-01,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-01,com_14,Cabai Merah Keriting,31000,kg,Kota Semarang
+2026-09-01,com_16,Cabai Rawit Merah,59000,kg,Kota Semarang
+2026-09-02,com_10,Telur Ayam Ras Segar,26000,kg,Kota Semarang
+2026-09-02,com_11,Bawang Merah Ukuran Sedang,26500,kg,Kota Semarang
+2026-09-02,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-02,com_14,Cabai Merah Keriting,32250,kg,Kota Semarang
+2026-09-02,com_16,Cabai Rawit Merah,60750,kg,Kota Semarang
+2026-09-03,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-09-03,com_11,Bawang Merah Ukuran Sedang,26500,kg,Kota Semarang
+2026-09-03,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-03,com_14,Cabai Merah Keriting,32750,kg,Kota Semarang
+2026-09-03,com_16,Cabai Rawit Merah,61250,kg,Kota Semarang
+2026-09-04,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-09-04,com_11,Bawang Merah Ukuran Sedang,26500,kg,Kota Semarang
+2026-09-04,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-04,com_14,Cabai Merah Keriting,33500,kg,Kota Semarang
+2026-09-04,com_16,Cabai Rawit Merah,63500,kg,Kota Semarang
+2026-09-07,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-09-07,com_11,Bawang Merah Ukuran Sedang,27000,kg,Kota Semarang
+2026-09-07,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-07,com_14,Cabai Merah Keriting,44500,kg,Kota Semarang
+2026-09-07,com_16,Cabai Rawit Merah,64750,kg,Kota Semarang
+2026-09-08,com_10,Telur Ayam Ras Segar,26150,kg,Kota Semarang
+2026-09-08,com_11,Bawang Merah Ukuran Sedang,27000,kg,Kota Semarang
+2026-09-08,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-08,com_14,Cabai Merah Keriting,44500,kg,Kota Semarang
+2026-09-08,com_16,Cabai Rawit Merah,65500,kg,Kota Semarang
+2026-09-09,com_10,Telur Ayam Ras Segar,26150,kg,Kota Semarang
+2026-09-09,com_11,Bawang Merah Ukuran Sedang,26750,kg,Kota Semarang
+2026-09-09,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-09,com_14,Cabai Merah Keriting,47500,kg,Kota Semarang
+2026-09-09,com_16,Cabai Rawit Merah,66250,kg,Kota Semarang
+2026-09-10,com_10,Telur Ayam Ras Segar,26150,kg,Kota Semarang
+2026-09-10,com_11,Bawang Merah Ukuran Sedang,26500,kg,Kota Semarang
+2026-09-10,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-09-10,com_14,Cabai Merah Keriting,48000,kg,Kota Semarang
+2026-09-10,com_16,Cabai Rawit Merah,65000,kg,Kota Semarang
+2026-09-11,com_10,Telur Ayam Ras Segar,26150,kg,Kota Semarang
+2026-09-11,com_11,Bawang Merah Ukuran Sedang,26250,kg,Kota Semarang
+2026-09-11,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-09-11,com_14,Cabai Merah Keriting,44750,kg,Kota Semarang
+2026-09-11,com_16,Cabai Rawit Merah,63000,kg,Kota Semarang
+2026-09-14,com_10,Telur Ayam Ras Segar,26900,kg,Kota Semarang
+2026-09-14,com_11,Bawang Merah Ukuran Sedang,26500,kg,Kota Semarang
+2026-09-14,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-09-14,com_14,Cabai Merah Keriting,45500,kg,Kota Semarang
+2026-09-14,com_16,Cabai Rawit Merah,64250,kg,Kota Semarang
+2026-09-15,com_10,Telur Ayam Ras Segar,26900,kg,Kota Semarang
+2026-09-15,com_11,Bawang Merah Ukuran Sedang,26250,kg,Kota Semarang
+2026-09-15,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-09-15,com_14,Cabai Merah Keriting,46500,kg,Kota Semarang
+2026-09-15,com_16,Cabai Rawit Merah,64250,kg,Kota Semarang
+2026-09-16,com_10,Telur Ayam Ras Segar,26900,kg,Kota Semarang
+2026-09-16,com_11,Bawang Merah Ukuran Sedang,26750,kg,Kota Semarang
+2026-09-16,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-16,com_14,Cabai Merah Keriting,46750,kg,Kota Semarang
+2026-09-16,com_16,Cabai Rawit Merah,65000,kg,Kota Semarang
+2026-09-17,com_10,Telur Ayam Ras Segar,26900,kg,Kota Semarang
+2026-09-17,com_11,Bawang Merah Ukuran Sedang,26750,kg,Kota Semarang
+2026-09-17,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-17,com_14,Cabai Merah Keriting,47000,kg,Kota Semarang
+2026-09-17,com_16,Cabai Rawit Merah,65250,kg,Kota Semarang
+2026-09-18,com_10,Telur Ayam Ras Segar,26900,kg,Kota Semarang
+2026-09-18,com_11,Bawang Merah Ukuran Sedang,28750,kg,Kota Semarang
+2026-09-18,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-18,com_14,Cabai Merah Keriting,47000,kg,Kota Semarang
+2026-09-18,com_16,Cabai Rawit Merah,66500,kg,Kota Semarang
+2026-09-21,com_10,Telur Ayam Ras Segar,26650,kg,Kota Semarang
+2026-09-21,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-09-21,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-09-21,com_14,Cabai Merah Keriting,46500,kg,Kota Semarang
+2026-09-21,com_16,Cabai Rawit Merah,67250,kg,Kota Semarang
+2026-09-22,com_10,Telur Ayam Ras Segar,26650,kg,Kota Semarang
+2026-09-22,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-09-22,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-09-22,com_14,Cabai Merah Keriting,47500,kg,Kota Semarang
+2026-09-22,com_16,Cabai Rawit Merah,68500,kg,Kota Semarang
+2026-09-23,com_10,Telur Ayam Ras Segar,26650,kg,Kota Semarang
+2026-09-23,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-09-23,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-09-23,com_14,Cabai Merah Keriting,47500,kg,Kota Semarang
+2026-09-23,com_16,Cabai Rawit Merah,69000,kg,Kota Semarang
+2026-09-24,com_10,Telur Ayam Ras Segar,26150,kg,Kota Semarang
+2026-09-24,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-09-24,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-24,com_14,Cabai Merah Keriting,48750,kg,Kota Semarang
+2026-09-24,com_16,Cabai Rawit Merah,68750,kg,Kota Semarang
+2026-09-25,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-09-25,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-09-25,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-25,com_14,Cabai Merah Keriting,48750,kg,Kota Semarang
+2026-09-25,com_16,Cabai Rawit Merah,69250,kg,Kota Semarang
+2026-09-28,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-09-28,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-09-28,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-28,com_14,Cabai Merah Keriting,50000,kg,Kota Semarang
+2026-09-28,com_16,Cabai Rawit Merah,71000,kg,Kota Semarang
+2026-09-29,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-09-29,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-09-29,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-29,com_14,Cabai Merah Keriting,50250,kg,Kota Semarang
+2026-09-29,com_16,Cabai Rawit Merah,73800,kg,Kota Semarang
+2026-09-30,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-09-30,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-09-30,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-09-30,com_14,Cabai Merah Keriting,52000,kg,Kota Semarang
+2026-09-30,com_16,Cabai Rawit Merah,73500,kg,Kota Semarang
+2026-10-01,com_10,Telur Ayam Ras Segar,25900,kg,Kota Semarang
+2026-10-01,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-01,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-01,com_14,Cabai Merah Keriting,53000,kg,Kota Semarang
+2026-10-01,com_16,Cabai Rawit Merah,73750,kg,Kota Semarang
+2026-10-02,com_10,Telur Ayam Ras Segar,25500,kg,Kota Semarang
+2026-10-02,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-02,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-02,com_14,Cabai Merah Keriting,54250,kg,Kota Semarang
+2026-10-02,com_16,Cabai Rawit Merah,76250,kg,Kota Semarang
+2026-10-05,com_10,Telur Ayam Ras Segar,25400,kg,Kota Semarang
+2026-10-05,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-05,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-05,com_14,Cabai Merah Keriting,63250,kg,Kota Semarang
+2026-10-05,com_16,Cabai Rawit Merah,76250,kg,Kota Semarang
+2026-10-06,com_10,Telur Ayam Ras Segar,25400,kg,Kota Semarang
+2026-10-06,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-06,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-06,com_14,Cabai Merah Keriting,67500,kg,Kota Semarang
+2026-10-06,com_16,Cabai Rawit Merah,73500,kg,Kota Semarang
+2026-10-07,com_10,Telur Ayam Ras Segar,25150,kg,Kota Semarang
+2026-10-07,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-07,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-07,com_14,Cabai Merah Keriting,66250,kg,Kota Semarang
+2026-10-07,com_16,Cabai Rawit Merah,75000,kg,Kota Semarang
+2026-10-08,com_10,Telur Ayam Ras Segar,25150,kg,Kota Semarang
+2026-10-08,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-08,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-08,com_14,Cabai Merah Keriting,68750,kg,Kota Semarang
+2026-10-08,com_16,Cabai Rawit Merah,74750,kg,Kota Semarang
+2026-10-09,com_10,Telur Ayam Ras Segar,25500,kg,Kota Semarang
+2026-10-09,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-09,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-09,com_14,Cabai Merah Keriting,68250,kg,Kota Semarang
+2026-10-09,com_16,Cabai Rawit Merah,74250,kg,Kota Semarang
+2026-10-12,com_10,Telur Ayam Ras Segar,25500,kg,Kota Semarang
+2026-10-12,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-12,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-12,com_14,Cabai Merah Keriting,67000,kg,Kota Semarang
+2026-10-12,com_16,Cabai Rawit Merah,71250,kg,Kota Semarang
+2026-10-13,com_10,Telur Ayam Ras Segar,25500,kg,Kota Semarang
+2026-10-13,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-13,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-13,com_14,Cabai Merah Keriting,64500,kg,Kota Semarang
+2026-10-13,com_16,Cabai Rawit Merah,66750,kg,Kota Semarang
+2026-10-14,com_10,Telur Ayam Ras Segar,25500,kg,Kota Semarang
+2026-10-14,com_11,Bawang Merah Ukuran Sedang,29000,kg,Kota Semarang
+2026-10-14,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-14,com_14,Cabai Merah Keriting,62750,kg,Kota Semarang
+2026-10-14,com_16,Cabai Rawit Merah,64000,kg,Kota Semarang
+2026-10-15,com_10,Telur Ayam Ras Segar,25400,kg,Kota Semarang
+2026-10-15,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-15,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-15,com_14,Cabai Merah Keriting,62750,kg,Kota Semarang
+2026-10-15,com_16,Cabai Rawit Merah,62250,kg,Kota Semarang
+2026-10-16,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-10-16,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-16,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-16,com_14,Cabai Merah Keriting,62000,kg,Kota Semarang
+2026-10-16,com_16,Cabai Rawit Merah,58750,kg,Kota Semarang
+2026-10-19,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-10-19,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-19,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-19,com_14,Cabai Merah Keriting,60750,kg,Kota Semarang
+2026-10-19,com_16,Cabai Rawit Merah,67250,kg,Kota Semarang
+2026-10-20,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-10-20,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-20,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-20,com_14,Cabai Merah Keriting,63250,kg,Kota Semarang
+2026-10-20,com_16,Cabai Rawit Merah,68500,kg,Kota Semarang
+2026-10-21,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-10-21,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-21,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-21,com_14,Cabai Merah Keriting,62000,kg,Kota Semarang
+2026-10-21,com_16,Cabai Rawit Merah,68750,kg,Kota Semarang
+2026-10-22,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-10-22,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-22,com_12,Bawang Putih Ukuran Sedang,36750,kg,Kota Semarang
+2026-10-22,com_14,Cabai Merah Keriting,61250,kg,Kota Semarang
+2026-10-22,com_16,Cabai Rawit Merah,68500,kg,Kota Semarang
+2026-10-23,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-10-23,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-23,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-10-23,com_14,Cabai Merah Keriting,62500,kg,Kota Semarang
+2026-10-23,com_16,Cabai Rawit Merah,69000,kg,Kota Semarang
+2026-10-26,com_10,Telur Ayam Ras Segar,24500,kg,Kota Semarang
+2026-10-26,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-26,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-10-26,com_14,Cabai Merah Keriting,57500,kg,Kota Semarang
+2026-10-26,com_16,Cabai Rawit Merah,65500,kg,Kota Semarang
+2026-10-27,com_10,Telur Ayam Ras Segar,24500,kg,Kota Semarang
+2026-10-27,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-27,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-10-27,com_14,Cabai Merah Keriting,56250,kg,Kota Semarang
+2026-10-27,com_16,Cabai Rawit Merah,64750,kg,Kota Semarang
+2026-10-28,com_10,Telur Ayam Ras Segar,24500,kg,Kota Semarang
+2026-10-28,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-28,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-10-28,com_14,Cabai Merah Keriting,56750,kg,Kota Semarang
+2026-10-28,com_16,Cabai Rawit Merah,63250,kg,Kota Semarang
+2026-10-29,com_10,Telur Ayam Ras Segar,24500,kg,Kota Semarang
+2026-10-29,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-29,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-10-29,com_14,Cabai Merah Keriting,55000,kg,Kota Semarang
+2026-10-29,com_16,Cabai Rawit Merah,58750,kg,Kota Semarang
+2026-10-30,com_10,Telur Ayam Ras Segar,24500,kg,Kota Semarang
+2026-10-30,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-10-30,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-10-30,com_14,Cabai Merah Keriting,57500,kg,Kota Semarang
+2026-10-30,com_16,Cabai Rawit Merah,56000,kg,Kota Semarang
+2026-11-02,com_10,Telur Ayam Ras Segar,24500,kg,Kota Semarang
+2026-11-02,com_11,Bawang Merah Ukuran Sedang,29500,kg,Kota Semarang
+2026-11-02,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-02,com_14,Cabai Merah Keriting,60000,kg,Kota Semarang
+2026-11-02,com_16,Cabai Rawit Merah,59500,kg,Kota Semarang
+2026-11-03,com_10,Telur Ayam Ras Segar,24500,kg,Kota Semarang
+2026-11-03,com_11,Bawang Merah Ukuran Sedang,29500,kg,Kota Semarang
+2026-11-03,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-03,com_14,Cabai Merah Keriting,68750,kg,Kota Semarang
+2026-11-03,com_16,Cabai Rawit Merah,65000,kg,Kota Semarang
+2026-11-04,com_10,Telur Ayam Ras Segar,25000,kg,Kota Semarang
+2026-11-04,com_11,Bawang Merah Ukuran Sedang,29250,kg,Kota Semarang
+2026-11-04,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-04,com_14,Cabai Merah Keriting,67500,kg,Kota Semarang
+2026-11-04,com_16,Cabai Rawit Merah,63500,kg,Kota Semarang
+2026-11-05,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-11-05,com_11,Bawang Merah Ukuran Sedang,29750,kg,Kota Semarang
+2026-11-05,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-05,com_14,Cabai Merah Keriting,67000,kg,Kota Semarang
+2026-11-05,com_16,Cabai Rawit Merah,62500,kg,Kota Semarang
+2026-11-06,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-11-06,com_11,Bawang Merah Ukuran Sedang,29750,kg,Kota Semarang
+2026-11-06,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-06,com_14,Cabai Merah Keriting,69500,kg,Kota Semarang
+2026-11-06,com_16,Cabai Rawit Merah,63750,kg,Kota Semarang
+2026-11-09,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-11-09,com_11,Bawang Merah Ukuran Sedang,29750,kg,Kota Semarang
+2026-11-09,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-09,com_14,Cabai Merah Keriting,60000,kg,Kota Semarang
+2026-11-09,com_16,Cabai Rawit Merah,62500,kg,Kota Semarang
+2026-11-10,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-11-10,com_11,Bawang Merah Ukuran Sedang,29750,kg,Kota Semarang
+2026-11-10,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-10,com_14,Cabai Merah Keriting,57500,kg,Kota Semarang
+2026-11-10,com_16,Cabai Rawit Merah,62500,kg,Kota Semarang
+2026-11-11,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-11-11,com_11,Bawang Merah Ukuran Sedang,30250,kg,Kota Semarang
+2026-11-11,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-11,com_14,Cabai Merah Keriting,55750,kg,Kota Semarang
+2026-11-11,com_16,Cabai Rawit Merah,63000,kg,Kota Semarang
+2026-11-12,com_10,Telur Ayam Ras Segar,25250,kg,Kota Semarang
+2026-11-12,com_11,Bawang Merah Ukuran Sedang,31000,kg,Kota Semarang
+2026-11-12,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-12,com_14,Cabai Merah Keriting,54000,kg,Kota Semarang
+2026-11-12,com_16,Cabai Rawit Merah,63000,kg,Kota Semarang
+2026-11-13,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-11-13,com_11,Bawang Merah Ukuran Sedang,31000,kg,Kota Semarang
+2026-11-13,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-13,com_14,Cabai Merah Keriting,54500,kg,Kota Semarang
+2026-11-13,com_16,Cabai Rawit Merah,62500,kg,Kota Semarang
+2026-11-16,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-11-16,com_11,Bawang Merah Ukuran Sedang,31000,kg,Kota Semarang
+2026-11-16,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-16,com_14,Cabai Merah Keriting,53250,kg,Kota Semarang
+2026-11-16,com_16,Cabai Rawit Merah,66250,kg,Kota Semarang
+2026-11-17,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-11-17,com_11,Bawang Merah Ukuran Sedang,32250,kg,Kota Semarang
+2026-11-17,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-17,com_14,Cabai Merah Keriting,54250,kg,Kota Semarang
+2026-11-17,com_16,Cabai Rawit Merah,65000,kg,Kota Semarang
+2026-11-18,com_10,Telur Ayam Ras Segar,25150,kg,Kota Semarang
+2026-11-18,com_11,Bawang Merah Ukuran Sedang,32250,kg,Kota Semarang
+2026-11-18,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-18,com_14,Cabai Merah Keriting,56750,kg,Kota Semarang
+2026-11-18,com_16,Cabai Rawit Merah,67000,kg,Kota Semarang
+2026-11-19,com_10,Telur Ayam Ras Segar,25150,kg,Kota Semarang
+2026-11-19,com_11,Bawang Merah Ukuran Sedang,32250,kg,Kota Semarang
+2026-11-19,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-19,com_14,Cabai Merah Keriting,56250,kg,Kota Semarang
+2026-11-19,com_16,Cabai Rawit Merah,65750,kg,Kota Semarang
+2026-11-20,com_10,Telur Ayam Ras Segar,25150,kg,Kota Semarang
+2026-11-20,com_11,Bawang Merah Ukuran Sedang,32250,kg,Kota Semarang
+2026-11-20,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-20,com_14,Cabai Merah Keriting,56250,kg,Kota Semarang
+2026-11-20,com_16,Cabai Rawit Merah,63250,kg,Kota Semarang
+2026-11-23,com_10,Telur Ayam Ras Segar,25000,kg,Kota Semarang
+2026-11-23,com_11,Bawang Merah Ukuran Sedang,32000,kg,Kota Semarang
+2026-11-23,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-23,com_14,Cabai Merah Keriting,55750,kg,Kota Semarang
+2026-11-23,com_16,Cabai Rawit Merah,61750,kg,Kota Semarang
+2026-11-24,com_10,Telur Ayam Ras Segar,25000,kg,Kota Semarang
+2026-11-24,com_11,Bawang Merah Ukuran Sedang,32000,kg,Kota Semarang
+2026-11-24,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-24,com_14,Cabai Merah Keriting,54750,kg,Kota Semarang
+2026-11-24,com_16,Cabai Rawit Merah,59750,kg,Kota Semarang
+2026-11-25,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-11-25,com_11,Bawang Merah Ukuran Sedang,32000,kg,Kota Semarang
+2026-11-25,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-25,com_14,Cabai Merah Keriting,55000,kg,Kota Semarang
+2026-11-25,com_16,Cabai Rawit Merah,61250,kg,Kota Semarang
+2026-11-26,com_10,Telur Ayam Ras Segar,24900,kg,Kota Semarang
+2026-11-26,com_11,Bawang Merah Ukuran Sedang,31750,kg,Kota Semarang
+2026-11-26,com_12,Bawang Putih Ukuran Sedang,36500,kg,Kota Semarang
+2026-11-26,com_14,Cabai Merah Keriting,55000,kg,Kota Semarang
+2026-11-26,com_16,Cabai Rawit Merah,61250,kg,Kota Semarang

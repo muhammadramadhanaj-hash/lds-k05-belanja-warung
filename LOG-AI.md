@@ -1,0 +1,37 @@
+# Log AI
+
+Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
+
+## 27 Nov 2026, Kelompok 5: keputusan dan pertanyaan
+- Perintah: mengerjakan Tugas Kecil 1 dari berkas slide, topik harga pangan untuk warung makan (Claude Code).
+- Hasil: `01-riset/keputusan-dan-pertanyaan.md`, termasuk uji apakah tiap pertanyaan mengubah keputusan.
+- Pemeriksaan otomatis oleh AI: bawang putih nyaris tidak berubah pada periode sampel.
+- Dicek manusia: `[ ]`
+
+## 27 Nov 2026, Kelompok 5: sumber dan sampel data
+- Perintah: cari dan buka sumber data, ambil sampel harga Kota Semarang (pengambilan disetujui pengguna).
+- Hasil: `01-riset/sumber-data.md`, `data/sampel/harga_semarang_sampel.csv`, `kamus-data.md`.
+- Pemeriksaan otomatis oleh AI: jumlah tiap kolom harga hasil konversi sama dengan jumlah yang dihitung di halaman sumber; 315 baris; 0 duplikat; 0 kosong.
+- Dicek manusia: `[ ] cocokkan minimal 10 baris dengan situs PIHPS` `[ ] buka tiap tautan sumber`
+
+## 27 Nov 2026, Kelompok 5: data 12 daerah dan rencana dasbor
+- Perintah: siapkan data untuk dasbor tiap kota di Jawa Tengah (unduhan disetujui pengguna).
+- Hasil: `scripts/ambil_data_pihps.ps1`, `data/sampel/harga_jateng_sampel.csv`, data penuh di `data/mentah/`, `01-riset/rencana-dasbor.md`; keputusan, sumber, dan kamus diperbarui.
+- Pemeriksaan otomatis oleh AI: sampel 3.765 baris, 0 duplikat, 0 harga nol atau kosong; Kota Tegal kurang 3 tanggal; PIHPS hanya mencakup 12 dari 35 kabupaten/kota.
+- Dicek manusia: `[ ] cocokkan baris dari minimal 3 daerah dengan situs PIHPS` `[ ] baca skrip`
+
+## 27 Nov 2026, Kelompok 5: dasbor HTML
+- Perintah: "buatkan dashboardnya dalam satu file HTML dari data tersebut".
+- Hasil: `dashboard/index.html`, `scripts/dasbor_template.html`, `scripts/bangun_dasbor.ps1`.
+- Pemeriksaan otomatis oleh AI: kartu angka Cabai Merah Keriting Kota Semarang (semua data) cocok dengan hitungan PowerShell; 240 kombinasi filter tanpa nilai rusak; tampilan dicek pada layar lebar dan ponsel.
+- Dicek manusia: `[ ] cocokkan angka dasbor dengan CSV atau situs PIHPS`
+
+## 27 Nov 2026, Kelompok 5: pembanding dan KENAPA-KAMI
+- Perintah: cari alternatif, biaya, dan ulasan.
+- Hasil: `KENAPA-KAMI.md`, `01-riset/riset-kreatif.md`.
+- Dicek manusia: `[ ] harga majoo` `[ ] rating dan dua ulasan Google Play` `[ ] tangkapan layar bertanggal`
+
+## 27 Nov 2026, Kelompok 5: pemeriksaan skill
+- Perintah: periksa tiga kandidat skill dari GitHub.
+- Hasil: `SKILL-TERPASANG.md`. Pemeriksaan skill xlsx belum selesai, belum ada uji.
+- Dicek manusia: `[ ] baca SKILL.md dan skrip` `[ ] baca lisensi`
