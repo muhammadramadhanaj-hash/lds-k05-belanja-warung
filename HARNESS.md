@@ -11,7 +11,12 @@
 
 ## Uji file instruksi
 Buka sesi baru di folder repo, tanyakan: "Apa aturan data pribadi di proyek ini?"
-Hasil: **belum diuji.**
+Diuji 27 November 2026 di sesi Claude Code baru di folder repo. Permintaan tambahan: jawab tanpa membuka berkas atau menjalankan alat.
+
+Jawaban AI:
+> Dari `CLAUDE.md` proyek: data pribadi (nama, nomor HP, email, alamat, NIK orang sungguhan) tidak masuk repo; kolomnya dibuang sebelum data disimpan.
+
+Hasil: **sesuai** dengan aturan data pribadi di `CLAUDE.md`. Riwayat sesi uji tidak menunjukkan pemakaian alat. Diperiksa AI; pemeriksaan anggota: `[ ]`
 
 ## Sambungan ke aplikasi lain
 

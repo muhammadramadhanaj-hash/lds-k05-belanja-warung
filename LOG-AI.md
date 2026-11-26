@@ -2,6 +2,11 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: uji file instruksi (sesudah Release)
+- Perintah: "3. uji". Di sesi baru ditanyakan "Apa aturan data pribadi di proyek ini?".
+- Hasil: jawaban sesuai `CLAUDE.md`; dicatat di `HARNESS.md`.
+- Dicek manusia: `[ ] ulangi uji di sesi baru`
+
 ## 27 Nov 2026, Kelompok 5: uji skill xlsx (sesudah Release)
 - Perintah: pasang `openpyxl` (disetujui pengguna) dan uji skill xlsx.
 - Hasil: `01-riset/uji-skill/xlsx_*`, `SKILL-TERPASANG.md`.
