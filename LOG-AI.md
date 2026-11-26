@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: uji skill xlsx (sesudah Release)
+- Perintah: pasang `openpyxl` (disetujui pengguna) dan uji skill xlsx.
+- Hasil: `01-riset/uji-skill/xlsx_*`, `SKILL-TERPASANG.md`.
+- Pemeriksaan otomatis oleh AI: versi dengan 15 rumus ikut berubah saat data diubah, versi tanpa rumus tidak; `recalc.py` gagal di Windows.
+- Dicek manusia: `[ ] jalankan ulang uji` `[ ] buka kedua berkas .xlsx`
+
 ## 27 Nov 2026, Kelompok 5: pasang dan uji skill (sesudah Release)
 - Perintah: unduh skill resmi xlsx dan pdf (disetujui pengguna).
 - Hasil: `.claude/skills/xlsx`, `.claude/skills/pdf`, `01-riset/uji-skill/`, `SKILL-TERPASANG.md`.
