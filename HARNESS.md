@@ -6,7 +6,7 @@
 | Biaya | `[cek sendiri paket yang dipakai, tulis harga, tautan, tanggal]` |
 | Agent Skills | Folder `.claude/skills/` (cocokkan dengan dokumentasi resmi, tulis tautannya) |
 | File instruksi | `CLAUDE.md` |
-| Bukti GitHub | `[tautan commit yang memuat baris Co-authored-by]` |
+| Bukti GitHub | [commit 7dfea95](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/commit/7dfea95), pesannya memuat baris Co-authored-by |
 | Aplikasi lain | Google Sheets, lihat di bawah |
 
 ## Uji file instruksi

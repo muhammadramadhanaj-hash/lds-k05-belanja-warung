@@ -2,6 +2,11 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: repo GitHub
+- Perintah: ganti isian kelompok menjadi Kelompok 5 dan buat repo (pemasangan Git dan GitHub CLI disetujui; login dilakukan pengguna).
+- Hasil: repo privat `muhammadramadhanaj-hash/lds-k05-belanja-warung`, commit pertama `7dfea95`. Release belum dibuat.
+- Dicek manusia: `[ ] daftar berkas di GitHub` `[ ] undangan anggota dan pemantau`
+
 ## 27 Nov 2026, Kelompok 5: keputusan dan pertanyaan
 - Perintah: mengerjakan Tugas Kecil 1 dari berkas slide, topik harga pangan untuk warung makan (Claude Code).
 - Hasil: `01-riset/keputusan-dan-pertanyaan.md`, termasuk uji apakah tiap pertanyaan mengubah keputusan.
