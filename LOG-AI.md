@@ -2,12 +2,25 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: unggah query dan laporan mutu
+- Perintah: "tugas radli dan dzaki selesaikan sekalian".
+- Hasil: query D1-D5, G1-G3, hasilnya, `sql/mutu.sql`, dan `laporan-mutu-data.md` disusun AI dan di-commit dari akun Muhammad Ramadhan, bukan dari akun Dzaki atau Radli.
+- Pemeriksaan otomatis oleh AI: database dibangun ulang dan semua query dijalankan.
+- Dicek manusia: `[ ] Dzaki memeriksa query deskriptif` `[ ] Radli memeriksa query diagnostik dan laporan mutu`
+
 ## 27 Nov 2026, Kelompok 5: TK2 database dan analitik
 - Perintah: "lanjut tugas 2 kerjakan sesuai instruksi dalam file tersebut".
 - Hasil: `skema/`, `etl/`, `data/sumber/`, `sql/`, `laporan-mutu-data.md`, `KENAPA-KAMI.md` v2, bagian bangun ulang di README. Dikerjakan di cabang `tugas-2`.
 - Pemeriksaan otomatis oleh AI: database dihapus dan dibangun ulang, jumlah baris sama; rata-rata D1 Kota Semarang cabai merah keriting minggu 23 Nov 2026 (Rp55.125) cocok dengan hitungan terpisah dari CSV; jumlah libur 17+11 (2025) dan 17+8 (2026) cocok dengan siaran pers.
 - Temuan yang diperbaiki: 3 lonjakan sehari ditandai janggal; dugaan "naik menjelang libur" tidak didukung.
 - Dicek manusia: `[ ] bangun ulang dari README di laptop lain` `[ ] cocokkan 3 baris janggal dan satu angka query dengan situs PIHPS` `[ ] cocokkan hari_libur.csv` `[ ] setujui penanganan mutu data` `[ ] periksa tafsiran`
+
+## 27 Nov 2026, Kelompok 5: pengganti wawancara, Google Sheets, Release
+- Perintah: "selesaikan semuanya, tidak perlu wawancara dibuat aja datanya berdasarkan internet; terbitkan tugas-1".
+- Hasil: profil warung simulasi (angka X, Y, Z adalah asumsi AI, bukan hasil wawancara), unggah sampel ke Google Sheets, Release `tugas-1`.
+- Pemeriksaan otomatis oleh AI: biaya profil Rp692.750 dihitung dari harga 26 Nov 2026; isi lembar cocok pada baris awal dan akhir.
+- Belum dikerjakan: uji 2 skill, uji file instruksi, undangan akun pemantau.
+- Dicek manusia: `[ ] setujui angka asumsi` `[ ] buka sumber pembanding` `[ ] cocokkan lembar`
 
 ## 27 Nov 2026, Kelompok 5: bukti dan biaya
 - Perintah: "skip yang tidak ada dan selesaikan tugas yang belum selesai".
