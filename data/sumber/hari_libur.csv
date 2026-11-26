@@ -1,0 +1,54 @@
+tanggal,jenis,nama
+2025-01-01,libur_nasional,Tahun Baru Masehi
+2025-01-27,libur_nasional,Isra Mikraj
+2025-01-28,cuti_bersama,Imlek
+2025-01-29,libur_nasional,Imlek
+2025-03-28,cuti_bersama,Nyepi
+2025-03-29,libur_nasional,Nyepi
+2025-03-31,libur_nasional,Idul Fitri
+2025-04-01,libur_nasional,Idul Fitri
+2025-04-02,cuti_bersama,Idul Fitri
+2025-04-03,cuti_bersama,Idul Fitri
+2025-04-04,cuti_bersama,Idul Fitri
+2025-04-07,cuti_bersama,Idul Fitri
+2025-04-18,libur_nasional,Wafat Yesus Kristus
+2025-04-20,libur_nasional,Paskah
+2025-05-01,libur_nasional,Hari Buruh
+2025-05-12,libur_nasional,Waisak
+2025-05-13,cuti_bersama,Waisak
+2025-05-29,libur_nasional,Kenaikan Yesus Kristus
+2025-05-30,cuti_bersama,Kenaikan Yesus Kristus
+2025-06-01,libur_nasional,Hari Lahir Pancasila
+2025-06-06,libur_nasional,Idul Adha
+2025-06-09,cuti_bersama,Idul Adha
+2025-06-27,libur_nasional,Tahun Baru Islam
+2025-08-17,libur_nasional,Proklamasi Kemerdekaan
+2025-08-18,cuti_bersama,Proklamasi Kemerdekaan
+2025-09-05,libur_nasional,Maulid Nabi
+2025-12-25,libur_nasional,Natal
+2025-12-26,cuti_bersama,Natal
+2026-01-01,libur_nasional,Tahun Baru Masehi
+2026-01-16,libur_nasional,Isra Mikraj
+2026-02-16,cuti_bersama,Imlek
+2026-02-17,libur_nasional,Imlek
+2026-03-18,cuti_bersama,Nyepi
+2026-03-19,libur_nasional,Nyepi
+2026-03-20,cuti_bersama,Idul Fitri
+2026-03-21,libur_nasional,Idul Fitri
+2026-03-22,libur_nasional,Idul Fitri
+2026-03-23,cuti_bersama,Idul Fitri
+2026-03-24,cuti_bersama,Idul Fitri
+2026-04-03,libur_nasional,Wafat Yesus Kristus
+2026-04-05,libur_nasional,Paskah
+2026-05-01,libur_nasional,Hari Buruh
+2026-05-14,libur_nasional,Kenaikan Yesus Kristus
+2026-05-15,cuti_bersama,Kenaikan Yesus Kristus
+2026-05-27,libur_nasional,Idul Adha
+2026-05-28,cuti_bersama,Idul Adha
+2026-05-31,libur_nasional,Waisak
+2026-06-01,libur_nasional,Hari Lahir Pancasila
+2026-06-16,libur_nasional,Tahun Baru Islam
+2026-08-17,libur_nasional,Proklamasi Kemerdekaan
+2026-08-25,libur_nasional,Maulid Nabi
+2026-12-24,cuti_bersama,Natal
+2026-12-25,libur_nasional,Natal

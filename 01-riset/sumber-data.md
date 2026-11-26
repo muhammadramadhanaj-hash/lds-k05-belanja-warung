@@ -14,6 +14,6 @@ Halaman sumber 1 sampai 3 dibuka dengan bantuan AI pada 27 November 2026. Anggot
 - PIHPS hanya mencakup 12 dari 35 kabupaten/kota. Daftarnya ada di [rencana-dasbor.md](rencana-dasbor.md).
 - Berkas penuh disimpan di `data/mentah/` dan tidak di-commit. Anggota lain membuatnya ulang dengan skrip.
 - Harga PIHPS disurvei Senin sampai Jumat di dua pasar tradisional utama tiap kota sampel ([FAQ PIHPS](https://www.bi.go.id/hargapangan/Informasi/FAQ)). Harga di warung langganan bisa berbeda.
-- Hari libur 2025 dan 2026 **belum diambil**. Keduanya dibutuhkan untuk pertanyaan diagnostik atas data historis.
+- Hari libur 2025 dan 2026 sudah diketik ke `data/sumber/hari_libur.csv` pada TK2 (53 baris); tautannya ada di `kamus-data.md`.
 - BMKG tidak menyediakan riwayat cuaca pada halaman tersebut, sehingga cuaca tidak dipakai untuk menjelaskan harga masa lalu.
 - Tanpa sumber 4, nilai kebutuhan, anggaran, dan daya simpan memakai asumsi simulasi.

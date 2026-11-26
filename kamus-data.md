@@ -32,6 +32,35 @@ Sumber: PIHPS Nasional, Bank Indonesia, https://www.bi.go.id/hargapangan/ (pasar
 
 Kode daerah: lihat [rencana-dasbor.md](01-riset/rencana-dasbor.md).
 
+## Data sumber database (`data/sumber/`, TK2)
+
+| Berkas | Kolom | tipe | arti | contoh |
+|---|---|---|---|---|
+| daerah.csv | kode_daerah | bilangan bulat | kode kabupaten/kota PIHPS | 35 |
+| daerah.csv | nama | teks | nama kabupaten/kota | Kota Semarang |
+| komoditas.csv | kode_komoditas | teks | kode komoditas PIHPS | com_14 |
+| komoditas.csv | nama | teks | nama bahan | Cabai Merah Keriting |
+| komoditas.csv | satuan | teks | satuan harga | kg |
+| harga.csv | tanggal, kode_daerah, kode_komoditas | | rujukan ke tanggal, daerah, bahan | 2026-09-01, 35, com_14 |
+| harga.csv | harga | bilangan bulat | rupiah per kg | 31000 |
+| hari_libur.csv | tanggal | tanggal | tanggal libur | 2026-03-21 |
+| hari_libur.csv | jenis | teks | `libur_nasional` atau `cuti_bersama` | libur_nasional |
+| hari_libur.csv | nama | teks | nama hari libur (dipendekkan) | Idul Fitri |
+
+Kolom yang dibuat database:
+
+| Tabel.kolom | arti |
+|---|---|
+| kalender.tanggal | setiap tanggal 2025 dan 2026 |
+| kalender.awal_minggu | tanggal hari Senin minggu itu |
+| harga.janggal | 1 bila lonjakan sehari yang tidak bertahan, selain itu 0 |
+
+`hari_libur.csv` diketik dari siaran pers Kemenko PMK, dibuka 27 November 2026:
+[2025](https://www.kemenkopmk.go.id/pemerintah-tetapkan-hari-libur-nasional-dan-cuti-bersama-tahun-2025),
+[tambahan cuti 18 Agustus 2025](https://www.kemenkopmk.go.id/pemerintah-tetapkan-cuti-bersama-18-agustus-2025-untuk-peringatan-hut-ke-80-ri),
+[2026](https://www.kemenkopmk.go.id/pemerintah-tetapkan-17-hari-libur-nasional-dan-8-hari-cuti-bersama-tahun-2026).
+Daftar 2027 tidak dimuat karena data harga belum sampai 2027.
+
 ## Perubahan dari sumber
 - Tabel sumber berbentuk lebar (satu kolom per tanggal); diubah menjadi satu baris per tanggal, komoditas, dan daerah.
 - Pemisah ribuan dibuang; format tanggal diubah.

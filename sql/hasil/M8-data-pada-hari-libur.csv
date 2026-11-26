@@ -1,0 +1,44 @@
+tanggal,jenis,nama,baris_harga
+2025-01-01,libur_nasional,Tahun Baru Masehi,50
+2025-01-27,libur_nasional,Isra Mikraj,50
+2025-01-28,cuti_bersama,Imlek,50
+2025-01-29,libur_nasional,Imlek,50
+2025-03-28,cuti_bersama,Nyepi,50
+2025-03-31,libur_nasional,Idul Fitri,40
+2025-04-01,libur_nasional,Idul Fitri,60
+2025-04-02,cuti_bersama,Idul Fitri,60
+2025-04-03,cuti_bersama,Idul Fitri,60
+2025-04-04,cuti_bersama,Idul Fitri,60
+2025-04-07,cuti_bersama,Idul Fitri,60
+2025-04-18,libur_nasional,Wafat Yesus Kristus,60
+2025-05-01,libur_nasional,Hari Buruh,60
+2025-05-12,libur_nasional,Waisak,60
+2025-05-13,cuti_bersama,Waisak,60
+2025-05-29,libur_nasional,Kenaikan Yesus Kristus,60
+2025-05-30,cuti_bersama,Kenaikan Yesus Kristus,60
+2025-06-06,libur_nasional,Idul Adha,60
+2025-06-09,cuti_bersama,Idul Adha,60
+2025-06-27,libur_nasional,Tahun Baru Islam,60
+2025-08-18,cuti_bersama,Proklamasi Kemerdekaan,60
+2025-09-05,libur_nasional,Maulid Nabi,60
+2025-12-25,libur_nasional,Natal,55
+2025-12-26,cuti_bersama,Natal,60
+2026-01-01,libur_nasional,Tahun Baru Masehi,50
+2026-01-16,libur_nasional,Isra Mikraj,55
+2026-02-16,cuti_bersama,Imlek,60
+2026-02-17,libur_nasional,Imlek,60
+2026-03-18,cuti_bersama,Nyepi,60
+2026-03-19,libur_nasional,Nyepi,60
+2026-03-20,cuti_bersama,Idul Fitri,60
+2026-03-23,cuti_bersama,Idul Fitri,60
+2026-03-24,cuti_bersama,Idul Fitri,60
+2026-04-03,libur_nasional,Wafat Yesus Kristus,60
+2026-05-01,libur_nasional,Hari Buruh,60
+2026-05-14,libur_nasional,Kenaikan Yesus Kristus,60
+2026-05-15,cuti_bersama,Kenaikan Yesus Kristus,60
+2026-05-27,libur_nasional,Idul Adha,60
+2026-05-28,cuti_bersama,Idul Adha,60
+2026-06-01,libur_nasional,Hari Lahir Pancasila,60
+2026-06-16,libur_nasional,Tahun Baru Islam,60
+2026-08-17,libur_nasional,Proklamasi Kemerdekaan,50
+2026-08-25,libur_nasional,Maulid Nabi,60

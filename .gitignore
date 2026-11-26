@@ -2,6 +2,9 @@
 .env
 data/mentah/
 
+# Database hasil bangun ulang
+*.sqlite
+
 # Python
 __pycache__/
 *.py[cod]
