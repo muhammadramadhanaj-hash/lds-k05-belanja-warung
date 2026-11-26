@@ -2,6 +2,13 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: TK2 database dan analitik
+- Perintah: "lanjut tugas 2 kerjakan sesuai instruksi dalam file tersebut".
+- Hasil: `skema/`, `etl/`, `data/sumber/`, `sql/`, `laporan-mutu-data.md`, `KENAPA-KAMI.md` v2, bagian bangun ulang di README. Dikerjakan di cabang `tugas-2`.
+- Pemeriksaan otomatis oleh AI: database dihapus dan dibangun ulang, jumlah baris sama; rata-rata D1 Kota Semarang cabai merah keriting minggu 23 Nov 2026 (Rp55.125) cocok dengan hitungan terpisah dari CSV; jumlah libur 17+11 (2025) dan 17+8 (2026) cocok dengan siaran pers.
+- Temuan yang diperbaiki: 3 lonjakan sehari ditandai janggal; dugaan "naik menjelang libur" tidak didukung.
+- Dicek manusia: `[ ] bangun ulang dari README di laptop lain` `[ ] cocokkan 3 baris janggal dan satu angka query dengan situs PIHPS` `[ ] cocokkan hari_libur.csv` `[ ] setujui penanganan mutu data` `[ ] periksa tafsiran`
+
 ## 27 Nov 2026, Kelompok 5: repo GitHub
 - Perintah: ganti isian kelompok menjadi Kelompok 5 dan buat repo (pemasangan Git dan GitHub CLI disetujui; login dilakukan pengguna).
 - Hasil: repo privat `muhammadramadhanaj-hash/lds-k05-belanja-warung`, commit pertama `7dfea95`. Release belum dibuat.

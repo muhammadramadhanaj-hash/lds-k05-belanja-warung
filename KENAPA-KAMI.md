@@ -1,4 +1,4 @@
-# Kenapa Kami (v1)
+# Kenapa Kami (v2)
 
 Pertanyaan: mengapa perlu sistem database kelompok, padahal sudah ada spreadsheet dan dasbor siap pakai?
 
@@ -30,7 +30,17 @@ Angka di atas khusus Kota Semarang. Data 12 daerah ada di `data/sampel/harga_jat
 
 Perubahan sebesar itu membuat waktu dan jumlah beli layak dipertimbangkan. Rancangan kami menyatukan riwayat harga dengan kebutuhan, anggaran, dan daya simpan warung. Manfaatnya belum teruji.
 
+## Perubahan v2
+- **Bukti dari query TK2** (1 Januari 2025 sampai 26 November 2026, 12 daerah):
+  - [D3](sql/hasil/D3-ringkasan-bahan.csv): perubahan mingguan rata-rata cabai rawit merah 12,31% dan cabai merah keriting 10,07%, sedangkan telur 2,26% dan bawang putih 1,58%.
+  - [D4](sql/hasil/D4-peringkat-daerah.csv): cabai merah keriting di Banyumas rata-rata 18,58% di atas rata-rata daerah, di Sragen 11,22% di bawah.
+  - [G2](sql/hasil/G2-naik-serentak.csv): saat cabai rawit merah di satu daerah naik di atas 10%, 74,89% daerah lain ikut naik pada minggu yang sama; saat tidak, 7,35%.
+  - [G1](sql/hasil/G1-menjelang-libur.csv): dugaan bahwa kenaikan lebih sering menjelang libur **tidak didukung** untuk cabai dan bawang merah. Sistem kami tidak boleh memberi saran hanya berdasarkan kalender libur.
+- Pada halaman pembanding yang kami lihat untuk v1, analisis seperti G1 dan G2 tidak tersedia. Kami belum memeriksa semua menunya.
+- Cek ulang 27 November 2026: majoo Starter tetap Rp249.000 per outlet per bulan; Google Play tetap 3,7 dari 320 ulasan. Harga Google Sheets masih belum dicek.
+
 ## Kapan alternatif lebih baik
+- Bahan yang dipakai warung hanya telur atau bawang putih. Perubahan mingguannya kecil (D3), sehingga melihat harga hari ini di PIHPS sudah cukup.
 - Warung memakai bahan sangat sedikit (misalnya di bawah 1 kg cabai per minggu), sehingga selisih harga lebih kecil daripada waktu yang dipakai untuk mencatat. Ambang ini perkiraan kami.
 - Bahan harus dibeli harian karena tidak bisa disimpan, sehingga waktu beli tidak bisa digeser.
 - Bahan yang harganya hampir tetap, seperti bawang putih pada periode sampel.
