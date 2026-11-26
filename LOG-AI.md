@@ -9,6 +9,11 @@ Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 - Temuan yang diperbaiki: 3 lonjakan sehari ditandai janggal; dugaan "naik menjelang libur" tidak didukung.
 - Dicek manusia: `[ ] bangun ulang dari README di laptop lain` `[ ] cocokkan 3 baris janggal dan satu angka query dengan situs PIHPS` `[ ] cocokkan hari_libur.csv` `[ ] setujui penanganan mutu data` `[ ] periksa tafsiran`
 
+## 27 Nov 2026, Kelompok 5: bukti dan biaya
+- Perintah: "skip yang tidak ada dan selesaikan tugas yang belum selesai".
+- Hasil: lima tangkapan layar di `00-admin/bukti/` (nama pengulas Google Play disamarkan di halaman sebelum difoto), biaya Google Workspace dan Claude, lokasi folder skill.
+- Dicek manusia: `[ ] buka tiap tangkapan layar` `[ ] cocokkan harga`  `[ ] coba tiap pembanding`  
+
 ## 27 Nov 2026, Kelompok 5: repo GitHub
 - Perintah: ganti isian kelompok menjadi Kelompok 5 dan buat repo (pemasangan Git dan GitHub CLI disetujui; login dilakukan pengguna).
 - Hasil: repo privat `muhammadramadhanaj-hash/lds-k05-belanja-warung`, commit pertama `7dfea95`. Release belum dibuat.

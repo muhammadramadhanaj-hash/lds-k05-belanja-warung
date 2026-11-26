@@ -8,10 +8,10 @@ Tanggal cek semua harga dan ulasan: 27 November 2026.
 |---|---|---|---|
 | Tetap manual: tanya harga di pasar dan mengandalkan ingatan | Tanpa biaya aplikasi (asumsi) | Tidak perlu alat baru, harga persis dari pedagang langganan | Riwayat harga bergantung pada ingatan (asumsi, uji lewat wawancara) |
 | [PIHPS Nasional](https://www.bi.go.id/hargapangan/) dan aplikasi [Harga Pangan Nasional](https://play.google.com/store/apps/details?id=com.pihps.hargapangan&hl=id) | Situs terbuka tanpa login; aplikasi tersedia lewat tombol Instal di Google Play | Data resmi harian, rating 3,7 dari 320 ulasan | Pada tabel harga tidak terlihat saran belanja. Ulasan 23 Des 2021 mengeluhkan data hari kerja sering terlambat; ulasan 11 Jul 2022 menilai harga berbeda dari lapangan. Aplikasi terakhir diperbarui 22 Sep 2023 |
-| Google Sheets dengan data unduhan PIHPS | `[cek halaman harga resmi dan tulis tanggalnya]` | Fleksibel, mudah dibagikan | Data harus diunduh dan ditempel berulang; rumus prakiraan dibuat sendiri (penilaian kami) |
+| Google Sheets dengan data unduhan PIHPS | Google Workspace Business Starter: US$7 per pengguna per bulan (promo pelanggan baru US$4,20), [halaman harga](https://workspace.google.com/pricing?hl=id), dicek 27 November 2026. Biaya akun Google pribadi tidak tercantum di halaman itu | Fleksibel, mudah dibagikan | Data harus diunduh dan ditempel berulang; rumus prakiraan dibuat sendiri (penilaian kami) |
 | [majoo, paket Starter](https://majoo.id/harga) | Rp249.000 per outlet per bulan, belum termasuk PPN | Kasir, stok, laporan dalam satu aplikasi | Halaman harga tidak menyebut prakiraan harga pasar |
 
-Bukti ulasan: `00-admin/bukti/pihps-app-ulasan-YYYY-MM-DD.png` **(belum diambil)**. Ulasan tersebut sudah lama, jadi belum tentu mencerminkan kondisi sekarang.
+Bukti ulasan: [tangkapan layar 27 November 2026](00-admin/bukti/pihps-app-ulasan-2026-11-27.jpg) (diambil dengan bantuan AI, nama pengulas disamarkan). Pada bagian ulasan ponsel tertulis 3,6 dari 317 ulasan. Harga majoo: [tangkapan layar](00-admin/bukti/majoo-harga-2026-11-27.jpg). Ulasan tersebut sudah lama, jadi belum tentu mencerminkan kondisi sekarang.
 
 ## Alasan sistem kami dibuat
 Pada sampel PIHPS Kota Semarang (1 Sep–26 Nov 2026, 63 hari berisi data):
