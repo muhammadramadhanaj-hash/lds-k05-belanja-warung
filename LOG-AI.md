@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: penggabungan dan Release tugas-2
+- Perintah: "Terbitkan sekarang".
+- Hasil: cabang `tugas-2` digabung ke `main` lewat Pull Request, lalu Release `tugas-2`.
+- Pemeriksaan otomatis oleh AI: database dan query diuji dari salinan baru sebelum tag dibuat.
+- Dicek manusia: `[ ] belum diperiksa anggota sebelum terbit`
+
 ## 27 Nov 2026, Kelompok 5: unggah query dan laporan mutu
 - Perintah: "tugas radli dan dzaki selesaikan sekalian".
 - Hasil: query D1-D5, G1-G3, hasilnya, `sql/mutu.sql`, dan `laporan-mutu-data.md` disusun AI dan di-commit dari akun Muhammad Ramadhan, bukan dari akun Dzaki atau Radli.
