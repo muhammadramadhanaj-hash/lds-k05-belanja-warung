@@ -2,6 +2,13 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 27 Nov 2026, Kelompok 5: pengganti wawancara, Google Sheets, Release
+- Perintah: "selesaikan semuanya, tidak perlu wawancara dibuat aja datanya berdasarkan internet; terbitkan tugas-1".
+- Hasil: profil warung simulasi (angka X, Y, Z adalah asumsi AI, bukan hasil wawancara), unggah sampel ke Google Sheets, Release `tugas-1`.
+- Pemeriksaan otomatis oleh AI: biaya profil Rp692.750 dihitung dari harga 26 Nov 2026; isi lembar cocok pada baris awal dan akhir.
+- Belum dikerjakan: uji 2 skill, uji file instruksi, undangan akun pemantau.
+- Dicek manusia: `[ ] setujui angka asumsi` `[ ] buka sumber pembanding` `[ ] cocokkan lembar`
+
 ## 27 Nov 2026, Kelompok 5: bukti dan biaya
 - Perintah: "skip yang tidak ada dan selesaikan tugas yang belum selesai".
 - Hasil: lima tangkapan layar di `00-admin/bukti/` (nama pengulas Google Play disamarkan di halaman sebelum difoto), biaya Google Workspace dan Claude, lokasi folder skill.
