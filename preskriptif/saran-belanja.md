@@ -20,16 +20,16 @@ Anggaran paling banyak Rp750.000 per minggu.
 3. Jumlah dibulatkan ke kelipatan 0,25 kg.
 4. Bila perkiraan biaya melebihi anggaran, kurangi bahan termahal per kg, bagian pertengahan minggu lebih dulu.
 
-## Saran untuk Kota Semarang, minggu 2026-11-30
+## Saran untuk Kota Semarang, minggu 2026-12-07
 
 | Bahan | Prediksi perubahan | Beli awal minggu | Beli pertengahan minggu | Dikurangi | Perkiraan biaya |
 |---|---:|---:|---:|---:|---:|
-| Bawang Merah Ukuran Sedang | +0.6% | 0,75 kg | 2,25 kg | 0 kg | Rp96.217 |
+| Bawang Merah Ukuran Sedang | +0.6% | 0,75 kg | 2,25 kg | 0 kg | Rp93.588 |
 | Bawang Putih Ukuran Sedang | +0.0% | 0,5 kg | 1 kg | 0 kg | Rp54.750 |
-| Cabai Merah Keriting | +2.6% | 0,75 kg | 1,25 kg | 0 kg | Rp112.030 |
-| Cabai Rawit Merah | -2.3% | 0,75 kg | 2,25 kg | 0 kg | Rp179.804 |
-| Telur Ayam Ras Segar | +0.0% | 2,75 kg | 7,25 kg | 0 kg | Rp249.500 |
-| **Total** | | | | | **Rp692.301** (anggaran Rp750.000) |
+| Cabai Merah Keriting | +1.6% | 0,5 kg | 1,5 kg | 0 kg | Rp112.558 |
+| Cabai Rawit Merah | +2.9% | 1,25 kg | 1,75 kg | 0 kg | Rp185.135 |
+| Telur Ayam Ras Segar | +0.0% | 2,75 kg | 7,25 kg | 0 kg | Rp262.500 |
+| **Total** | | | | | **Rp708.532** (anggaran Rp750.000) |
 
 Saran untuk 12 daerah: [saran-belanja.csv](saran-belanja.csv).
 

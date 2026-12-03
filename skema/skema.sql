@@ -12,7 +12,7 @@ CREATE TABLE komoditas (
     satuan         TEXT NOT NULL
 );
 
--- Satu baris per tanggal, 2025 sampai 2026. awal_minggu adalah hari Senin.
+-- Satu baris per tanggal, 2025 sampai 2027. awal_minggu adalah hari Senin.
 CREATE TABLE kalender (
     tanggal     TEXT PRIMARY KEY,
     awal_minggu TEXT NOT NULL
@@ -22,7 +22,7 @@ INSERT INTO kalender (tanggal, awal_minggu)
 WITH RECURSIVE hari(t) AS (
     SELECT '2025-01-01'
     UNION ALL
-    SELECT date(t, '+1 day') FROM hari WHERE t < '2026-12-31'
+    SELECT date(t, '+1 day') FROM hari WHERE t < '2027-12-31'
 )
 SELECT t, date(t, 'weekday 0', '-6 days') FROM hari;
 

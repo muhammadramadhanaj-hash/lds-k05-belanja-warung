@@ -1,6 +1,6 @@
 # lds-k05-belanja-warung
 
-Sistem database kelompok untuk membantu pemilik warung makan di Jawa Tengah menentukan belanja bahan pangan mingguan. Rencana lanjutan: dasbor untuk 12 kabupaten/kota yang tersedia di PIHPS.
+Sistem database kelompok untuk membantu pemilik warung makan di Jawa Tengah menentukan belanja bahan pangan mingguan. Dasbor mencakup 12 kabupaten/kota yang tersedia di PIHPS, dengan data yang diperbarui mingguan.
 
 ## Papan Status
 
@@ -26,57 +26,83 @@ Tautan memakai versi tag tiap tugas. Uji tiap tautan setelah Release terbit.
 | TK3 | [preskriptif/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/preskriptif) | Kelompok 5 | Draf; batasan masih asumsi simulasi |
 | TK3 | [dasbor/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/dasbor) | Kelompok 5 | Versi pertama, dijalankan lokal |
 | TK3 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/KENAPA-KAMI.md) v3, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
+| TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Minggu 1: jalan manual dua kali; jadwal belum terbukti |
+| TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Draf; belum dicocokkan anggota |
+| TB | README diuji kelompok lain, KENAPA-KAMI final, laporan, slide | Semua | Belum |
 
-## Menjalankan dasbor
-Perlu Python 3 dan `numpy`. Dari folder repo:
+## Menjalankan dari nol
+Perlu Git dan Python 3.12. Dari laptop kosong:
 
 ```powershell
-pip install numpy
+git clone https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung.git
 ```
 
 ```powershell
-python etl/muat.py
+cd lds-k05-belanja-warung
 ```
 
 ```powershell
-python model/latih.py
+pip install -r requirements.txt
 ```
 
 ```powershell
-python preskriptif/saran_belanja.py
+python etl/bangun.py
 ```
 
 ```powershell
 python dasbor/app.py
 ```
 
-Buka http://127.0.0.1:8501. Tekan Ctrl+C untuk berhenti. Dasbor membaca `harga.sqlite` setiap halaman dimuat dan hanya bisa dibuka dari komputer yang menjalankannya.
+Buka http://127.0.0.1:8501. Tekan Ctrl+C untuk berhenti.
 
-## Membangun database dari nol
-Perlu Python 3 (diuji dengan 3.12). Tidak ada paket tambahan. Dari folder repo:
-
-```powershell
-python etl/muat.py
-```
-
-Hasil yang benar:
+`python etl/bangun.py` membangun database, melatih model, menilai ulang, dan menyusun saran. Untuk memeriksa jumlah baris, jalankan `python etl/muat.py`. Dengan data sampai 3 Desember 2026 hasilnya:
 
 ```
 daerah 12
 komoditas 5
-kalender 730
-hari_libur 53
-harga_mentah 29675
-harga 29675
+kalender 1095
+hari_libur 79
+harga_mentah 29980
+harga 29980
 ```
 
-Lalu jalankan pemeriksaan mutu dan 8 query (hasil ditulis ke `sql/hasil/`):
+Angka ini bertambah setiap pembaruan. Catatan: `data/mentah/` tidak ada di repo; sistem memakai `data/sumber/` yang tidak berisi data pribadi.
+
+**Diuji orang di luar kelompok:** belum.
+
+## Pembaruan data terjadwal
+`etl/perbarui.py` mengambil data PIHPS (tanpa kunci API), memeriksa mutu, memuat, menilai ulang model, menyusun saran, lalu menambah satu baris di [log/pembaruan.md](log/pembaruan.md).
 
 ```powershell
-python etl/jalankan_query.py
+python etl/perbarui.py
 ```
 
-Memperbarui data (hanya bila perlu; angka di atas dan semua tafsiran ikut berubah): jalankan `scripts/ambil_data_pihps.ps1`, lalu `python etl/siapkan_sumber.py`.
+Jadwal: [.github/workflows/perbarui.yml](.github/workflows/perbarui.yml), tiap Senin 06.00 WIB (Minggu 23.00 UTC), atau tombol **Run workflow** di tab Actions. Jadwal bisa terlambat. Penanggung jawab memeriksa tab Actions dan log tiap Senin: belum ditunjuk.
+
+### Batas mutu
+
+| Pemeriksaan | Batas | Alasan |
+|---|---|---|
+| Baris ganda dalam data baru | 0 | Ganda membuat rata-rata berat sebelah |
+| Harga bukan angka atau di luar Rp5.000 sampai Rp300.000 | 0 | Rentang data sebelumnya Rp19.000 sampai Rp258.750 |
+| Sel kosong pada tanggal yang sudah terbit | paling banyak 5% | Data sejak 2025 kosong kurang dari 1%; batas longgar untuk satu pasar yang terlambat |
+| Daerah tanpa data sama sekali | 0 | Perbandingan antar daerah menjadi tidak adil |
+
+Bila batas dilanggar, data tidak dimuat dan log berisi PERINGATAN. Penanggung jawab mencatat tindakannya di bawah tabel log.
+
+### Evaluasi ulang model
+Setiap minggu penuh yang baru masuk, MAE model dan pembanding dihitung per bahan dan disimpan di [model/evaluasi-ulang.csv](model/evaluasi-ulang.csv). Bila model satu bahan kalah dua minggu berturut-turut, model bahan itu dilatih ulang.
+
+## Memo keputusan
+
+```powershell
+python memo/buat_memo.py
+```
+
+Hasil: [memo-keputusan.pdf](memo-keputusan.pdf). Dibuat ulang manual untuk minggu yang akan diserahkan, lalu dicocokkan dengan dasbor oleh anggota yang tidak menyusunnya.
+
+## Query TK2
+`python etl/jalankan_query.py` menulis ulang `sql/hasil/` dengan data terbaru. Tafsiran di `sql/README.md` memakai data sampai 26 November 2026.
 
 ## Isi repo
 
@@ -93,6 +119,8 @@ Memperbarui data (hanya bila perlu; angka di atas dan semua tafsiran ikut beruba
 | `scripts/` | Skrip pengambilan data PIHPS dan pembuat dasbor |
 | `model/` | Skrip prediksi dan hasil evaluasi |
 | `preskriptif/` | Saran belanja |
-| `dasbor/` | Dasbor TK3 yang membaca database |
+| `dasbor/` | Dasbor yang membaca database |
 | `dashboard/` | Dasbor awal satu berkas HTML (data tertanam) |
+| `log/` | Log pembaruan data |
+| `memo/`, `memo-keputusan.pdf` | Skrip dan memo keputusan |
 | `CLAUDE.md` | Instruksi untuk AI |

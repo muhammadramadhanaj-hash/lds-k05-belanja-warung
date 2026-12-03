@@ -119,14 +119,23 @@ def halaman(con, daerah, bahan):
         FROM saran s JOIN komoditas k USING (kode_komoditas) WHERE s.kode_daerah = ? ORDER BY k.nama""", (d,)).fetchall()
     sim = con.execute("SELECT strategi, total_biaya FROM simulasi WHERE kode_daerah = ? ORDER BY total_biaya", (d,)).fetchall()
 
+    ulang = con.execute("""SELECT awal_minggu, mae_model, mae_baseline, koefisien_dilatih_sampai, catatan
+        FROM evaluasi_ulang WHERE kode_komoditas = ? ORDER BY awal_minggu DESC""", (b,)).fetchall()
+    data_sampai = con.execute("SELECT MAX(tanggal) FROM harga").fetchone()[0]
+    berkas_log = AKAR / "log" / "pembaruan.md"
+    catatan = []
+    if berkas_log.exists():
+        catatan = [[s.strip() for s in x.strip().strip("|").split("|")]
+                   for x in berkas_log.read_text(encoding="utf-8").splitlines() if x.startswith("| 20")]
+
     D, B = escape(nama_d[d]), escape(nama_b[b])
     return f"""<!doctype html><html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Belanja Warung Jawa Tengah</title>
 <style>{CSS}</style></head><body><main>
 <h1>Belanja Warung Jawa Tengah</h1>
-<p>{B}, {D}. Harga rata-rata mingguan, rupiah per kg. Data sampai minggu {terakhir}.</p>
+<p>{B}, {D}. Harga rata-rata mingguan, rupiah per kg. Data sampai {data_sampai}.</p>
 <form method="get"><select name="daerah" aria-label="Daerah">{pilihan(daftar_d, d)}</select><select name="bahan" aria-label="Bahan">{pilihan(daftar_b, b)}</select><button>Tampilkan</button></form>
-<nav><a href="#apa">Apa yang terjadi</a><a href="#mengapa">Mengapa</a><a href="#depan">Minggu depan</a><a href="#saran">Saran belanja</a></nav>
+<nav><a href="#apa">Apa yang terjadi</a><a href="#mengapa">Mengapa</a><a href="#depan">Minggu depan</a><a href="#saran">Saran belanja</a><a href="#sistem">Pembaruan</a></nav>
 
 <section id="apa"><h2>Apa yang terjadi: berapa harga per minggu, dan bagaimana dibanding daerah lain?</h2>
 {grafik([r[0] for r in mingguan], [(nama_d[d], "var(--s1)", [r[1] for r in mingguan]), ("Rata-rata 12 daerah", "var(--s2)", [semua[r[0]] for r in mingguan])])}
@@ -155,6 +164,12 @@ def halaman(con, daerah, bahan):
 <p>Simulasi biaya pada 20 minggu uji:</p>{tabel(["Strategi", "Total biaya"], [(s.replace("_", " "), rp(v)) for s, v in sim])}
 <p>Selisih antar-strategi sangat kecil; jangan dibaca sebagai penghematan yang pasti.</p>
 <p class="src">Sumber: tabel saran dan simulasi (dibuat preskriptif/saran_belanja.py).</p></section>
+<section id="sistem"><h2>Pembaruan: apakah data baru dan model masih bisa dipercaya?</h2>
+<p>Penilaian ulang model {B} pada minggu yang baru masuk (semua daerah). Bila model kalah dua minggu berturut-turut, model dilatih ulang.</p>
+{tabel(["Minggu", "MAE model", "MAE pembanding", "Koefisien dilatih sampai", "Catatan"], [(r[0], rp(r[1]), rp(r[2]), r[3], r[4] or "-") for r in ulang]) if ulang else "<p>Belum ada minggu baru yang lengkap untuk dinilai.</p>"}
+<p>Log pembaruan terakhir:</p>
+{tabel(["Waktu (WIB)", "Baris baru", "Direvisi", "Ganda", "Kosong", "MAE", "Status"], list(reversed(catatan))[:8])}
+<p class="src">Sumber: tabel evaluasi_ulang dan log/pembaruan.md.</p></section>
 <p class="src">Data: PIHPS Nasional, Bank Indonesia. Hanya 12 kabupaten/kota Jawa Tengah.</p>
 </main></body></html>"""
 
@@ -177,8 +192,7 @@ class Penangan(BaseHTTPRequestHandler):
             finally:
                 con.close()
         except (sqlite3.Error, TypeError, IndexError):
-            isi, kode = ("<meta charset=utf-8><p>Database belum lengkap. Jalankan: python etl/muat.py, "
-                         "python model/latih.py, python preskriptif/saran_belanja.py</p>"), 503
+            isi, kode = "<meta charset=utf-8><p>Database belum lengkap. Jalankan: python etl/bangun.py</p>", 503
         data = isi.encode("utf-8")
         self.send_response(kode)
         self.send_header("Content-Type", "text/html; charset=utf-8")

@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 4 Des 2026, Kelompok 5: tugas besar, minggu 1
+- Perintah: "lanjutkan ke tugas besar, bacalah dan pelajari perintah dalam file tersebut".
+- Hasil: `etl/perbarui.py`, `etl/bangun.py`, `model/evaluasi_ulang.py`, `.github/workflows/perbarui.yml`, bagian Pembaruan di dasbor, `memo/`, `memo-keputusan.pdf`, `requirements.txt`, kalender dan libur 2027.
+- Pemeriksaan otomatis oleh AI: dua pembaruan nyata (305 baris baru, 1 revisi; lalu tidak ada data baru); pada salinan repo, baris ganda dan harga tidak wajar ditolak, aturan latih ulang tidak dilanggar pada 13 minggu uji; angka prakiraan memo sama dengan database.
+- Dicek manusia: `[ ] baca log` `[ ] cocokkan angka memo dengan dasbor` `[ ] jalankan dari nol` `[ ] setujui batas mutu`
+
 ## 27 Nov 2026, Kelompok 5: penggabungan dan Release tugas-3
 - Perintah: "Terbitkan sekarang".
 - Hasil: cabang `tugas-3` digabung ke `main` lewat Pull Request, lalu Release `tugas-3`.

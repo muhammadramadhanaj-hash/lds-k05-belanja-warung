@@ -1,0 +1,27 @@
+name: perbarui-data
+on:
+  schedule:
+    - cron: "0 23 * * 0"   # Minggu 23.00 UTC = Senin 06.00 WIB
+  workflow_dispatch:        # tombol jalankan manual di tab Actions
+permissions:
+  contents: write
+concurrency: perbarui-data
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python etl/perbarui.py
+      - name: Simpan log, data, dan hasil
+        if: always()          # peringatan juga harus tercatat di log
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add log/ model/ preskriptif/ data/sumber/harga.csv
+          git diff --cached --quiet || git commit -m "Pembaruan data otomatis"
+          git push

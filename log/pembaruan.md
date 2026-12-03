@@ -1,0 +1,9 @@
+# Log Pembaruan Data
+
+Satu baris per jalannya `etl/perbarui.py`. Jangan diubah selain menambah catatan tindakan.
+MAE: rata-rata lima bahan pada minggu terbaru yang dinilai (model / pembanding), Rp/kg.
+
+| waktu (WIB) | baris baru | direvisi | ganda | kosong | MAE model / pembanding | status |
+|---|---:|---:|---:|---:|---|---|
+| 2026-12-04 01.07 | 305 | 1 | 0 | 1.0% | - | OK; 1 harga lama direvisi sumber; data sampai 2026-12-03 |
+| 2026-12-04 01.07 | 0 | 0 | 0 | 1.5% | - | OK, tidak ada data baru |
