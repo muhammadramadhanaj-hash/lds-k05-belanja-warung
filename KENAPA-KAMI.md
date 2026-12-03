@@ -46,7 +46,7 @@ Perubahan sebesar itu membuat waktu dan jumlah beli layak dipertimbangkan. Ranca
 - Biaya alternatif terakhir dicek 27 November 2026, hari yang sama dengan v2. Biaya Google Workspace sudah dicek; biaya akun Google pribadi belum.
 
 ## Catatan tugas besar, minggu 1 (4 Desember 2026)
-- Pembaruan data dijalankan manual dua kali ([log](log/pembaruan.md)); jadwal otomatis belum terbukti jalan.
+- Pembaruan data dijalankan manual dua kali di laptop dan sekali lewat GitHub Actions ([log](log/pembaruan.md)); jalan terjadwal belum terbukti.
 - Belum ada minggu baru yang penuh untuk dinilai ulang.
 - Biaya alternatif belum dicek ulang untuk versi final.
 

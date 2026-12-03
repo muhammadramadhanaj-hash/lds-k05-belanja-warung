@@ -2,6 +2,11 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 4 Des 2026, Kelompok 5: push dan aktivasi jadwal
+- Perintah: "Ya, push dan aktifkan" (izin workflow GitHub CLI disetujui pengguna).
+- Hasil: Pull Request `tugas-besar` digabung ke `main`; `perbarui-data` dijalankan manual di GitHub Actions dan berhasil, termasuk commit otomatis `107181f`; tag `tb-m1`.
+- Dicek manusia: `[ ] lihat tab Actions` `[ ] periksa log hari Senin`
+
 ## 4 Des 2026, Kelompok 5: tugas besar, minggu 1
 - Perintah: "lanjutkan ke tugas besar, bacalah dan pelajari perintah dalam file tersebut".
 - Hasil: `etl/perbarui.py`, `etl/bangun.py`, `model/evaluasi_ulang.py`, `.github/workflows/perbarui.yml`, bagian Pembaruan di dasbor, `memo/`, `memo-keputusan.pdf`, `requirements.txt`, kalender dan libur 2027.

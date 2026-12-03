@@ -26,7 +26,7 @@ Tautan memakai versi tag tiap tugas. Uji tiap tautan setelah Release terbit.
 | TK3 | [preskriptif/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/preskriptif) | Kelompok 5 | Draf; batasan masih asumsi simulasi |
 | TK3 | [dasbor/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/dasbor) | Kelompok 5 | Versi pertama, dijalankan lokal |
 | TK3 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/KENAPA-KAMI.md) v3, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
-| TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Minggu 1: jalan manual dua kali; jadwal belum terbukti |
+| TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Minggu 1: jalan manual di laptop dua kali dan di GitHub Actions sekali; jalan terjadwal belum terbukti |
 | TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Draf; belum dicocokkan anggota |
 | TB | README diuji kelompok lain, KENAPA-KAMI final, laporan, slide | Semua | Belum |
 
