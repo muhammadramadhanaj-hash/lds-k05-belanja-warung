@@ -38,9 +38,13 @@ def susun(con):
     for b in bahan:
         for i in range(3, len(minggu)):
             t, depan = minggu[i], geser(minggu[i], 1)
-            ubah = {d: np.log(harga[d, b, t] / harga[d, b, minggu[i - 1]]) for d in daerah}
+            # daerah yang kehilangan satu minggu penuh dalam 4 minggu terakhir dilewati
+            lengkap = [d for d in daerah if all((d, b, minggu[i - j]) in harga for j in range(4))]
+            ubah = {d: np.log(harga[d, b, t] / harga[d, b, minggu[i - 1]]) for d in lengkap}
+            if not ubah:
+                continue
             rata_ubah = float(np.mean(list(ubah.values())))
-            for d in daerah:
+            for d in lengkap:
                 p = harga[d, b, t]
                 rata4 = np.mean([harga[d, b, minggu[i - j]] for j in range(4)])
                 aktual = harga.get((d, b, depan))
@@ -187,7 +191,7 @@ def tulis_laporan(con):
              "- Hanya 20 minggu uji, dan harga antar-daerah bergerak bersamaan sehingga 240 pengamatan per bahan tidak saling bebas.",
              "- Koefisien tidak dilatih ulang selama masa uji.",
              "- Rentang prediksi minggu depan diambil dari persentil 10 dan 90 kesalahan masa latih; cakupannya belum diuji.",
-             "- Prediksi minggu depan memakai minggu terakhir yang belum penuh (23 sampai 26 November 2026).", ""]
+             "- Prediksi minggu depan memakai minggu terakhir pada data, yang bisa belum penuh. Pembaruan mingguan dinilai terpisah di evaluasi-ulang.csv.", ""]
     (AKAR / "model" / "hasil-evaluasi.md").write_text("\n".join(teks), encoding="utf-8")
     print("\n".join(teks[10:24]))
 

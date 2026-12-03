@@ -45,6 +45,11 @@ Perubahan sebesar itu membuat waktu dan jumlah beli layak dipertimbangkan. Ranca
 - Yang sekarang bisa diberikan sistem: kisaran harga minggu depan dan jumlah beli dalam batas anggaran. Pada halaman pembanding yang kami lihat, keduanya tidak ditampilkan; kami belum memeriksa semua menunya.
 - Biaya alternatif terakhir dicek 27 November 2026, hari yang sama dengan v2. Biaya Google Workspace sudah dicek; biaya akun Google pribadi belum.
 
+## Catatan tugas besar, minggu 1 (4 Desember 2026)
+- Pembaruan data dijalankan manual dua kali ([log](log/pembaruan.md)); jadwal otomatis belum terbukti jalan.
+- Belum ada minggu baru yang penuh untuk dinilai ulang.
+- Biaya alternatif belum dicek ulang untuk versi final.
+
 ## Kapan alternatif lebih baik
 - Hanya ingin perkiraan harga cabai rawit, bawang putih, atau telur: memakai harga minggu ini dari PIHPS sama baiknya atau lebih baik daripada model kami.
 - Tujuan utamanya menekan biaya belanja: hasil simulasi belum menunjukkan penghematan berarti dibanding kebiasaan membeli bertahap.

@@ -21,7 +21,7 @@ FROM harga_mentah;
 SELECT SUM(trim(harga) GLOB '*[^0-9]*') AS harga_bukan_angka,
        SUM(CAST(harga AS INTEGER) <= 0) AS harga_nol_atau_negatif,
        SUM(CAST(harga AS INTEGER) < 5000 OR CAST(harga AS INTEGER) > 200000) AS di_luar_5rb_200rb,
-       SUM(tanggal < '2025-01-01' OR tanggal > '2026-11-26') AS tanggal_luar_rentang,
+       SUM(tanggal < '2025-01-01' OR tanggal > date('now', '+1 day')) AS tanggal_luar_rentang,
        SUM(strftime('%w', tanggal) IN ('0', '6')) AS jatuh_akhir_pekan
 FROM harga_mentah;
 

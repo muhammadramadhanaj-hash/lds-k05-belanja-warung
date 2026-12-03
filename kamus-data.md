@@ -59,7 +59,7 @@ Kolom yang dibuat database:
 [2025](https://www.kemenkopmk.go.id/pemerintah-tetapkan-hari-libur-nasional-dan-cuti-bersama-tahun-2025),
 [tambahan cuti 18 Agustus 2025](https://www.kemenkopmk.go.id/pemerintah-tetapkan-cuti-bersama-18-agustus-2025-untuk-peringatan-hut-ke-80-ri),
 [2026](https://www.kemenkopmk.go.id/pemerintah-tetapkan-17-hari-libur-nasional-dan-8-hari-cuti-bersama-tahun-2026).
-Daftar 2027 tidak dimuat karena data harga belum sampai 2027.
+Daftar 2027 (26 baris) ditambahkan pada tugas besar dari [siaran pers 2027](https://www.kemenkopmk.go.id/index.php/node/6444) yang dibuka 27 November 2026.
 
 ## Tabel hasil model dan saran (TK3)
 
@@ -71,6 +71,7 @@ Daftar 2027 tidak dimuat karena data harga belum sampai 2027.
 | prediksi_depan | awal_minggu, kode_daerah, kode_komoditas, harga_terakhir, prediksi, batas_bawah, batas_atas, metode | prediksi minggu depan | model/latih.py |
 | saran | awal_minggu, kode_daerah, kode_komoditas, beli_awal_kg, beli_tunda_kg, dikurangi_kg, harga_awal, harga_tunda, perubahan_persen, total_daerah, anggaran | saran belanja | preskriptif/saran_belanja.py |
 | simulasi | kode_daerah, strategi, total_biaya | biaya belanja 20 minggu uji | preskriptif/saran_belanja.py |
+| evaluasi_ulang | awal_minggu, kode_komoditas, jumlah_daerah, mae_model, mae_baseline, koefisien_dilatih_sampai, catatan | penilaian pada minggu yang baru masuk | model/evaluasi_ulang.py |
 
 ## Perubahan dari sumber
 - Tabel sumber berbentuk lebar (satu kolom per tanggal); diubah menjadi satu baris per tanggal, komoditas, dan daerah.
