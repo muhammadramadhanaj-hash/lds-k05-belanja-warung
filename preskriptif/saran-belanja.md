@@ -24,12 +24,12 @@ Anggaran paling banyak Rp750.000 per minggu.
 
 | Bahan | Prediksi perubahan | Beli awal minggu | Beli pertengahan minggu | Dikurangi | Perkiraan biaya |
 |---|---:|---:|---:|---:|---:|
-| Bawang Merah Ukuran Sedang | +0.6% | 0,75 kg | 2,25 kg | 0 kg | Rp93.588 |
+| Bawang Merah Ukuran Sedang | +0.6% | 0,75 kg | 2,25 kg | 0 kg | Rp93.604 |
 | Bawang Putih Ukuran Sedang | +0.0% | 0,5 kg | 1 kg | 0 kg | Rp54.750 |
-| Cabai Merah Keriting | +1.6% | 0,5 kg | 1,5 kg | 0 kg | Rp112.558 |
-| Cabai Rawit Merah | +2.9% | 1,25 kg | 1,75 kg | 0 kg | Rp185.135 |
-| Telur Ayam Ras Segar | +0.0% | 2,75 kg | 7,25 kg | 0 kg | Rp262.500 |
-| **Total** | | | | | **Rp708.532** (anggaran Rp750.000) |
+| Cabai Merah Keriting | +1.6% | 0,5 kg | 1,5 kg | 0 kg | Rp115.345 |
+| Cabai Rawit Merah | +3.2% | 1,25 kg | 1,75 kg | 0 kg | Rp190.257 |
+| Telur Ayam Ras Segar | +0.0% | 2,75 kg | 7,25 kg | 0 kg | Rp264.000 |
+| **Total** | | | | | **Rp717.956** (anggaran Rp750.000) |
 
 Saran untuk 12 daerah: [saran-belanja.csv](saran-belanja.csv).
 

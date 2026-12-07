@@ -8,3 +8,4 @@ MAE: rata-rata lima bahan pada minggu terbaru yang dinilai (model / pembanding),
 | 2026-12-04 01.07 | 305 | 1 | 0 | 1.0% | - | OK; 1 harga lama direvisi sumber; data sampai 2026-12-03 |
 | 2026-12-04 01.07 | 0 | 0 | 0 | 1.5% | - | OK, tidak ada data baru |
 | 2026-12-04 01.33 | 0 | 0 | 0 | 1.5% | - | OK, tidak ada data baru |
+| 2026-12-07 11.08 | 60 | 0 | 0 | 1.4% | 1.576 / 1.407 (minggu 2026-11-30) | OK; data sampai 2026-12-04 |

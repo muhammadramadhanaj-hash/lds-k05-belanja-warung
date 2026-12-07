@@ -1,61 +1,61 @@
 awal_minggu,daerah,komoditas,beli_awal_kg,beli_tunda_kg,dikurangi_kg,harga_awal,harga_tunda,perubahan_persen,total_daerah,anggaran
-2026-12-07,Kab. Banyumas,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,39250.0,39171.0,-0.2,732276.0,750000.0
-2026-12-07,Kab. Banyumas,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,42750.0,42750.0,0.0,732276.0,750000.0
-2026-12-07,Kab. Banyumas,Cabai Merah Keriting,0.75,1.25,0.0,62500.0,64373.0,3.0,732276.0,750000.0
-2026-12-07,Kab. Banyumas,Cabai Rawit Merah,1.25,1.0,0.75,69750.0,72049.0,3.3,732276.0,750000.0
-2026-12-07,Kab. Banyumas,Telur Ayam Ras Segar,2.75,7.25,0.0,26400.0,26400.0,0.0,732276.0,750000.0
-2026-12-07,Kab. Boyolali,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,40750.0,39953.0,-1.96,734164.0,750000.0
-2026-12-07,Kab. Boyolali,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36750.0,36750.0,0.0,734164.0,750000.0
-2026-12-07,Kab. Boyolali,Cabai Merah Keriting,0.75,1.25,0.0,60625.0,61882.0,2.07,734164.0,750000.0
-2026-12-07,Kab. Boyolali,Cabai Rawit Merah,1.25,1.5,0.25,63125.0,65403.0,3.61,734164.0,750000.0
-2026-12-07,Kab. Boyolali,Telur Ayam Ras Segar,2.75,7.25,0.0,25875.0,25875.0,0.0,734164.0,750000.0
-2026-12-07,Kab. Cilacap,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,30563.0,30879.0,1.04,700292.0,750000.0
-2026-12-07,Kab. Cilacap,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36563.0,36563.0,0.0,700292.0,750000.0
-2026-12-07,Kab. Cilacap,Cabai Merah Keriting,0.5,1.5,0.0,52313.0,52329.0,0.03,700292.0,750000.0
-2026-12-07,Kab. Cilacap,Cabai Rawit Merah,0.75,2.25,0.0,60875.0,61775.0,1.48,700292.0,750000.0
-2026-12-07,Kab. Cilacap,Telur Ayam Ras Segar,2.75,7.25,0.0,26375.0,26375.0,0.0,700292.0,750000.0
-2026-12-07,Kab. Karanganyar,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,36125.0,35629.0,-1.37,725618.0,750000.0
-2026-12-07,Kab. Karanganyar,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,35500.0,35500.0,0.0,725618.0,750000.0
-2026-12-07,Kab. Karanganyar,Cabai Merah Keriting,0.75,1.25,0.0,52188.0,54212.0,3.88,725618.0,750000.0
-2026-12-07,Kab. Karanganyar,Cabai Rawit Merah,1.25,1.75,0.0,66250.0,67652.0,2.12,725618.0,750000.0
-2026-12-07,Kab. Karanganyar,Telur Ayam Ras Segar,2.75,7.25,0.0,25700.0,25700.0,0.0,725618.0,750000.0
-2026-12-07,Kab. Klaten,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,35063.0,34140.0,-2.63,708455.0,750000.0
-2026-12-07,Kab. Klaten,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,35188.0,35188.0,0.0,708455.0,750000.0
-2026-12-07,Kab. Klaten,Cabai Merah Keriting,0.75,1.25,0.0,51688.0,53231.0,2.99,708455.0,750000.0
-2026-12-07,Kab. Klaten,Cabai Rawit Merah,0.75,2.25,0.0,62000.0,62892.0,1.44,708455.0,750000.0
-2026-12-07,Kab. Klaten,Telur Ayam Ras Segar,2.75,7.25,0.0,25925.0,25925.0,0.0,708455.0,750000.0
-2026-12-07,Kab. Kudus,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,34688.0,34973.0,0.82,745898.0,750000.0
-2026-12-07,Kab. Kudus,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,38250.0,38250.0,0.0,745898.0,750000.0
-2026-12-07,Kab. Kudus,Cabai Merah Keriting,0.5,1.5,0.0,62188.0,63185.0,1.6,745898.0,750000.0
-2026-12-07,Kab. Kudus,Cabai Rawit Merah,1.25,1.25,0.5,80000.0,81859.0,2.32,745898.0,750000.0
-2026-12-07,Kab. Kudus,Telur Ayam Ras Segar,2.75,7.25,0.0,25563.0,25563.0,0.0,745898.0,750000.0
-2026-12-07,Kab. Sragen,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,33750.0,33612.0,-0.41,680914.0,750000.0
-2026-12-07,Kab. Sragen,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,35750.0,35750.0,0.0,680914.0,750000.0
-2026-12-07,Kab. Sragen,Cabai Merah Keriting,0.75,1.25,0.0,49813.0,51201.0,2.79,680914.0,750000.0
-2026-12-07,Kab. Sragen,Cabai Rawit Merah,0.75,2.25,0.0,60625.0,61176.0,0.91,680914.0,750000.0
-2026-12-07,Kab. Sragen,Telur Ayam Ras Segar,2.75,7.25,0.0,24188.0,24188.0,0.0,680914.0,750000.0
-2026-12-07,Kab. Sukoharjo,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,35000.0,34827.0,-0.5,709571.0,750000.0
-2026-12-07,Kab. Sukoharjo,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36500.0,36500.0,0.0,709571.0,750000.0
-2026-12-07,Kab. Sukoharjo,Cabai Merah Keriting,0.75,1.25,0.0,53500.0,54710.0,2.26,709571.0,750000.0
-2026-12-07,Kab. Sukoharjo,Cabai Rawit Merah,1.25,1.75,0.0,60688.0,61979.0,2.13,709571.0,750000.0
-2026-12-07,Kab. Sukoharjo,Telur Ayam Ras Segar,2.75,7.25,0.0,25738.0,25738.0,0.0,709571.0,750000.0
-2026-12-07,Kab. Wonogiri,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,33000.0,32836.0,-0.5,699952.0,750000.0
-2026-12-07,Kab. Wonogiri,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,33500.0,33500.0,0.0,699952.0,750000.0
-2026-12-07,Kab. Wonogiri,Cabai Merah Keriting,0.75,1.25,0.0,53313.0,55224.0,3.59,699952.0,750000.0
-2026-12-07,Kab. Wonogiri,Cabai Rawit Merah,0.75,2.25,0.0,60625.0,61816.0,1.96,699952.0,750000.0
-2026-12-07,Kab. Wonogiri,Telur Ayam Ras Segar,2.75,7.25,0.0,25750.0,25750.0,0.0,699952.0,750000.0
-2026-12-07,Kota Semarang,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,31063.0,31241.0,0.57,708532.0,750000.0
-2026-12-07,Kota Semarang,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36500.0,36500.0,0.0,708532.0,750000.0
-2026-12-07,Kota Semarang,Cabai Merah Keriting,0.5,1.5,0.0,55625.0,56497.0,1.57,708532.0,750000.0
-2026-12-07,Kota Semarang,Cabai Rawit Merah,1.25,1.75,0.0,60688.0,62443.0,2.89,708532.0,750000.0
-2026-12-07,Kota Semarang,Telur Ayam Ras Segar,2.75,7.25,0.0,26250.0,26250.0,0.0,708532.0,750000.0
-2026-12-07,Kota Surakarta (Solo),Bawang Merah Ukuran Sedang,0.75,2.25,0.0,33875.0,33759.0,-0.34,713398.0,750000.0
-2026-12-07,Kota Surakarta (Solo),Bawang Putih Ukuran Sedang,0.5,1.0,0.0,38000.0,38000.0,0.0,713398.0,750000.0
-2026-12-07,Kota Surakarta (Solo),Cabai Merah Keriting,0.5,1.5,0.0,53313.0,53832.0,0.97,713398.0,750000.0
-2026-12-07,Kota Surakarta (Solo),Cabai Rawit Merah,0.75,2.25,0.0,57688.0,58329.0,1.11,713398.0,750000.0
-2026-12-07,Kota Surakarta (Solo),Telur Ayam Ras Segar,2.75,7.25,0.0,27313.0,27313.0,0.0,713398.0,750000.0
-2026-12-07,Kota Tegal,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,36250.0,36518.0,0.74,736203.0,750000.0
-2026-12-07,Kota Tegal,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36250.0,36250.0,0.0,736203.0,750000.0
-2026-12-07,Kota Tegal,Cabai Merah Keriting,0.75,1.25,0.0,66250.0,67935.0,2.54,736203.0,750000.0
-2026-12-07,Kota Tegal,Cabai Rawit Merah,1.25,1.25,0.5,71250.0,73645.0,3.36,736203.0,750000.0
-2026-12-07,Kota Tegal,Telur Ayam Ras Segar,2.75,7.25,0.0,25675.0,25675.0,0.0,736203.0,750000.0
+2026-12-07,Kab. Banyumas,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,39250.0,39200.0,-0.13,735071.0,750000.0
+2026-12-07,Kab. Banyumas,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,42750.0,42750.0,0.0,735071.0,750000.0
+2026-12-07,Kab. Banyumas,Cabai Merah Keriting,0.75,1.25,0.0,63500.0,65555.0,3.24,735071.0,750000.0
+2026-12-07,Kab. Banyumas,Cabai Rawit Merah,1.25,1.0,0.75,69800.0,72790.0,4.28,735071.0,750000.0
+2026-12-07,Kab. Banyumas,Telur Ayam Ras Segar,2.75,7.25,0.0,26370.0,26370.0,0.0,735071.0,750000.0
+2026-12-07,Kab. Boyolali,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,40750.0,39982.0,-1.88,741258.0,750000.0
+2026-12-07,Kab. Boyolali,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36750.0,36750.0,0.0,741258.0,750000.0
+2026-12-07,Kab. Boyolali,Cabai Merah Keriting,0.75,1.25,0.0,61750.0,63135.0,2.24,741258.0,750000.0
+2026-12-07,Kab. Boyolali,Cabai Rawit Merah,1.25,1.5,0.25,64000.0,66719.0,4.25,741258.0,750000.0
+2026-12-07,Kab. Boyolali,Telur Ayam Ras Segar,2.75,7.25,0.0,26030.0,26030.0,0.0,741258.0,750000.0
+2026-12-07,Kab. Cilacap,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,30550.0,30890.0,1.11,708635.0,750000.0
+2026-12-07,Kab. Cilacap,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36550.0,36550.0,0.0,708635.0,750000.0
+2026-12-07,Kab. Cilacap,Cabai Merah Keriting,0.5,1.5,0.0,54300.0,54138.0,-0.3,708635.0,750000.0
+2026-12-07,Kab. Cilacap,Cabai Rawit Merah,1.25,1.75,0.0,61450.0,62814.0,2.22,708635.0,750000.0
+2026-12-07,Kab. Cilacap,Telur Ayam Ras Segar,2.75,7.25,0.0,26630.0,26630.0,0.0,708635.0,750000.0
+2026-12-07,Kab. Karanganyar,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,35900.0,35449.0,-1.26,731094.0,750000.0
+2026-12-07,Kab. Karanganyar,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,35500.0,35500.0,0.0,731094.0,750000.0
+2026-12-07,Kab. Karanganyar,Cabai Merah Keriting,0.75,1.25,0.0,52750.0,55000.0,4.27,731094.0,750000.0
+2026-12-07,Kab. Karanganyar,Cabai Rawit Merah,1.25,1.75,0.0,67250.0,69076.0,2.72,731094.0,750000.0
+2026-12-07,Kab. Karanganyar,Telur Ayam Ras Segar,2.75,7.25,0.0,25790.0,25790.0,0.0,731094.0,750000.0
+2026-12-07,Kab. Klaten,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,35100.0,34199.0,-2.57,713332.0,750000.0
+2026-12-07,Kab. Klaten,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,35200.0,35200.0,0.0,713332.0,750000.0
+2026-12-07,Kab. Klaten,Cabai Merah Keriting,0.75,1.25,0.0,52600.0,54272.0,3.18,713332.0,750000.0
+2026-12-07,Kab. Klaten,Cabai Rawit Merah,1.25,1.75,0.0,62750.0,64075.0,2.11,713332.0,750000.0
+2026-12-07,Kab. Klaten,Telur Ayam Ras Segar,2.75,7.25,0.0,25940.0,25940.0,0.0,713332.0,750000.0
+2026-12-07,Kab. Kudus,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,34750.0,35056.0,0.88,729736.0,750000.0
+2026-12-07,Kab. Kudus,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,38250.0,38250.0,0.0,729736.0,750000.0
+2026-12-07,Kab. Kudus,Cabai Merah Keriting,0.75,1.25,0.0,62250.0,63655.0,2.26,729736.0,750000.0
+2026-12-07,Kab. Kudus,Cabai Rawit Merah,1.25,1.0,0.75,80500.0,83040.0,3.16,729736.0,750000.0
+2026-12-07,Kab. Kudus,Telur Ayam Ras Segar,2.75,7.25,0.0,25750.0,25750.0,0.0,729736.0,750000.0
+2026-12-07,Kab. Sragen,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,34000.0,33867.0,-0.39,686810.0,750000.0
+2026-12-07,Kab. Sragen,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,35750.0,35750.0,0.0,686810.0,750000.0
+2026-12-07,Kab. Sragen,Cabai Merah Keriting,0.75,1.25,0.0,50350.0,51947.0,3.17,686810.0,750000.0
+2026-12-07,Kab. Sragen,Cabai Rawit Merah,0.75,2.25,0.0,61250.0,62245.0,1.62,686810.0,750000.0
+2026-12-07,Kab. Sragen,Telur Ayam Ras Segar,2.75,7.25,0.0,24280.0,24280.0,0.0,686810.0,750000.0
+2026-12-07,Kab. Sukoharjo,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,35000.0,34852.0,-0.42,715855.0,750000.0
+2026-12-07,Kab. Sukoharjo,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36500.0,36500.0,0.0,715855.0,750000.0
+2026-12-07,Kab. Sukoharjo,Cabai Merah Keriting,0.75,1.25,0.0,54200.0,55600.0,2.58,715855.0,750000.0
+2026-12-07,Kab. Sukoharjo,Cabai Rawit Merah,1.25,1.75,0.0,61850.0,63472.0,2.62,715855.0,750000.0
+2026-12-07,Kab. Sukoharjo,Telur Ayam Ras Segar,2.75,7.25,0.0,25790.0,25790.0,0.0,715855.0,750000.0
+2026-12-07,Kab. Wonogiri,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,32950.0,32814.0,-0.41,702763.0,750000.0
+2026-12-07,Kab. Wonogiri,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,33650.0,33650.0,0.0,702763.0,750000.0
+2026-12-07,Kab. Wonogiri,Cabai Merah Keriting,0.75,1.25,0.0,53250.0,55548.0,4.32,702763.0,750000.0
+2026-12-07,Kab. Wonogiri,Cabai Rawit Merah,1.25,1.75,0.0,61150.0,62820.0,2.73,702763.0,750000.0
+2026-12-07,Kab. Wonogiri,Telur Ayam Ras Segar,2.75,7.25,0.0,25800.0,25800.0,0.0,702763.0,750000.0
+2026-12-07,Kota Semarang,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,31050.0,31252.0,0.65,717956.0,750000.0
+2026-12-07,Kota Semarang,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36500.0,36500.0,0.0,717956.0,750000.0
+2026-12-07,Kota Semarang,Cabai Merah Keriting,0.5,1.5,0.0,57000.0,57896.0,1.57,717956.0,750000.0
+2026-12-07,Kota Semarang,Cabai Rawit Merah,1.25,1.75,0.0,62250.0,64254.0,3.22,717956.0,750000.0
+2026-12-07,Kota Semarang,Telur Ayam Ras Segar,2.75,7.25,0.0,26400.0,26400.0,0.0,717956.0,750000.0
+2026-12-07,Kota Surakarta (Solo),Bawang Merah Ukuran Sedang,0.75,2.25,0.0,34000.0,33899.0,-0.3,723045.0,750000.0
+2026-12-07,Kota Surakarta (Solo),Bawang Putih Ukuran Sedang,0.5,1.0,0.0,38000.0,38000.0,0.0,723045.0,750000.0
+2026-12-07,Kota Surakarta (Solo),Cabai Merah Keriting,0.5,1.5,0.0,54550.0,55108.0,1.02,723045.0,750000.0
+2026-12-07,Kota Surakarta (Solo),Cabai Rawit Merah,0.75,2.25,0.0,59750.0,60455.0,1.18,723045.0,750000.0
+2026-12-07,Kota Surakarta (Solo),Telur Ayam Ras Segar,2.75,7.25,0.0,27350.0,27350.0,0.0,723045.0,750000.0
+2026-12-07,Kota Tegal,Bawang Merah Ukuran Sedang,0.75,2.25,0.0,36417.0,36700.0,0.78,742802.0,750000.0
+2026-12-07,Kota Tegal,Bawang Putih Ukuran Sedang,0.5,1.0,0.0,36250.0,36250.0,0.0,742802.0,750000.0
+2026-12-07,Kota Tegal,Cabai Merah Keriting,0.75,1.25,0.0,66250.0,68391.0,3.23,742802.0,750000.0
+2026-12-07,Kota Tegal,Cabai Rawit Merah,1.25,1.25,0.5,72083.0,75008.0,4.06,742802.0,750000.0
+2026-12-07,Kota Tegal,Telur Ayam Ras Segar,2.75,7.25,0.0,25950.0,25950.0,0.0,742802.0,750000.0
