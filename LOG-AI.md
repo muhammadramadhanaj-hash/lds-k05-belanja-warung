@@ -4,7 +4,7 @@ Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa. Centan
 
 ## 14 Des 2026, Kelompok 5: dasbor online
 - Perintah: dasbor bisa diakses tanpa laptop menyala dan lewat HP; repo publik disetujui pengguna.
-- Hasil: repo publik `dapur-warung` berisi `index.html` (hasil ekspor dasbor) dan README, dengan GitHub Pages.
+- Hasil: repo publik `buku-dapur-warung-kelompok-5` (semula `dapur-warung`, diganti atas permintaan pengguna) berisi `index.html` (hasil ekspor dasbor) dan README, dengan GitHub Pages.
 - Pemeriksaan otomatis oleh AI: berkas yang diunggah tidak memuat nama anggota, NIM, email, token, atau path laptop.
 - Dicek manusia: `[ ] buka alamatnya di HP`
 
