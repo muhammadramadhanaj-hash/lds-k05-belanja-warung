@@ -15,20 +15,20 @@ Tautan memakai versi tag tiap tugas. Uji tiap tautan setelah Release terbit.
 | TK1 | [01-riset/rencana-dasbor.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/01-riset/rencana-dasbor.md), [scripts/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-1/scripts) | Kelompok 5 | Dasbor versi awal di `dashboard/index.html`, belum diperiksa anggota |
 | TK1 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/KENAPA-KAMI.md) v1 | Kelompok 5 | Draf, tangkapan layar ulasan ada; perlu diperiksa anggota |
 | TK1 | [HARNESS.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/HARNESS.md), [SKILL-TERPASANG.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/SKILL-TERPASANG.md) | Semua | Google Sheets dan bukti commit ada; uji skill dan uji file instruksi belum |
-| TK1 | [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
+| TK1 | [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-1/LOG-AI.md) | Semua | Saat rilis belum diisi; centang sesudahnya ada di [LOG-AI.md](LOG-AI.md) |
 | TK2 | [skema/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/skema) | Kelompok 5 | Draf |
 | TK2 | [etl/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/etl), [data/sumber/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/data/sumber) | Kelompok 5 | Diuji AI, perlu diuji anggota |
 | TK2 | [sql/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-2/sql): 5 deskriptif, 3 diagnostik, hasil, tafsiran | Kelompok 5 | Draf, tafsiran perlu diperiksa |
 | TK2 | [laporan-mutu-data.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/laporan-mutu-data.md) | Kelompok 5 | Penanganan perlu disetujui kelompok |
-| TK2 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/KENAPA-KAMI.md) v2, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
+| TK2 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/KENAPA-KAMI.md) v2, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-2/LOG-AI.md) | Semua | Saat rilis belum diisi; centang sesudahnya ada di [LOG-AI.md](LOG-AI.md) |
 
 | TK3 | [model/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/model), [hasil evaluasi](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/model/hasil-evaluasi.md) | Kelompok 5 | Draf; satu angka MAE perlu dicek anggota |
 | TK3 | [preskriptif/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/preskriptif) | Kelompok 5 | Draf; batasan masih asumsi simulasi |
 | TK3 | [dasbor/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/dasbor) | Kelompok 5 | Versi pertama, dijalankan lokal |
-| TK3 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/KENAPA-KAMI.md) v3, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
+| TK3 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/KENAPA-KAMI.md) v3, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/LOG-AI.md) | Semua | Saat rilis belum diisi; centang sesudahnya ada di [LOG-AI.md](LOG-AI.md) |
 | TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Data sampai 11 Desember; jalan terjadwal terbukti dua kali (7 dan 14 Desember) |
-| TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Memo minggu 14–20 Desember; belum dicocokkan anggota |
-| TB | [KENAPA-KAMI.md](KENAPA-KAMI.md) final, [laporan.pdf](laporan.pdf), [slide.pdf](slide.pdf) | Semua | Disusun AI, perlu diperiksa anggota |
+| TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Memo minggu 14–20 Desember; perlu dicocokkan ulang sesudah rujukan halaman diperbaiki |
+| TB | [KENAPA-KAMI.md](KENAPA-KAMI.md) final, [laporan.pdf](laporan.pdf), [slide.pdf](slide.pdf) | Semua | Disusun AI; centang pemeriksaan ada di [LOG-AI.md](LOG-AI.md) |
 | TB | README diuji orang di luar kelompok | Semua | Belum |
 
 ## Menjalankan dari nol

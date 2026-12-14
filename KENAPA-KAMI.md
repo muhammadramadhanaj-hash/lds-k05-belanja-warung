@@ -85,5 +85,5 @@ Pada halaman pembanding yang kami lihat, analisis seperti G1 dan G2, kisaran har
 ## Batas yang belum selesai
 
 - Kebutuhan, lama simpan, dan anggaran warung adalah asumsi simulasi. Belum ada wawancara atau uji dengan pemilik warung.
-- Kolom pemeriksaan manusia di [LOG-AI.md](LOG-AI.md) belum diisi.
+- Centang pemeriksaan di [LOG-AI.md](LOG-AI.md) diisi sesudah pekerjaan selesai; belum semuanya disertai nama pemeriksa atau bukti.
 - README belum diuji orang di luar kelompok.

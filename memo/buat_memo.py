@@ -90,12 +90,12 @@ def main():
                            ("ALIGN", (1, 0), (-1, -1), "RIGHT"), ("LEFTPADDING", (0, 0), (0, -1), 0)]))
     cerita += [t, Paragraph("Dasar angkanya", sub),
                Paragraph(f"<b>Yang terjadi.</b> Cabai merah keriting rata-rata {rp(dua[0][1])} per kg pada minggu yang mulai {tgl(dua[0][0])} (data sampai {tgl(sampai)}), "
-                         f"{'naik' if ubah >= 0 else 'turun'} {angka(abs(ubah), 1)}% dari minggu sebelumnya. (Dasbor: Apa yang terjadi)", isi),
+                         f"{'naik' if ubah >= 0 else 'turun'} {angka(abs(ubah), 1)}% dari minggu sebelumnya. (Dasbor: halaman Harga)", isi),
                Paragraph(f"<b>Yang menyertai.</b> Saat cabai rawit melonjak lebih dari 10% di satu daerah, {angka(ikut)}% daerah lain ikut melonjak; "
-                         f"saat tidak, hanya {angka(tidak)}%. Ini kejadian bersamaan, belum tentu sebab. (Dasbor: Mengapa)", isi),
+                         f"saat tidak, hanya {angka(tidak)}%. Ini kejadian bersamaan, belum tentu sebab. (Dasbor: halaman Kenapa naik?, pilih cabai rawit merah)", isi),
                Paragraph(f"<b>Minggu depan.</b> Cabai merah keriting diperkirakan {rp(p[0])} per kg, kemungkinan antara {rp(p[1])} dan {rp(p[2])}. "
-                         f"Pada uji sebelumnya, perkiraan untuk Semarang rata-rata meleset sekitar {rp(meleset)}. (Dasbor: Minggu depan)", isi),
-               Paragraph(f"<b>Tindakan.</b> Jumlah pada tabel di atas, dengan total {rp(total)}. (Dasbor: Saran belanja)", isi),
+                         f"Pada uji sebelumnya, perkiraan untuk Semarang rata-rata meleset sekitar {rp(meleset)}. (Dasbor: halaman Perkiraan)", isi),
+               Paragraph(f"<b>Tindakan.</b> Jumlah pada tabel di atas, dengan total {rp(total)}. (Dasbor: halaman Belanja minggu ini)", isi),
                Paragraph("Kapan saran ini tidak berlaku", sub),
                Paragraph("Kebutuhan, lama simpan, dan anggaran pada memo ini masih perkiraan kami, bukan angka dari warung Anda. "
                          "Harga yang dipakai adalah rata-rata pasar tradisional, bukan harga pedagang langganan. "

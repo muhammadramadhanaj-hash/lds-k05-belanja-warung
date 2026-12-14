@@ -1,7 +1,5 @@
 # CLAUDE.md
 
-_Draft awal._
-
 ## Tujuan proyek
 Sistem database dan dasbor harga bahan pangan untuk 12 kabupaten/kota Jawa Tengah yang tersedia di PIHPS, untuk membantu pemilik warung makan menentukan jumlah cabai rawit merah, cabai merah keriting, bawang merah, bawang putih, dan telur ayam yang dibeli tiap minggu.
 
@@ -21,7 +19,13 @@ Sistem database dan dasbor harga bahan pangan untuk 12 kabupaten/kota Jawa Tenga
 - `data/sampel/` sampel data
 - `data/mentah/` berkas asli (tidak di-commit)
 - `kamus-data.md` kamus data
-- `scripts/` skrip pengambilan data
+- `scripts/` skrip pengambilan data dan pemasang nyala otomatis
+- `data/sumber/` CSV siap muat
+- `skema/`, `etl/`, `sql/` database dan query
+- `model/`, `preskriptif/` prediksi dan saran belanja
+- `dasbor/` dasbor yang membaca database (`dashboard/` adalah versi awal)
+- `memo/`, `laporan/` penyusun memo, laporan, dan slide
+- `log/` log pembaruan data
 
 ## Kebiasaan mengisi Log AI
 Setiap pekerjaan AI yang hasilnya masuk repo dicatat di `LOG-AI.md`: tanggal, nama anggota, perintah, hasil, dan yang dicek manusia. AI tidak boleh mengisi bagian "Dicek" atas nama manusia.

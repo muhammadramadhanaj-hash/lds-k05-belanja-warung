@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa. Centang diisi Muhammad Ramadhan; tulisan nama di belakang centang ditambahkan dengan bantuan AI atas permintaannya (14 Des 2026).
 
+## 14 Des 2026, Kelompok 5: pemeriksaan terhadap brief
+- Perintah: cek TK1 sampai tugas besar terhadap brief, lalu perbaiki yang salah.
+- Hasil: rujukan halaman dasbor di `memo-keputusan.pdf` diperbarui; catatan basi di README dan `KENAPA-KAMI.md` dibetulkan; `CLAUDE.md` tanpa label draf dan struktur foldernya dilengkapi.
+- Pemeriksaan otomatis oleh AI: berkas wajib tiap rilis ada; `tugas-2` dan `tugas-3` dibangun ulang dari nol; angka memo sama dengan dasbor.
+- Dicek manusia: `[ ] baca ulang memo`
+
 ## 14 Des 2026, Kelompok 5: dasbor online
 - Perintah: dasbor bisa diakses tanpa laptop menyala dan lewat HP; repo publik disetujui pengguna.
 - Hasil: repo publik `buku-dapur-warung-kelompok-5` (semula `dapur-warung`, diganti atas permintaan pengguna) berisi `index.html` (hasil ekspor dasbor) dan README, dengan GitHub Pages.
