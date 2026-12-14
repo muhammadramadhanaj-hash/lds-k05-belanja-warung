@@ -73,6 +73,8 @@ Angka ini bertambah setiap pembaruan. Catatan: `data/mentah/` tidak ada di repo;
 
 **Diuji orang di luar kelompok:** belum.
 
+**Cara paling mudah di Windows:** klik dua kali `Buka-Dasbor.bat`. Berkas itu menyiapkan data, membuat `dasbor.html`, lalu membukanya. Tidak ada server yang harus dibiarkan menyala.
+
 ## Pembaruan data terjadwal
 `etl/perbarui.py` mengambil data PIHPS (tanpa kunci API), memeriksa mutu, memuat, menilai ulang model, menyusun saran, lalu menambah satu baris di [log/pembaruan.md](log/pembaruan.md).
 
