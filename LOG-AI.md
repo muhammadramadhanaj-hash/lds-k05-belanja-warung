@@ -11,8 +11,8 @@ Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa. Centan
 ## 14 Des 2026, Kelompok 5: dasbor menyala otomatis
 - Perintah: buat dasbor bisa menyala terus.
 - Hasil: `scripts/pasang_otomatis.py`, dipasang di laptop anggota (berkas `Dasbor Warung.cmd` di folder Startup Windows); `dasbor/app.py` bisa jalan tanpa jendela.
-- Pemeriksaan otomatis oleh AI: dasbor tetap terbuka setelah terminal ditutup. Nyala sesudah laptop dihidupkan ulang belum diuji.
-- Dicek manusia: `[x] hidupkan ulang laptop lalu buka alamatnya`
+- Pemeriksaan otomatis oleh AI: dasbor tetap terbuka setelah terminal ditutup. Sesudah laptop dinyalakan ulang (14 Des 23.38), dasbor menyala sendiri pukul 23.39.
+- Dicek manusia: `[x] hidupkan ulang laptop lalu buka alamatnya (Ramadhan)`
 
 ## 14 Des 2026, Kelompok 5: tampilan baru dan dua fitur
 - Perintah: buat banyak perbedaan dengan dasbor kelompok lain, lebih bagus, dan tambah dua fitur.
