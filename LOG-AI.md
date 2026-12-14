@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 15 Des 2026, Kelompok 5: tampilan baru dan dua fitur
+- Perintah: buat banyak perbedaan dengan dasbor kelompok lain, lebih bagus, dan tambah dua fitur.
+- Hasil: tema buku dapur, halaman pertama Belanja, peta blok warna tanpa titik, halaman "Modal per porsi" (resep ke daftar belanja), dan "Rapor perkiraan". Resep, harga jual, dan porsi awal adalah contoh buatan AI.
+- Pemeriksaan otomatis oleh AI: 480 kombinasi tanpa nilai rusak; resep mengubah biaya dan daftar belanja; tampilan dicek pada layar lebar dan ponsel.
+- Dicek manusia: `[ ] coba modal per porsi dengan resep sendiri` `[ ] periksa rapor perkiraan`
+
 ## 14 Des 2026, Kelompok 5: catatan jalan terjadwal
 - Perintah: "Ya, perbarui" (teks masih menulis jadwal terbukti satu kali).
 - Hasil: `KENAPA-KAMI.md`, `README.md`, `laporan.pdf`, `slide.pdf` menyebut dua jalan terjadwal (7 dan 14 Desember).

@@ -56,7 +56,7 @@ python dasbor/app.py
 
 Buka http://127.0.0.1:8501. Tekan Ctrl+C untuk berhenti.
 
-Dasbor berisi tujuh halaman: peta, harga, tren, kenapa naik, minggu depan, belanja, dan data. Batas wilayah peta berasal dari geoBoundaries (BPS, WFP, OCHA; CC BY 3.0 IGO) dan disiapkan oleh `etl/siapkan_peta.py`. Untuk membukanya tanpa server, jalankan `python dasbor/app.py --ekspor` lalu buka `dasbor.html` yang dibuatnya.
+Dasbor berisi delapan halaman: belanja minggu ini, modal per porsi, harga, daerah (peta), tren, perkiraan beserta rapornya, kenapa naik, dan data. Batas wilayah peta berasal dari geoBoundaries (BPS, WFP, OCHA; CC BY 3.0 IGO) dan disiapkan oleh `etl/siapkan_peta.py`. Untuk membukanya tanpa server, jalankan `python dasbor/app.py --ekspor` lalu buka `dasbor.html` yang dibuatnya.
 
 `python etl/bangun.py` membangun database, melatih model, menilai ulang, dan menyusun saran. Untuk memeriksa jumlah baris, jalankan `python etl/muat.py`. Dengan data sampai 11 Desember 2026 hasilnya:
 
