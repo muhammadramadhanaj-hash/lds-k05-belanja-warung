@@ -31,7 +31,7 @@ Bukti ulasan: [tangkapan layar 27 November 2026](00-admin/bukti/pihps-app-ulasan
 
 Masa bukti ini baru 12 hari, lebih pendek daripada empat minggu yang diharapkan.
 
-**Pembaruan data** ([log](log/pembaruan.md)): data bertambah dari 26 November menjadi 11 Desember. Jalan terjadwal terbukti satu kali (Senin 7 Desember, sekitar lima jam terlambat dari jadwal 06.00 WIB). Jalan lain dipicu manual. Belum ada peringatan mutu pada data asli; penolakan data ganda dan harga tidak wajar hanya diuji pada salinan repo.
+**Pembaruan data** ([log](log/pembaruan.md)): data bertambah dari 26 November menjadi 11 Desember. Jalan terjadwal terbukti dua kali: Senin 7 Desember (sekitar 5 jam terlambat dari jadwal 06.00 WIB) dan Senin 14 Desember (sekitar 11,5 jam terlambat, tidak ada data baru karena sudah diambil manual paginya). Jalan lain dipicu manual. Belum ada peringatan mutu pada data asli; penolakan data ganda dan harga tidak wajar hanya diuji pada salinan repo.
 
 **Evaluasi ulang model** ([berkas](model/evaluasi-ulang.csv)), rata-rata 12 daerah, MAE dalam Rp/kg (model / pembanding "harga sama dengan minggu ini"):
 

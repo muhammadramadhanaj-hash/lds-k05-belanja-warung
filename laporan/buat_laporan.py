@@ -193,8 +193,8 @@ def laporan(x, t):
         P("4. Pembaruan terjadwal dan cek mutu", H2),
         P("etl/perbarui.py mengambil data, memeriksa mutu, memuat, menilai ulang model, menyusun saran, dan menulis satu "
           "baris log. Data tidak dimuat bila ada baris ganda, harga di luar Rp5.000 sampai Rp300.000, sel kosong di atas 5%, "
-          "atau satu daerah tanpa data. GitHub Actions menjalankannya tiap Senin 06.00 WIB. Jalan terjadwal terbukti pada "
-          "7 Desember (terlambat sekitar lima jam); jalan lain pada log ini dipicu manual."),
+          "atau satu daerah tanpa data. GitHub Actions menjalankannya tiap Senin 06.00 WIB. Jalan terjadwal terbukti dua kali: "
+          "7 Desember (terlambat sekitar 5 jam) dan 14 Desember (terlambat sekitar 11,5 jam); jalan lain pada log ini dipicu manual."),
         tabel(t["log"], [2.8 * cm, 1.4 * cm, 1.4 * cm, 1.1 * cm, 1.3 * cm, 3.6 * cm, 5.4 * cm], 7.5),
         P("5. Deskriptif: apa yang terjadi", H2),
         grafik(label, [("Cabai rawit merah", BIRU, deret("com_16")), ("Cabai merah keriting", ORANYE, deret("com_14"))], L, 190),
@@ -305,7 +305,7 @@ def slide(x, t):
         P("Alur: PIHPS → cek mutu → SQLite → analitik → dasbor dan memo."),
         P("Tabel: daerah, komoditas, kalender, hari_libur, harga."),
         P("Data ditolak bila ada baris ganda, harga tidak wajar, sel kosong di atas 5%, atau daerah tanpa data."),
-        P("Jalan terjadwal terbukti pada 7 Desember; jalan lain dipicu manual.", S)])
+        P("Jalan terjadwal terbukti dua kali, 7 dan 14 Desember, keduanya terlambat beberapa jam; jalan lain dipicu manual.", S)])
     label = [tgl(a)[:-5] for a, _ in x["mingguan"]["com_14"]][-30:]
     deret = lambda k: [v for _, v in x["mingguan"][k]][-30:]
     halaman("Apa yang terjadi: cabai paling bergejolak", [

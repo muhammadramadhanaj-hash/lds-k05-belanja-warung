@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 14 Des 2026, Kelompok 5: catatan jalan terjadwal
+- Perintah: "Ya, perbarui" (teks masih menulis jadwal terbukti satu kali).
+- Hasil: `KENAPA-KAMI.md`, `README.md`, `laporan.pdf`, `slide.pdf` menyebut dua jalan terjadwal (7 dan 14 Desember).
+- Pemeriksaan otomatis oleh AI: daftar jalan GitHub Actions menunjukkan dua jalan jenis `schedule`, keduanya berhasil.
+- Dicek manusia: `[ ] lihat tab Actions`
+
 ## 14 Des 2026, Kelompok 5: peta wilayah dan desain ulang dasbor
 - Perintah: peta tiru tampilan contoh; halaman lain jangan kaku dan jangan bikin pusing. Unduhan batas wilayah geoBoundaries (11 MB, CC BY 3.0 IGO) disetujui pengguna.
 - Hasil: `etl/siapkan_peta.py`, `data/sumber/peta-jateng.json`, `dasbor/templat.html` ditulis ulang. Cara kerja peta mengikuti contoh; kode dan data contoh tidak disalin.
