@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 14 Des 2026, Kelompok 5: dua fitur masuk laporan dan slide
+- Perintah: "Ya, tambahkan".
+- Hasil: `laporan.pdf` dan `slide.pdf` (13 halaman) memuat modal per porsi dan rapor perkiraan; pembagian bicara di slide tetap usulan AI.
+- Pemeriksaan otomatis oleh AI: angka modal per porsi dan rapor sama dengan dasbor.
+- Dicek manusia: `[ ] baca dua slide baru` `[ ] ganti resep contoh bila perlu`
+
 ## 14 Des 2026, Kelompok 5: dasbor menyala otomatis
 - Perintah: buat dasbor bisa menyala terus.
 - Hasil: `scripts/pasang_otomatis.py`, dipasang di laptop anggota (berkas `Dasbor Warung.cmd` di folder Startup Windows); `dasbor/app.py` bisa jalan tanpa jendela.

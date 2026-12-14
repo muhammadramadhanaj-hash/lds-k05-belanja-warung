@@ -28,6 +28,11 @@ BAHAN = {"com_16": "Cabai rawit merah", "com_14": "Cabai merah keriting", "com_1
 MEMO_LAMA = {"com_14": (56497, 48330, 66760), "com_16": (62443, 53658, 74394), "com_11": (31241, 29312, 33399),
              "com_12": (36500, 35438, 37340), "com_10": (26250, 25387, 27172)}
 
+# contoh resep pada dasbor (sama dengan RESEP_AWAL di dasbor/templat.html): nama, harga jual, biaya lain, porsi, gram
+RESEP = [("Nasi sambal telur", 12000, 4500, 40, {"com_16": 8, "com_14": 8, "com_11": 8, "com_12": 4, "com_10": 60}),
+         ("Ayam geprek (sambalnya)", 15000, 8500, 50, {"com_16": 15, "com_12": 5}),
+         ("Telur balado", 10000, 3500, 30, {"com_16": 4, "com_14": 12, "com_11": 8, "com_12": 3, "com_10": 60})]
+
 
 def tgl(s):
     d = date.fromisoformat(s)
@@ -54,7 +59,7 @@ def gaya(nama, ukuran, **kw):
 
 ISI = gaya("isi", 10, spaceAfter=6)
 H1 = gaya("h1", 18, fontName="Helvetica-Bold", textColor=BIRU, spaceAfter=8)
-H2 = gaya("h2", 12.5, fontName="Helvetica-Bold", textColor=BIRU, spaceBefore=10, spaceAfter=6)
+H2 = gaya("h2", 12.5, fontName="Helvetica-Bold", textColor=BIRU, spaceBefore=10, spaceAfter=6, keepWithNext=1)
 KECIL = gaya("kecil", 8, textColor=colors.HexColor("#666666"), spaceAfter=6)
 
 
@@ -112,6 +117,12 @@ def muat():
                                          "FROM saran WHERE kode_daerah = ?", d)}
     x["potong"] = [f"{BAHAN[r[0]].lower()} {r[1]:g} kg".replace(".", ",") for r in q(
         "SELECT kode_komoditas, dikurangi_kg FROM saran WHERE kode_daerah = ? AND dikurangi_kg > 0", d)]
+    x["rapor"] = {}
+    for k in BAHAN:
+        kolom = "model" if x["depan"][k][4] == "model" else "baseline"
+        selisih = [abs(t / a - 1) for a, t in q(f"SELECT aktual, {kolom} FROM prediksi_uji "
+                                                 "WHERE kode_daerah = ? AND kode_komoditas = ?", d, k)]
+        x["rapor"][k] = (sum(v <= .05 for v in selisih), sum(v <= .10 for v in selisih), len(selisih))
     con.close()
     log = (AKAR / "log" / "pembaruan.md").read_text(encoding="utf-8").splitlines()
     x["log"] = [[s.strip() for s in b.strip().strip("|").split("|")] for b in log if b.startswith("| 20")]
@@ -150,6 +161,16 @@ def isi_tabel(x):
     t["cek"] = [["Bahan", "Perkiraan", "Kisaran", "Kenyataan", "Dalam kisaran"]] + [
         [BAHAN[k], rp(p), f"{rp(lo)} sampai {rp(hi)}", rp(nyata[k]), "ya" if lo <= nyata[k] <= hi else "tidak"]
         for k, (p, lo, hi) in MEMO_LAMA.items()]
+    t["rapor"] = [["Bahan", "Meleset paling banyak 5%", "Meleset paling banyak 10%", "Nilai"]] + [
+        [BAHAN[k], f"{a} dari {n} minggu", f"{b} dari {n} minggu",
+         "Bisa diandalkan" if a >= .8 * n else "Cukup" if a >= .5 * n else "Hati-hati"]
+        for k, (a, b, n) in x["rapor"].items()]
+    t["porsi"] = [["Menu (contoh)", "Modal lima bahan", "Minggu depan", "Harga jual", "Sisa untung per porsi"]]
+    for nama, jual, lain, _, gram in RESEP:
+        kini = sum(g / 1000 * x["mingguan"][k][-1][1] for k, g in gram.items())
+        depan = sum(g / 1000 * x["depan"][k][1] for k, g in gram.items())
+        t["porsi"].append([nama, rp(kini), f"{'+' if depan >= kini else '-'}{rp(abs(depan - kini))}", rp(jual),
+                           rp(jual - lain - kini)])
     t["log"] = [["Waktu (WIB)", "Baris baru", "Direvisi", "Ganda", "Kosong", "MAE model / pembanding", "Status"]] + x["log"]
     return t
 
@@ -213,6 +234,11 @@ def laporan(x, t):
         tabel(t["ulang"], [2.6 * cm, 3.8 * cm, 2.4 * cm, 2.8 * cm, 5.4 * cm], 8),
         P(f"Perkiraan Kota Semarang untuk minggu mulai {tgl(x['depan']['com_14'][0])}:"),
         tabel(t["depan"], [4.6 * cm, 3 * cm, 5.8 * cm, 3.6 * cm]),
+        KeepTogether([
+            P("<b>Rapor perkiraan</b> (Kota Semarang, 20 minggu uji, cara yang sekarang dipakai tiap bahan):"),
+            tabel(t["rapor"], [4.8 * cm, 4.4 * cm, 4.4 * cm, 3.4 * cm])]),
+        P("Nilai \"Bisa diandalkan\" bila minimal 80% minggu meleset paling banyak 5%, \"Hati-hati\" bila kurang dari 50%. "
+          "Untuk cabai, pemilik warung sebaiknya membaca kisaran, bukan satu angka."),
         P("8. Preskriptif: saran belanja", H2),
         P("Bila perkiraan naik lebih dari 2%, beli di awal sebanyak yang tahan disimpan; selain itu cukup untuk dua hari. "
           "Jumlah dibulatkan ke 0,25 kg dan dipotong bila melebihi anggaran."),
@@ -220,6 +246,11 @@ def laporan(x, t):
         P(f"Total {rp(t['total'])} dari anggaran {rp(t['anggaran'])}. Pada simulasi 20 minggu, aturan ini hanya 0,02% lebih "
           "murah daripada belanja bertahap; selisih itu tidak cukup untuk menyatakan ada penghematan."),
         P(t["potong"]),
+        KeepTogether([
+            P("<b>Modal per porsi.</b> Dasbor mengubah resep menjadi modal per porsi dan daftar belanja seminggu. Resep, "
+              "harga jual, dan biaya lain di bawah adalah <b>contoh buatan, bukan data warung</b>."),
+            tabel(t["porsi"], [5 * cm, 3.2 * cm, 2.8 * cm, 2.6 * cm, 3.4 * cm])]),
+        P("Hanya lima bahan yang dihitung dari data; beras, minyak, gas, dan lainnya dimasukkan sebagai biaya lain."),
         KeepTogether([
             P("9. Memo keputusan diuji kenyataan", H2),
             P("Memo minggu 7 sampai 11 Desember (data sampai 3 Desember) dibandingkan dengan rata-rata harga Kota Semarang "
@@ -327,6 +358,14 @@ def slide(x, t):
         P(f"Total <b>{rp(t['total'])}</b> dari anggaran {rp(t['anggaran'])}."),
         P(t["potong"]),
         P("Simulasi 20 minggu: hanya 0,02% lebih murah daripada belanja bertahap. Penghematan belum terbukti.")])
+    halaman("Modal per porsi: dari resep ke daftar belanja", [
+        tbl("porsi", [0.3, 0.19, 0.16, 0.15, 0.2], 15), Spacer(1, 16),
+        P("Pemilik warung mengisi resep dan harga jual; dasbor menghitung modal, sisa untung, dan belanja seminggu."),
+        P("Resep dan harga jual di atas contoh buatan. Hanya lima bahan dihitung dari data.", S)])
+    halaman("Rapor perkiraan: kapan tebakan kami bisa dipercaya", [
+        tbl("rapor", [0.3, 0.26, 0.26, 0.18], 15), Spacer(1, 16),
+        P("Kota Semarang, 20 minggu uji. Bawang dan telur jarang meleset jauh; kedua cabai harus dibaca hati-hati."),
+        P("Kami menampilkan kelemahannya supaya pemilik tahu kapan perlu cek harga sendiri.")])
     akhir = max(r[0] for r in x["ulang"])
     ulang = {(r[0], r[1]): f"{ribu(r[2])} / {ribu(r[3])}" for r in x["ulang"]}
     pekan = sorted({r[0] for r in x["ulang"]})[-3:]
@@ -344,9 +383,9 @@ def slide(x, t):
     halaman("Kapan alternatif lebih baik", [P("• " + s) for s in ALTERNATIF])
     halaman("Siapa menjelaskan apa (usulan)", [
         tabel([["Anggota", "Bagian"],
-               [x["anggota"][0][0], "Pengguna dan keputusan, pembaruan terjadwal, prediksi, memo"],
+               [x["anggota"][0][0], "Pengguna dan keputusan, pembaruan terjadwal, prediksi dan rapornya, memo"],
                [x["anggota"][1][0], "Data, database, analitik deskriptif, dasbor"],
-               [x["anggota"][2][0], "Analitik diagnostik, mutu data, saran belanja, kapan alternatif lebih baik"]],
+               [x["anggota"][2][0], "Diagnostik, mutu data, saran belanja dan modal per porsi, kapan alternatif lebih baik"]],
               [lebar * 0.36, lebar * 0.64], 15),
         Spacer(1, 16), P("Demo: python dasbor/app.py, lalu buka http://127.0.0.1:8501.")])
     kanvas.save()
