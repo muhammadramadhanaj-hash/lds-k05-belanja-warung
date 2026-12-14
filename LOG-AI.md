@@ -2,7 +2,7 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
-## 15 Des 2026, Kelompok 5: tampilan baru dan dua fitur
+## 14 Des 2026, Kelompok 5: tampilan baru dan dua fitur
 - Perintah: buat banyak perbedaan dengan dasbor kelompok lain, lebih bagus, dan tambah dua fitur.
 - Hasil: tema buku dapur, halaman pertama Belanja, peta blok warna tanpa titik, halaman "Modal per porsi" (resep ke daftar belanja), dan "Rapor perkiraan". Resep, harga jual, dan porsi awal adalah contoh buatan AI.
 - Pemeriksaan otomatis oleh AI: 480 kombinasi tanpa nilai rusak; resep mengubah biaya dan daftar belanja; tampilan dicek pada layar lebar dan ponsel.
