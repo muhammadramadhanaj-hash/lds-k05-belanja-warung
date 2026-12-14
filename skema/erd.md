@@ -41,7 +41,7 @@ erDiagram
 |---|---|---|
 | daerah | kode_daerah | 12 kabupaten/kota |
 | komoditas | kode_komoditas | 5 bahan |
-| kalender | tanggal | Semua tanggal 2025 dan 2026 |
+| kalender | tanggal | Semua tanggal 2025 sampai 2027 |
 | hari_libur | tanggal + nama | Libur nasional dan cuti bersama |
 | harga | tanggal + kode_daerah + kode_komoditas | Satu harga per hari, daerah, bahan |
 

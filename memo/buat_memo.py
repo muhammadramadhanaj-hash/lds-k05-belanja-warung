@@ -61,6 +61,10 @@ def main():
     meleset = con.execute("""SELECT mae_model FROM evaluasi WHERE kode_daerah = ? AND kode_komoditas = 'com_14'""", (d,)).fetchone()[0]
     menang = dict(con.execute("SELECT kode_komoditas, mae_model < mae_baseline FROM evaluasi WHERE kode_daerah IS NULL"))
     kalah = [PENDEK[k].lower() for k in PENDEK if not menang[k]]
+    # minggu penuh terbaru yang sudah dinilai ulang
+    pekan = con.execute("SELECT MAX(awal_minggu) FROM evaluasi_ulang").fetchone()[0]
+    lemah = dict(con.execute("SELECT kode_komoditas, mae_model >= mae_baseline FROM evaluasi_ulang WHERE awal_minggu = ?", (pekan,)))
+    kalah_baru = [PENDEK[k].lower() for k in PENDEK if lemah.get(k)]
     con.close()
 
     gaya = getSampleStyleSheet()
@@ -92,6 +96,8 @@ def main():
                Paragraph("Kebutuhan, lama simpan, dan anggaran pada memo ini masih perkiraan kami, bukan angka dari warung Anda. "
                          "Harga yang dipakai adalah rata-rata pasar tradisional, bukan harga pedagang langganan. "
                          f"Perkiraan harga tidak lebih baik daripada menganggap harga sama dengan minggu ini untuk {', '.join(kalah)}. "
+                         + (f"Pada minggu yang mulai {tgl(pekan)}, perkiraan juga kalah untuk {', '.join(kalah_baru)}; "
+                            "untuk bahan itu lebih aman berpegang pada harga hari ini. " if kalah_baru else "") +
                          "Pada uji kami, aturan beli ini hampir tidak menghemat biaya dibanding membeli bertahap. "
                          "Bila ada lonjakan mendadak, hari besar, atau stok pasar kosong, periksa harga langsung sebelum belanja.", isi),
                Spacer(1, 8),

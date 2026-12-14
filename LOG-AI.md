@@ -2,6 +2,13 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 14 Des 2026, Kelompok 5: penyelesaian tugas besar
+- Perintah: "ya kerjakan" (sisa tugas besar).
+- Hasil: pembaruan data dipicu manual di GitHub Actions (290 baris, data sampai 11 Desember); memo minggu 14–20 Desember; `KENAPA-KAMI.md` final; `laporan/`, `laporan.pdf`, `slide.pdf`; README.
+- Pemeriksaan otomatis oleh AI: biaya majoo, Google Workspace, Claude, rating aplikasi, dan halaman tagihan GitHub dibuka ulang; angka memo dibandingkan dengan dasbor; sistem dibangun dari salinan baru.
+- Pembagian bagian presentasi di slide adalah usulan AI.
+- Dicek manusia: `[ ] baca laporan` `[ ] baca KENAPA-KAMI` `[ ] cocokkan angka memo dengan dasbor` `[ ] setujui pembagian presentasi`
+
 ## 4 Des 2026, Kelompok 5: push dan aktivasi jadwal
 - Perintah: "Ya, push dan aktifkan" (izin workflow GitHub CLI disetujui pengguna).
 - Hasil: Pull Request `tugas-besar` digabung ke `main`; `perbarui-data` dijalankan manual di GitHub Actions dan berhasil, termasuk commit otomatis `107181f`; tag `tb-m1`.

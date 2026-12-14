@@ -26,9 +26,10 @@ Tautan memakai versi tag tiap tugas. Uji tiap tautan setelah Release terbit.
 | TK3 | [preskriptif/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/preskriptif) | Kelompok 5 | Draf; batasan masih asumsi simulasi |
 | TK3 | [dasbor/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/dasbor) | Kelompok 5 | Versi pertama, dijalankan lokal |
 | TK3 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/KENAPA-KAMI.md) v3, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/LOG-AI.md) | Semua | Kolom pemeriksaan manusia belum diisi |
-| TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Minggu 1: jalan manual di laptop dua kali dan di GitHub Actions sekali; jalan terjadwal belum terbukti |
-| TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Draf; belum dicocokkan anggota |
-| TB | README diuji kelompok lain, KENAPA-KAMI final, laporan, slide | Semua | Belum |
+| TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Data sampai 11 Desember; jalan terjadwal terbukti sekali (7 Desember) |
+| TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Memo minggu 14–20 Desember; belum dicocokkan anggota |
+| TB | [KENAPA-KAMI.md](KENAPA-KAMI.md) final, [laporan.pdf](laporan.pdf), [slide.pdf](slide.pdf) | Semua | Disusun AI, perlu diperiksa anggota |
+| TB | README diuji orang di luar kelompok | Semua | Belum |
 
 ## Menjalankan dari nol
 Perlu Git dan Python 3.12. Dari laptop kosong:
@@ -55,15 +56,15 @@ python dasbor/app.py
 
 Buka http://127.0.0.1:8501. Tekan Ctrl+C untuk berhenti.
 
-`python etl/bangun.py` membangun database, melatih model, menilai ulang, dan menyusun saran. Untuk memeriksa jumlah baris, jalankan `python etl/muat.py`. Dengan data sampai 3 Desember 2026 hasilnya:
+`python etl/bangun.py` membangun database, melatih model, menilai ulang, dan menyusun saran. Untuk memeriksa jumlah baris, jalankan `python etl/muat.py`. Dengan data sampai 11 Desember 2026 hasilnya:
 
 ```
 daerah 12
 komoditas 5
 kalender 1095
 hari_libur 79
-harga_mentah 29980
-harga 29980
+harga_mentah 30330
+harga 30330
 ```
 
 Angka ini bertambah setiap pembaruan. Catatan: `data/mentah/` tidak ada di repo; sistem memakai `data/sumber/` yang tidak berisi data pribadi.
@@ -101,6 +102,14 @@ python memo/buat_memo.py
 
 Hasil: [memo-keputusan.pdf](memo-keputusan.pdf). Dibuat ulang manual untuk minggu yang akan diserahkan, lalu dicocokkan dengan dasbor oleh anggota yang tidak menyusunnya.
 
+## Laporan dan slide
+
+```powershell
+python laporan/buat_laporan.py
+```
+
+Menulis [laporan.pdf](laporan.pdf) dan [slide.pdf](slide.pdf) dari database. Jalankan `python etl/bangun.py` dulu. Bagian perbandingan memo memakai minggu 7–11 Desember yang tetap.
+
 ## Query TK2
 `python etl/jalankan_query.py` menulis ulang `sql/hasil/` dengan data terbaru. Tafsiran di `sql/README.md` memakai data sampai 26 November 2026.
 
@@ -123,4 +132,5 @@ Hasil: [memo-keputusan.pdf](memo-keputusan.pdf). Dibuat ulang manual untuk mingg
 | `dashboard/` | Dasbor awal satu berkas HTML (data tertanam) |
 | `log/` | Log pembaruan data |
 | `memo/`, `memo-keputusan.pdf` | Skrip dan memo keputusan |
+| `laporan/`, `laporan.pdf`, `slide.pdf` | Skrip, laporan, dan slide tugas besar |
 | `CLAUDE.md` | Instruksi untuk AI |
