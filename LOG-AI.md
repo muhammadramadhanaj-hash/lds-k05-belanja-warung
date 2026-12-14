@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 14 Des 2026, Kelompok 5: dasbor versi baru
+- Perintah: dasbor lama kurang bagus; buat yang lebih canggih dan lebih banyak fitur, dengan satu berkas HTML contoh dari luar repo sebagai acuan.
+- Hasil: `dasbor/app.py`, `dasbor/data.py`, `dasbor/templat.html`. Rancangan dan kode ditulis baru; data, peta, dan kode contoh tidak disalin.
+- Pemeriksaan otomatis oleh AI: 540 kombinasi halaman, daerah, dan bahan tanpa nilai rusak; total saran 12 daerah sama dengan `preskriptif/saran_belanja.py`; tampilan dicek pada layar lebar dan ponsel.
+- Dicek manusia: `[ ] coba tiap halaman` `[ ] cocokkan angka dengan memo`
+
 ## 14 Des 2026, Kelompok 5: penyelesaian tugas besar
 - Perintah: "ya kerjakan" (sisa tugas besar).
 - Hasil: pembaruan data dipicu manual di GitHub Actions (290 baris, data sampai 11 Desember); memo minggu 14–20 Desember; `KENAPA-KAMI.md` final; `laporan/`, `laporan.pdf`, `slide.pdf`; README.

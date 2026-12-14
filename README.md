@@ -56,6 +56,8 @@ python dasbor/app.py
 
 Buka http://127.0.0.1:8501. Tekan Ctrl+C untuk berhenti.
 
+Dasbor berisi sembilan halaman: ringkasan, peta petak daerah, papan harga, tren, mengapa, minggu depan, kalkulator belanja, harga pedagang saya, dan data. Untuk membukanya tanpa server, jalankan `python dasbor/app.py --ekspor` lalu buka `dasbor.html` yang dibuatnya.
+
 `python etl/bangun.py` membangun database, melatih model, menilai ulang, dan menyusun saran. Untuk memeriksa jumlah baris, jalankan `python etl/muat.py`. Dengan data sampai 11 Desember 2026 hasilnya:
 
 ```
