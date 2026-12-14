@@ -45,6 +45,7 @@ def kumpulkan(con):
             "SELECT IFNULL(kode_daerah, 0), kode_komoditas, jumlah_minggu, mae_baseline, mae_model FROM evaluasi")},
         "uji": uji,
         "ulang": q("SELECT awal_minggu, kode_komoditas, mae_model, mae_baseline, catatan FROM evaluasi_ulang ORDER BY 1"),
+        "peta": json.loads((AKAR / "data" / "sumber" / "peta-jateng.json").read_text(encoding="utf-8")),
         "janggal": q("SELECT h.tanggal, d.nama, k.nama, h.harga FROM harga h JOIN daerah d USING (kode_daerah) "
                      "JOIN komoditas k USING (kode_komoditas) WHERE h.janggal = 1 ORDER BY 1"),
         "baris": q("SELECT COUNT(*) FROM harga")[0][0],

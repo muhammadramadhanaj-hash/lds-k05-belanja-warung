@@ -3,184 +3,201 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dapur Data — Belanja Warung Jawa Tengah</title>
+<title>Dapur Data — Harga Bahan Warung Jawa Tengah</title>
 <style>
-:root{color-scheme:light;--page:#f6f5f2;--card:#ffffff;--text:#191919;--muted:#666666;--grid:#e7e7e7;--axis:#c2c2c2;
---line:rgba(11,11,11,.10);--side:#12211d;--sidetext:#c9d6d1;--brand:#0f7a5a;--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;
---good:#006c10;--bad:#dc3c3d;--warn:#fbb315;--mid:#efefef;--shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(0,0,0,.05)}
-:root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--card:#191919;--text:#efefef;--muted:#9c9c9c;--grid:#303030;--axis:#474747;
---line:rgba(255,255,255,.10);--side:#0f1a17;--sidetext:#b9c8c2;--brand:#2fbf91;--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;
---good:#53c556;--bad:#eb6263;--mid:#383838;--shadow:none}
+:root{color-scheme:dark;--page:#0b151d;--head:#132532;--card:#11202b;--soft:#182d3b;--text:#eaf2f8;--muted:#93a8b8;--line:#22394a;
+--accent:#6fadf2;--on:#08131c;--land:#1b3645;--landline:#31536a;--sea:#0d2130;--diy:#101c26;--up:#ff7a75;--down:#4fd193;
+--s1:#4a9bf5;--s2:#f08140;--s3:#19bf9c;--s4:#e0a21c;--s5:#ea6aa4;--mid:#22394a}
+:root[data-theme=light]{color-scheme:light;--page:#f3f6f9;--head:#ffffff;--card:#ffffff;--soft:#eef3f7;--text:#14222d;--muted:#5d7182;--line:#dde6ed;
+--accent:#1f63c4;--on:#ffffff;--land:#e3edf3;--landline:#a9c1d2;--sea:#d5e6f1;--diy:#eceff2;--up:#c9302c;--down:#0b7d48;
+--s1:#2374d8;--s2:#e06820;--s3:#009b7c;--s4:#b77d00;--s5:#cf4a87;--mid:#e9eef2}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--text);font:14.5px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--text);font:16px/1.55 "Plus Jakarta Sans","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
-.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
-aside{background:var(--side);color:var(--sidetext);padding:18px 12px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:4px}
-.logo{display:flex;gap:10px;align-items:center;padding:0 8px 16px;color:#fff;font-weight:700;font-size:1.05rem}
-.logo i{width:34px;height:34px;border-radius:10px;background:var(--brand);display:grid;place-items:center;font-style:normal}
-.logo small{display:block;font-weight:400;font-size:.74rem;color:var(--sidetext)}
-aside button{background:none;border:0;text-align:left;padding:9px 12px;border-radius:9px;color:var(--sidetext);display:flex;gap:10px;align-items:center}
-aside button:hover{background:rgba(255,255,255,.07)}
-aside button[aria-current=page]{background:var(--brand);color:#fff;font-weight:600}
-aside .foot{margin-top:auto;font-size:.74rem;padding:8px}
-main{padding:0 26px 56px;min-width:0}
-.top{position:sticky;top:0;z-index:5;background:var(--page);display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.top h1{margin:0 auto 0 0;font-size:1.3rem}
-select,input[type=number],input[type=search],.btn{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:7px 11px}
-.btn:hover{border-color:var(--brand)}
-.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
-.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:2px;flex-wrap:wrap}
-.seg button{border:0;background:none;padding:5px 11px;border-radius:7px;color:var(--muted)}
-.seg button.on{background:var(--brand);color:#fff}
-.page{display:none}.page.on{display:block}
-.grid{display:grid;gap:16px;margin-top:16px}
-.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
-.g21{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);min-width:0}
-.card h2{margin:0 0 2px;font-size:1rem}
-.sub{color:var(--muted);font-size:.83rem;margin:0 0 10px}
-.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
-.tile .nm{font-size:.82rem;color:var(--muted);display:flex;gap:7px;align-items:center}
-.tile b{display:block;font-size:1.45rem;margin:2px 0}
-.dot{width:9px;height:9px;border-radius:3px;display:inline-block;flex:none}
-.up{color:var(--bad);white-space:nowrap}.down{color:var(--good);white-space:nowrap}
-.hero{background:linear-gradient(120deg,#0f5c45,#12211d);color:#fff;border:0}
-.hero .big{font-size:2.6rem;font-weight:700;line-height:1.1;margin:6px 0}
-.hero .sub{color:#cfe3db}
-.meter{height:10px;border-radius:9px;background:rgba(127,127,127,.25);overflow:hidden;margin:8px 0}
-.meter i{display:block;height:100%;background:var(--brand)}
-.hero .meter i{background:#6fe0b6}
-.meter i.over{background:var(--bad)}
-ul.plain{list-style:none;margin:0;padding:0}
-ul.plain li{display:flex;gap:10px;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line)}
-.scroll{overflow:auto;max-height:430px}
-table{width:100%;border-collapse:collapse;font-size:.85rem;font-variant-numeric:tabular-nums}
-th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th{position:sticky;top:0;background:var(--card);color:var(--muted);font-weight:600}
-th[data-sort]{cursor:pointer}
+header{position:sticky;top:0;z-index:10;background:var(--head);border-bottom:1px solid var(--line)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.brand{display:flex;align-items:center;gap:12px;padding-top:14px}
+.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(140deg,#2f7ae5,#19bf9c);display:grid;place-items:center;font-size:1.25rem}
+.brand b{display:block;font-size:1.15rem;line-height:1.2}.brand small{color:var(--muted);font-size:.8rem}
+.brand button{margin-left:auto}
+nav{display:flex;gap:4px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+nav button{border:0;background:none;color:var(--muted);padding:9px 15px;border-radius:12px;white-space:nowrap;font-weight:600;font-size:.93rem}
+nav button:hover{color:var(--text)}
+nav button[aria-current=page]{background:var(--soft);color:var(--accent)}
+main{padding-bottom:64px}
+.filter{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 4px;align-items:center}
+.pill,.btn,select,input[type=search],input[type=number]{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 16px}
+.pill{font-weight:600;font-size:.9rem;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,background .15s}
+.pill:hover{transform:translateY(-1px);border-color:var(--accent)}
+.pill.on{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.pill.on .dot{box-shadow:0 0 0 2px var(--on)}
+.btn{font-weight:600}.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on)}
+select{border-radius:12px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.page{display:none}.page.on{display:block;animation:muncul .3s ease}
+@keyframes muncul{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.page.on{animation:none}html{scroll-behavior:auto}}
+h1{font-size:clamp(1.35rem,3.4vw,1.95rem);line-height:1.25;margin:22px 0 4px;text-wrap:balance}
+h2{font-size:1.1rem;margin:0 0 4px}
+.lead{color:var(--muted);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin-top:16px;min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-top:16px}
+.cards .card{margin:0}
+button.card{text-align:left;transition:transform .15s,border-color .15s}
+button.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+button.card.sel{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.big{font-size:2rem;font-weight:800;line-height:1.2;margin:4px 0}
+.name{display:flex;align-items:center;gap:9px;font-weight:700}
+.muted{color:var(--muted);font-size:.88rem}
+.tag{display:inline-block;padding:3px 11px;border-radius:99px;font-size:.82rem;font-weight:700;background:var(--soft)}
+.up{color:var(--up)}.down{color:var(--down)}
+details{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 22px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;color:var(--accent)}
+details[open]{padding-bottom:18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.scroll{overflow:auto;max-height:420px}
+table{width:100%;border-collapse:collapse;font-size:.87rem;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--card)}
 th:first-child,td:first-child{text-align:left}
-tr.pick{cursor:pointer}tr.pick:hover td,tr.sel td{background:color-mix(in srgb,var(--brand) 10%,transparent)}
-.badge{display:inline-block;padding:1px 9px;border-radius:99px;font-size:.76rem;font-weight:600;border:1px solid var(--line)}
+.heat td{text-align:center;border:3px solid var(--card);border-radius:10px;padding:8px 4px;font-size:.8rem}
+.heat th{text-align:center}
 svg{display:block;width:100%;height:auto;overflow:visible}
-svg text{fill:var(--muted);font-size:11px}
-.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-bottom:6px}
-.legend span{display:flex;gap:6px;align-items:center}
-#tip{position:fixed;z-index:20;pointer-events:none;background:var(--card);border:1px solid var(--axis);border-radius:9px;padding:7px 10px;font-size:.8rem;box-shadow:0 8px 24px rgba(0,0,0,.18);display:none;max-width:280px;white-space:pre-line}
-.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(3,86px);gap:8px}
-.tiles button{border:2px solid transparent;border-radius:12px;padding:6px 8px;text-align:left;line-height:1.3;overflow:hidden}
-.tiles button.sel{border-color:var(--text)}
-.tiles b{display:block;font-size:.98rem}.tiles small{font-size:.74rem}
-.bars div{display:grid;grid-template-columns:minmax(0,138px) minmax(40px,1fr) auto;gap:10px;align-items:center;padding:3px 0;font-size:.83rem}
-.bars span i{display:block;height:11px;border-radius:0 4px 4px 0;background:var(--s1)}
-.bars span.b2 i{background:var(--s2)}
-.bars em{font-style:normal;text-align:right}
-.heat td{text-align:center;min-width:34px;border:2px solid var(--card);padding:6px 3px;font-size:.74rem}
-.heat th{font-size:.72rem;text-align:center}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
-.chips label{border:1px solid var(--line);border-radius:99px;padding:4px 11px;display:flex;gap:6px;align-items:center;cursor:pointer;background:var(--card);font-size:.84rem}
-input[type=range]{flex:1;min-width:160px;accent-color:var(--brand)}
-td input[type=number]{width:92px;padding:4px 7px;text-align:right}
-@media (max-width:1100px){.g5{grid-template-columns:repeat(3,minmax(0,1fr))}.g21,.g2{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:1500px){.pecah{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:760px){.app{grid-template-columns:minmax(0,1fr)}aside{position:static;height:auto;flex-direction:row;overflow-x:auto;padding:10px}
-aside .logo,aside .foot{display:none}aside button{white-space:nowrap}main{padding:0 12px 40px}.top{position:static}.g5{grid-template-columns:repeat(2,minmax(0,1fr))}
-.tiles{gap:4px}.tiles b{font-size:.78rem}.tiles small{display:none}.bars div{grid-template-columns:100px 1fr 80px}}
-@media print{aside,.top select,.top button,.tools,.noprint{display:none!important}.app{display:block}.card{box-shadow:none;break-inside:avoid}}
+svg text{fill:var(--muted);font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:.86rem;color:var(--muted);margin-bottom:8px}
+.legend span{display:flex;gap:7px;align-items:center}
+#tip{position:fixed;z-index:30;pointer-events:none;background:var(--head);border:1px solid var(--landline);border-radius:12px;padding:9px 13px;font-size:.84rem;box-shadow:0 10px 30px rgba(0,0,0,.3);display:none;white-space:pre-line;max-width:270px}
+input[type=range]{flex:1;min-width:150px;accent-color:var(--accent)}
+.map{position:relative;background:var(--sea);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:14px}
+.map svg{touch-action:none;cursor:grab;overflow:hidden}
+.map svg.drag{cursor:grabbing}
+.map path{stroke:var(--landline);stroke-width:1;vector-effect:non-scaling-stroke;fill:var(--land)}
+.map path.diy{fill:var(--diy)}
+.map path.data{cursor:pointer;transition:fill-opacity .2s}
+.map path.data:hover{fill-opacity:.6!important}
+.map path.sel{stroke:var(--text);stroke-width:2}
+.map circle{cursor:pointer;stroke:#06121b;transition:fill .25s}
+.map text{pointer-events:none;font-weight:700;fill:var(--text);paint-order:stroke;stroke:var(--sea);stroke-linejoin:round}
+.zoom{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:8px}
+.zoom button{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-size:1.25rem;font-weight:700}
+.hint{position:absolute;left:14px;bottom:12px;font-size:.78rem;color:var(--muted);background:var(--card);padding:5px 11px;border-radius:99px;opacity:.92}
+.scale{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-top:12px}
+.scale i{width:170px;height:10px;border-radius:9px;background:linear-gradient(90deg,#1a9d63,#f2b327,#d93a3a)}
+.mini{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.mini button{border:1px solid var(--line);background:var(--soft);border-radius:14px;padding:10px 12px;text-align:left;font-size:.83rem}
+.mini button.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.mini b{display:block;font-size:1.05rem}
+.rank button{display:grid;grid-template-columns:minmax(0,170px) minmax(30px,1fr) auto;gap:12px;align-items:center;width:100%;border:0;background:none;padding:6px 8px;border-radius:10px;text-align:left;font-size:.9rem}
+.rank button:hover,.rank button.on{background:var(--soft)}
+.rank i{display:block;height:10px;border-radius:9px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.duo>div{background:var(--soft);border-radius:16px;padding:14px 18px}
+.duo b{font-size:2.3rem;display:block;line-height:1.2}
+.bar{display:block;height:10px;border-radius:9px;background:var(--mid);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;border-radius:9px;background:var(--accent)}
+.kisar{position:relative;height:12px;border-radius:9px;margin:18px 0 10px;background:var(--soft)}
+.kisar i{position:absolute;top:0;bottom:0;border-radius:9px;opacity:.55}
+.kisar b{position:absolute;top:-4px;width:20px;height:20px;border-radius:50%;margin-left:-10px;border:3px solid var(--card)}
+.kisar s{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--text)}
+.ujung{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted)}
+.total{font-size:clamp(2.2rem,8vw,3.4rem);font-weight:800;line-height:1.15}
+.meter{height:14px;border-radius:9px;background:var(--soft);overflow:hidden;margin:10px 0}
+.meter i{display:block;height:100%;background:var(--down);transition:width .25s}
+.meter i.over{background:var(--up)}
+.item{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+.step{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border-radius:99px;padding:4px}
+.step button{width:34px;height:34px;border-radius:50%;border:0;background:var(--card);font-weight:800}
+.step span{min-width:62px;text-align:center;font-weight:700;font-size:.9rem}
+input[type=number]{border-radius:12px;width:130px}
+footer{color:var(--muted);font-size:.8rem;margin-top:36px;text-align:center}
+@media (max-width:720px){.mini{grid-template-columns:repeat(2,minmax(0,1fr))}.duo{grid-template-columns:1fr}.item{grid-template-columns:1fr auto}.item>div:nth-child(2){grid-row:2;grid-column:1/-1}
+.rank button{grid-template-columns:minmax(0,120px) minmax(30px,1fr) auto}.hint{display:none}.card{padding:16px}
+.filter{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.filter>*{flex:none}.filter select{order:-1;margin-left:0!important}}
+@media print{header,.filter,.zoom,.hint,.btn,.step button{display:none!important}.page.on{animation:none}}
 </style>
 </head>
 <body>
-<div class="app">
-<aside id="nav"></aside>
-<main>
-  <div class="top">
-    <h1 id="judul"></h1>
-    <select id="selD" aria-label="Daerah"></select>
-    <select id="selK" aria-label="Bahan"></select>
-    <button class="btn" id="tema" title="Ganti tema terang atau gelap">◐ Tema</button>
-    <button class="btn" onclick="window.print()">⎙ Cetak</button>
-  </div>
-
-  <section class="page" id="p-ringkasan">
-    <div class="grid g21"><div class="card hero" id="hero"></div><div class="card"><h2>Perlu diperhatikan</h2><p class="sub">Perubahan terbesar minggu terakhir, semua daerah</p><ul class="plain" id="alarm"></ul></div></div>
-    <div class="grid g5" id="kpi"></div>
-    <div class="grid g2 pecah"><div class="card"><h2>Harga 26 minggu terakhir</h2><p class="sub" id="ringSub"></p><div id="ringChart"></div></div>
-      <div class="card"><h2>Termurah dan termahal</h2><p class="sub">Minggu terakhir, antar 12 daerah</p><div class="scroll"><table id="ujung"></table></div></div></div>
-  </section>
+<header><div class="wrap">
+  <div class="brand"><span class="logo">🌶</span><div><b>Dapur Data</b><small>Harga bahan warung di Jawa Tengah</small></div><button class="btn" id="tema" aria-label="Ganti tema terang atau gelap">◐</button></div>
+  <nav id="nav"></nav>
+</div></header>
+<main class="wrap">
+  <div class="filter" id="filter"></div>
 
   <section class="page" id="p-peta">
-    <div class="grid g21">
-      <div class="card"><h2>Peta petak 12 daerah</h2><p class="sub">Letak petak hanya kira-kira (barat ke timur, utara ke selatan), bukan batas wilayah. Klik petak untuk memilih daerah.</p>
-        <div class="tools"><span class="seg" id="petaMode"></span></div>
-        <div class="tools"><button class="btn" id="putar">▶ Putar</button><input type="range" id="geser" aria-label="Minggu"><b id="petaPekan"></b></div>
-        <div class="tiles" id="tiles"></div><p class="sub" id="petaKet" style="margin-top:8px"></p></div>
-      <div class="card"><h2>Peringkat daerah</h2><p class="sub" id="rankSub"></p><div class="bars" id="rank"></div></div>
+    <h1 id="petaJudul"></h1>
+    <p class="lead">Klik titik atau wilayah untuk pindah daerah.</p>
+    <div class="row"><button class="btn" id="putar">▶ Putar 26 minggu</button><input type="range" id="geser" aria-label="Pilih minggu"><b id="petaPekan"></b></div>
+    <div class="map" id="map">
+      <svg id="msv" role="img" aria-label="Peta harga 12 kabupaten dan kota di Jawa Tengah"></svg>
+      <div class="zoom"><button id="zi" aria-label="Perbesar">+</button><button id="zo" aria-label="Perkecil">−</button><button id="zr" aria-label="Kembali ke tampilan awal">⤢</button></div>
+      <span class="hint">Seret untuk menggeser, gulir untuk memperbesar</span>
     </div>
+    <div class="scale">Termurah <i></i> Termahal <span id="skala"></span><span style="margin-left:auto"><input type="search" id="cari" list="daftarDaerah" placeholder="Cari daerah"><datalist id="daftarDaerah"></datalist></span></div>
+    <div class="card" id="pilihan"></div>
+    <div class="card"><h2>Dari termahal ke termurah</h2><p class="lead" id="rankSub"></p><div class="rank" id="rank"></div></div>
   </section>
 
-  <section class="page" id="p-papan">
-    <div class="grid g2 pecah">
-      <div class="card"><h2>Papan harga daerah terpilih</h2><p class="sub">Klik baris untuk memilih bahan</p><div class="tools">Bandingkan dengan <select id="selB"></select></div><div class="scroll"><table id="papan"></table></div></div>
-      <div class="card"><h2>Semua daerah × semua bahan</h2><p class="sub">Selisih terhadap rata-rata 12 daerah, minggu terakhir. Biru lebih murah, merah lebih mahal.</p><div class="tools"><input type="search" id="cari" placeholder="Cari daerah"><button class="btn" id="csvPapan">⤓ CSV</button></div><div class="scroll"><table id="matriks" class="heat"></table></div></div>
-    </div>
+  <section class="page" id="p-harga">
+    <h1 id="hargaJudul"></h1>
+    <div class="row lead">Dibandingkan dengan <select id="selB" aria-label="Bandingkan dengan"></select></div>
+    <div class="cards" id="hargaKartu"></div>
+    <details><summary>Lihat semua daerah dalam satu tabel</summary><p class="muted">Selisih terhadap rata-rata 12 daerah. Biru lebih murah, merah lebih mahal.</p><div class="scroll"><table class="heat" id="matriks"></table></div><p><button class="btn" id="csvPapan">⤓ Unduh CSV</button></p></details>
   </section>
 
   <section class="page" id="p-tren">
-    <div class="grid"><div class="card">
-      <h2>Tren harga</h2><p class="sub">Arahkan kursor ke grafik untuk melihat angkanya. Garis putus-putus menandai hari libur nasional.</p>
-      <div class="tools"><span class="seg" id="trMode"></span><span class="seg" id="trRentang"></span><span class="seg" id="trFrek"></span>
-        <label><input type="checkbox" id="trIndeks"> Indeks (awal = 100)</label><label><input type="checkbox" id="trMA"> Rata-rata bergerak</label><label><input type="checkbox" id="trLibur"> Hari libur</label><button class="btn" id="csvTren">⤓ CSV</button></div>
-      <div class="tools chips" id="trPilih"></div><div id="trChart"></div></div>
-      <div class="card"><h2>Ringkasan rentang yang tampil</h2><div class="scroll"><table id="trStat"></table></div></div></div>
+    <h1>Naik turunnya harga</h1>
+    <p class="lead">Arahkan kursor atau sentuh grafik untuk melihat angkanya.</p>
+    <div class="row" id="trMode"></div>
+    <div class="card"><div class="row" id="trRentang" style="margin-bottom:14px"></div><div class="row" id="trPilih" style="margin-bottom:12px"></div><div id="trChart"></div></div>
+    <div class="cards" id="trStat"></div>
+    <details><summary>Opsi lain</summary><div class="row">
+      <label><input type="checkbox" id="trHarian"> Data harian</label><label><input type="checkbox" id="trIndeks"> Samakan titik awal (indeks 100)</label><label><input type="checkbox" id="trMA"> Haluskan garis</label><label><input type="checkbox" id="trLibur"> Tandai hari libur</label><button class="btn" id="csvTren">⤓ Unduh CSV</button></div></details>
   </section>
 
-  <section class="page" id="p-mengapa">
-    <div class="grid g2">
-      <div class="card"><h2>Lonjakan menular antar daerah</h2><p class="sub">Persen daerah lain yang ikut naik di atas 10% pada minggu yang sama (query G2)</p><div class="legend"><span><i class="dot" style="background:var(--s1)"></i>daerah acuan naik</span><span><i class="dot" style="background:var(--s2)"></i>acuan tidak naik</span></div><div class="bars" id="g2"></div></div>
-      <div class="card"><h2>Apakah menjelang libur lebih sering naik?</h2><p class="sub">Persen minggu dengan kenaikan di atas 10% (query G1)</p><div class="legend"><span><i class="dot" style="background:var(--s1)"></i>menjelang atau saat libur</span><span><i class="dot" style="background:var(--s2)"></i>minggu lain</span></div><div class="bars" id="g1"></div></div>
-    </div>
-    <div class="grid"><div class="card"><h2>Kalender harga</h2><p class="sub" id="kalSub"></p><div class="scroll"><table class="heat" id="kalender"></table></div></div></div>
-    <div class="grid g2 pecah">
-      <div class="card"><h2>Bahan mana yang bergerak bersama?</h2><p class="sub">Korelasi perubahan mingguan di daerah terpilih. 1 = selalu searah, 0 = tidak berkaitan.</p><div class="scroll"><table class="heat" id="korel"></table></div></div>
-      <div class="card"><h2>Riwayat lonjakan</h2><p class="sub" id="lonSub"></p><div class="scroll"><table id="lonjak"></table></div></div>
-    </div>
-    <p class="sub">Semua angka di halaman ini menunjukkan kejadian yang bersamaan, bukan bukti sebab.</p>
+  <section class="page" id="p-kenapa">
+    <h1 id="kenapaJudul"></h1>
+    <p class="lead">Ini kejadian yang bersamaan, belum tentu sebab.</p>
+    <div class="card" id="cerita1"></div>
+    <div class="card" id="cerita2"></div>
+    <div class="card"><h2>Bulan apa biasanya naik?</h2><p class="lead" id="kalSub"></p><div class="scroll"><table class="heat" id="kalender"></table></div></div>
+    <details><summary>Riwayat lonjakan di daerah ini</summary><p class="muted" id="lonSub"></p><div class="scroll"><table id="lonjak"></table></div></details>
+    <details><summary>Bahan mana yang bergerak bersama?</summary><p class="muted">Korelasi perubahan mingguan. 1 berarti selalu searah, 0 berarti tidak berkaitan.</p><div class="scroll"><table class="heat" id="korel"></table></div></details>
   </section>
 
   <section class="page" id="p-depan">
-    <div class="grid g2 pecah">
-      <div class="card"><h2>Kisaran minggu depan</h2><p class="sub" id="depanSub"></p><div id="kisaran"></div></div>
-      <div class="card"><h2>Seberapa sering meleset?</h2><p class="sub">MAE uji 20 minggu di daerah terpilih, Rp per kg. Makin kecil makin baik.</p><div class="scroll"><table id="mae"></table></div></div>
-    </div>
-    <div class="grid"><div class="card"><h2 id="ujiJudul"></h2><p class="sub">Kenyataan dibandingkan model dan pembanding “sama dengan minggu sebelumnya”</p><div id="ujiChart"></div></div>
-      <div class="card"><h2>Evaluasi ulang pada minggu baru</h2><p class="sub">Rata-rata 12 daerah. Model dilatih ulang bila kalah dua minggu berturut-turut.</p><div class="scroll"><table id="ulang"></table></div></div></div>
+    <h1 id="depanJudul"></h1>
+    <p class="lead">Titik = perkiraan, batang = kisaran yang mungkin, garis tegak = harga minggu lalu.</p>
+    <div class="cards" id="depanKartu"></div>
+    <div class="card"><h2 id="ujiJudul"></h2><p class="lead" id="ujiSub"></p><div id="ujiChart"></div></div>
+    <details><summary>Angka uji dan penilaian ulang</summary><p class="muted">Rata-rata kesalahan (MAE) 20 minggu uji di daerah terpilih, Rp per kg.</p><div class="scroll"><table id="mae"></table></div><p class="muted">Penilaian ulang pada minggu yang baru masuk, rata-rata 12 daerah. Model dilatih ulang bila kalah dua minggu berturut-turut.</p><div class="scroll"><table id="ulang"></table></div></details>
   </section>
 
-  <section class="page" id="p-saran">
-    <div class="grid g21 pecah">
-      <div class="card"><h2>Kalkulator belanja</h2><p class="sub">Ubah kebutuhan, lama simpan, anggaran, atau ambang. Saran dihitung ulang langsung. Nilai awal sama dengan memo (asumsi simulasi).</p>
-        <div class="tools">Anggaran <input type="number" id="anggaran" step="10000" min="0"> Beli lebih awal bila naik di atas <input type="number" id="ambang" step="0.5" min="0" style="width:80px"> %<button class="btn" id="reset">Nilai awal</button></div>
-        <div class="scroll"><table id="kalk"></table></div></div>
-      <div class="card"><h2>Daftar belanja</h2><p class="sub" id="dafSub"></p><div id="dafTotal"></div><ul class="plain" id="daftar"></ul><div class="tools noprint" style="margin-top:12px"><button class="btn primary" id="salin">Salin daftar</button><span id="salinKet" class="sub"></span></div></div>
-    </div>
+  <section class="page" id="p-belanja">
+    <h1 id="belanjaJudul"></h1>
+    <div class="card"><div class="total" id="total"></div><div class="meter"><i id="meter"></i></div><div class="muted" id="sisa"></div>
+      <div class="row" style="margin-top:14px"><label for="anggaran">Anggaran</label><input type="range" id="geserAng" min="200000" max="2000000" step="10000" aria-label="Geser anggaran"><input type="number" id="anggaran" step="10000" min="0"></div></div>
+    <div class="card"><h2>Daftar belanja</h2><p class="muted">Tekan − atau + untuk mengubah kebutuhan seminggu.</p><div id="daftar"></div>
+      <div class="row" style="margin-top:14px"><button class="btn primary" id="salin">Salin untuk WhatsApp</button><button class="btn" id="reset">Kembalikan nilai awal</button><span class="muted" id="salinKet"></span></div></div>
+    <details><summary>Atur lama simpan dan batas naik</summary><p class="muted">Bila harga diperkirakan naik di atas batas, beli di awal sebanyak yang tahan disimpan.</p><div class="row"><label>Beli lebih awal bila naik di atas <input type="number" id="ambang" step="0.5" min="0" style="width:90px"> %</label></div><div id="simpanHari" class="row" style="margin-top:12px"></div></details>
+    <details><summary>Bandingkan dengan harga pedagang saya</summary><p class="muted">Isi harga yang benar-benar ditawarkan pedagang langganan. Catatan hanya tersimpan di peramban ini.</p><div class="scroll"><table id="saya"></table></div><div class="row" style="margin:12px 0"><button class="btn primary" id="simpan">Simpan catatan hari ini</button><button class="btn" id="csvSaya">⤓ CSV</button><button class="btn" id="hapus">Hapus catatan</button></div><div class="scroll"><table id="riwayat"></table></div></details>
+    <p class="muted" style="margin-top:14px">Kebutuhan, lama simpan, dan anggaran awal adalah asumsi simulasi. Pada uji 20 minggu, aturan ini hampir tidak lebih murah daripada belanja bertahap.</p>
   </section>
 
-  <section class="page" id="p-saya">
-    <div class="grid g2">
-      <div class="card"><h2>Harga pedagang saya</h2><p class="sub">Isi harga yang benar-benar ditawarkan pedagang langganan, lalu bandingkan dengan PIHPS. Catatan hanya tersimpan di peramban ini.</p><div class="scroll"><table id="saya"></table></div><div class="tools" style="margin-top:10px"><button class="btn primary" id="simpan">Simpan catatan hari ini</button></div></div>
-      <div class="card"><h2>Riwayat catatan</h2><p class="sub">Selisih positif berarti pedagang lebih mahal daripada rata-rata PIHPS</p><div class="tools"><button class="btn" id="csvSaya">⤓ CSV</button><button class="btn" id="hapus">Hapus semua</button></div><div class="scroll"><table id="riwayat"></table></div></div>
-    </div>
+  <section class="page" id="p-data">
+    <h1>Data dan pembaruan</h1>
+    <p class="lead" id="dataSub"></p>
+    <div class="card"><h2>Log pembaruan</h2><div class="scroll"><table id="log"></table></div></div>
+    <details><summary>Baris yang ditandai janggal</summary><p class="muted">Lonjakan sehari yang tidak bertahan. Disimpan, tidak dipakai analisis.</p><div class="scroll"><table id="janggal"></table></div></details>
+    <div class="card"><h2>Unduh dan sumber</h2><p><button class="btn primary" id="csvHarian">⤓ Harga harian daerah terpilih (CSV)</button></p>
+      <p class="muted">Harga: PIHPS Nasional, Bank Indonesia (rata-rata pasar tradisional), 12 kabupaten/kota. Izin pemakaian ulang tidak ditemukan di situs sumber.</p><p class="muted" id="sumberPeta"></p></div>
   </section>
-
-  <section class="page" id="p-sistem">
-    <div class="grid g5" id="sisKpi"></div>
-    <div class="grid"><div class="card"><h2>Log pembaruan data</h2><p class="sub">log/pembaruan.md</p><div class="scroll"><table id="log"></table></div></div></div>
-    <div class="grid g2"><div class="card"><h2>Baris yang ditandai janggal</h2><p class="sub">Lonjakan sehari yang tidak bertahan. Disimpan, tidak dipakai analisis.</p><div class="scroll"><table id="janggal"></table></div></div>
-      <div class="card"><h2>Unduh data</h2><p class="sub">Harga harian daerah terpilih, lima bahan</p><button class="btn primary" id="csvHarian">⤓ Unduh CSV harian</button><p class="sub" style="margin-top:14px">Sumber harga: PIHPS Nasional, Bank Indonesia (rata-rata pasar tradisional). Hanya 12 kabupaten/kota Jawa Tengah. Izin pemakaian ulang tidak ditemukan di situs sumber.</p></div></div>
-  </section>
+  <footer id="kaki"></footer>
 </main>
-</div>
 <div id="tip"></div>
 
 <script>
@@ -193,78 +210,78 @@ const WARNA = {com_16:'var(--s1)',com_14:'var(--s2)',com_11:'var(--s3)',com_12:'
 const SERI = ['var(--s1)','var(--s2)','var(--s3)','var(--s4)'];
 const BLN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
 const DAERAH = D.daerah.map(r => r[0]), ND = Object.fromEntries(D.daerah);
-const POS = {'Kota Tegal':[1,1],'Kab. Banyumas':[1,2],'Kab. Cilacap':[1,3],'Kota Semarang':[3,1],'Kab. Boyolali':[3,2],'Kab. Klaten':[3,3],
-  'Kab. Kudus':[4,1],'Kota Surakarta (Solo)':[4,2],'Kab. Sukoharjo':[4,3],'Kab. Sragen':[5,1],'Kab. Karanganyar':[5,2],'Kab. Wonogiri':[5,3]};
 const NP = D.pekan.length, AKHIR = NP - 1;
 
 const rp = x => x == null ? '–' : 'Rp' + Math.round(x).toLocaleString('id-ID');
 const ang = (x, d = 1) => x == null || !isFinite(x) ? '–' : x.toLocaleString('id-ID', {minimumFractionDigits:d, maximumFractionDigits:d});
 const tgl = s => { const [y,m,d] = s.split('-'); return +d + ' ' + BLN[m-1] + ' ' + y.slice(2); };
 const persen = (a, b) => a == null || !b ? null : 100 * (a / b - 1);
-const delta = p => p == null ? '–' : `<span class="${p > 0.05 ? 'up' : p < -0.05 ? 'down' : ''}">${p > 0.05 ? '▲' : p < -0.05 ? '▼' : '■'} ${ang(Math.abs(p))}%</span>`;
+const arah = p => p == null ? '' : p > 0.5 ? 'up' : p < -0.5 ? 'down' : '';
+const delta = p => p == null ? '–' : `<span class="${arah(p)}">${p > 0.5 ? '▲' : p < -0.5 ? '▼' : '■'} ${ang(Math.abs(p))}%</span>`;
+const kalimat = p => p == null ? '' : p > 0.5 ? `naik ${ang(p)}%` : p < -0.5 ? `turun ${ang(-p)}%` : 'hampir tidak berubah';
 const rata = a => { const v = a.filter(x => x != null); return v.length ? v.reduce((s, x) => s + x, 0) / v.length : null; };
 const W = (d, k) => D.mingguan[d + '|' + k] || [];
 const H = (d, k) => D.harian[d + '|' + k] || [];
 const semuaD = (k, i) => rata(DAERAH.map(d => W(d, k)[i]));
-function gejolak(a) { const p = []; for (let i = 1; i < a.length; i++) if (a[i] != null && a[i-1]) p.push(Math.abs(100 * (a[i] / a[i-1] - 1))); return rata(p); }
+const dot = k => `<i class="dot" style="background:${WARNA[k]}"></i>`;
 function tabel(el, kepala, baris) { $(el).innerHTML = '<tr>' + kepala.map(h => `<th>${h}</th>`).join('') + '</tr>' + (baris.join('') || `<tr><td colspan="${kepala.length}">Belum ada data.</td></tr>`); }
 function unduh(nama, baris) {
   const teks = baris.map(r => r.map(x => /[",\n]/.test(x ?? '') ? '"' + String(x).replace(/"/g, '""') + '"' : (x ?? '')).join(',')).join('\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + teks], {type:'text/csv'})); a.download = nama; a.click(); URL.revokeObjectURL(a.href);
 }
-function seg(id, opsi, aktif, saatKlik) {
-  $(id).innerHTML = opsi.map(([v, t]) => `<button data-v="${v}" class="${v === aktif ? 'on' : ''}">${t}</button>`).join('');
-  $(id).onclick = e => { const b = e.target.closest('button'); if (b) saatKlik(b.dataset.v); };
+function pil(el, opsi, aktif, saatKlik) {
+  const on = v => Array.isArray(aktif) ? aktif.map(String).includes(String(v)) : String(v) === String(aktif);
+  $(el).innerHTML = opsi.map(([v, t, titik]) => `<button class="pill ${on(v) ? 'on' : ''}" data-v="${v}">${titik ? `<i class="dot" style="background:${titik}"></i>` : ''}${esc(t)}</button>`).join('');
+  $(el).querySelectorAll('button').forEach(b => b.onclick = () => saatKlik(b.dataset.v));
 }
 const baca = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const tulis = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
-/* ---------- grafik ---------- */
+/* ---------- tooltip dan grafik ---------- */
+function tampilTip(e, teks) {
+  const t = $('tip'); t.textContent = teks; t.style.display = 'block';
+  t.style.left = Math.max(8, Math.min(e.clientX + 14, innerWidth - t.offsetWidth - 8)) + 'px';
+  t.style.top = Math.min(e.clientY + 14, innerHeight - t.offsetHeight - 8) + 'px';
+}
+const tutupTip = () => { $('tip').style.display = 'none'; };
 const spark = (a, warna) => {
   const v = a.filter(x => x != null); if (v.length < 2) return '';
   const lo = Math.min(...v), hi = Math.max(...v);
-  return `<svg viewBox="0 0 100 26" style="width:100px;display:inline-block;vertical-align:middle"><polyline fill="none" stroke="${warna}" stroke-width="2" points="${v.map((x, i) => (i * 100 / (v.length - 1)).toFixed(1) + ',' + (24 - (x - lo) / (hi - lo || 1) * 22).toFixed(1)).join(' ')}"/></svg>`;
+  const p = v.map((x, i) => (i * 300 / (v.length - 1)).toFixed(1) + ',' + (56 - (x - lo) / (hi - lo || 1) * 50).toFixed(1)).join(' ');
+  return `<svg viewBox="0 0 300 60" preserveAspectRatio="none" style="height:60px;margin:10px 0"><polygon fill="${warna}" opacity=".13" points="0,60 ${p} 300,60"/><polyline fill="none" stroke="${warna}" stroke-width="2.5" vector-effect="non-scaling-stroke" points="${p}"/></svg>`;
 };
-/* garis: deret [{nama,warna,nilai,putus}] ; label = tanggal ISO */
 function garis(el, label, deret, opsi = {}) {
-  const box = $(el), lebar = Math.max(320, box.clientWidth || 640), t = opsi.tinggi || 270, L = 58, R = 12, A = 8, B = 24;
+  const box = $(el), lebar = Math.max(300, box.clientWidth || 640), t = opsi.tinggi || 300, L = 56, R = 10, A = 8, B = 26;
   const semua = deret.flatMap(s => s.nilai).filter(x => x != null);
-  if (!semua.length || label.length < 2) { box.innerHTML = '<p class="sub">Pilih minimal satu data.</p>'; return; }
+  if (!semua.length || label.length < 2) { box.innerHTML = '<p class="muted">Pilih minimal satu.</p>'; return; }
   let lo = Math.min(...semua), hi = Math.max(...semua); const j = (hi - lo) * 0.08 || 1; lo -= j; hi += j;
   const X = i => L + i * (lebar - L - R) / (label.length - 1), Y = v => A + (hi - v) * (t - A - B) / (hi - lo);
-  const fmt = opsi.indeks ? (v => ang(v, 0)) : (v => Math.round(v).toLocaleString('id-ID'));
-  let s = `<svg viewBox="0 0 ${lebar} ${t}" role="img" aria-label="${esc(opsi.judul || 'Grafik harga')}">`;
-  for (let k = 0; k < 5; k++) { const v = lo + (hi - lo) * k / 4; s += `<line x1="${L}" x2="${lebar - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${fmt(v)}</text>`; }
-  const langkah = Math.max(1, Math.ceil(label.length / Math.max(3, Math.floor(lebar / 110))));
+  const fmt = opsi.indeks ? (v => ang(v, 0)) : (v => ang(v / 1000, hi - lo < 8000 ? 1 : 0) + ' rb');
+  let s = `<svg viewBox="0 0 ${lebar} ${t}" role="img" aria-label="Grafik harga">`;
+  for (let k = 0; k < 4; k++) { const v = lo + (hi - lo) * (k + .5) / 4; s += `<line x1="${L}" x2="${lebar - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${fmt(v)}</text>`; }
+  const langkah = Math.max(1, Math.ceil(label.length / Math.max(2, Math.floor(lebar / 130))));
   for (let i = 0; i < label.length; i += langkah) s += `<text x="${X(i)}" y="${t - 6}" text-anchor="${i ? 'middle' : 'start'}">${tgl(label[i])}</text>`;
   if (opsi.libur) for (const [hari, nama] of D.libur) {
-    let i = label.findIndex(x => x >= hari); if (i < 0 || hari < label[0]) continue;
-    s += `<line x1="${X(i)}" x2="${X(i)}" y1="${A}" y2="${t - B}" stroke="var(--axis)" stroke-dasharray="3 4"><title>${esc(nama)}</title></line>`;
+    const i = label.findIndex(x => x >= hari); if (i < 0 || hari < label[0]) continue;
+    s += `<line x1="${X(i)}" x2="${X(i)}" y1="${A}" y2="${t - B}" stroke="var(--muted)" opacity=".5" stroke-dasharray="3 5"><title>${esc(nama)}</title></line>`;
   }
   for (const d of deret) {
     let path = '', sambung = false;
     d.nilai.forEach((v, i) => { if (v == null) { sambung = false; return; } path += (sambung ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); sambung = true; });
-    s += `<path d="${path}" fill="none" stroke="${d.warna}" stroke-width="2" stroke-linejoin="round"${d.putus ? ' stroke-dasharray="5 4"' : ''}/>`;
+    s += `<path d="${path}" fill="none" stroke="${d.warna}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>`;
   }
   s += `<line class="silang" y1="${A}" y2="${t - B}" stroke="var(--text)" opacity="0"/><rect class="tangkap" x="${L}" y="${A}" width="${lebar - L - R}" height="${t - A - B}" fill="transparent"/></svg>`;
   const leg = deret.length > 1 ? `<div class="legend">${deret.map(d => `<span><i class="dot" style="background:${d.warna}"></i>${esc(d.nama)}</span>`).join('')}</div>` : '';
   box.innerHTML = leg + s;
-  const svg = box.querySelector('svg'), silang = svg.querySelector('.silang');
-  svg.querySelector('.tangkap').onmousemove = e => {
+  const svg = box.querySelector('svg'), silang = svg.querySelector('.silang'), tangkap = svg.querySelector('.tangkap');
+  tangkap.onpointermove = tangkap.onpointerdown = e => {
     const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * lebar / r.width;
     const i = Math.max(0, Math.min(label.length - 1, Math.round((x - L) / (lebar - L - R) * (label.length - 1))));
-    silang.setAttribute('x1', X(i)); silang.setAttribute('x2', X(i)); silang.setAttribute('opacity', .35);
+    silang.setAttribute('x1', X(i)); silang.setAttribute('x2', X(i)); silang.setAttribute('opacity', .4);
     tampilTip(e, tgl(label[i]) + '\n' + deret.filter(d => d.nilai[i] != null).map(d => d.nama + ': ' + (opsi.indeks ? ang(d.nilai[i]) : rp(d.nilai[i]))).join('\n'));
   };
-  svg.querySelector('.tangkap').onmouseleave = () => { silang.setAttribute('opacity', 0); $('tip').style.display = 'none'; };
+  tangkap.onpointerleave = () => { silang.setAttribute('opacity', 0); tutupTip(); };
 }
-function tampilTip(e, teks) {
-  const t = $('tip'); t.textContent = teks; t.style.display = 'block';
-  t.style.left = Math.min(e.clientX + 14, innerWidth - t.offsetWidth - 8) + 'px';
-  t.style.top = Math.min(e.clientY + 14, innerHeight - t.offsetHeight - 8) + 'px';
-}
-document.addEventListener('mouseover', e => { const el = e.target.closest('[data-tip]'); if (el) tampilTip(e, el.dataset.tip); });
-document.addEventListener('mouseout', e => { if (e.target.closest('[data-tip]')) $('tip').style.display = 'none'; });
 
 /* ---------- aturan saran (sama dengan preskriptif/saran_belanja.py) ---------- */
 const AWAL = {butuh:{com_16:3,com_14:2,com_11:3,com_12:1.5,com_10:10}, simpan:{com_16:3,com_14:3,com_11:14,com_12:14,com_10:7}, anggaran:750000, ambang:2};
@@ -288,213 +305,244 @@ function saran(d, st) {
 const kg = x => (Math.round(x * 100) / 100).toLocaleString('id-ID') + ' kg';
 
 /* ---------- keadaan ---------- */
-const HAL = [['ringkasan','◧','Ringkasan'],['peta','▦','Peta daerah'],['papan','☰','Papan harga'],['tren','∿','Tren'],['mengapa','?','Mengapa'],['depan','➜','Minggu depan'],['saran','✓','Saran belanja'],['saya','✎','Harga saya'],['sistem','⚙','Data & sistem']];
-const S = {hal:'ringkasan', d: DAERAH.find(x => ND[x] === 'Kota Semarang') ?? DAERAH[0], k:'com_14', b:0,
-  pekan:AKHIR, petaMode:'harga', urut:[0,1], trMode:'bahan', rentang:'26', frek:'m', trK:['com_16','com_14'], trD:[]};
+const HAL = [['peta','Peta'],['harga','Harga'],['tren','Tren'],['kenapa','Kenapa naik?'],['depan','Minggu depan'],['belanja','Belanja'],['data','Data']];
+const S = {hal:'peta', d: DAERAH.find(x => ND[x] === 'Kota Semarang') ?? DAERAH[0], k:'com_14', b:0, pekan:AKHIR, trMode:'bahan', rentang:'26', trK:['com_16','com_14'], trD:[]};
 S.trD = [S.d, DAERAH.find(x => ND[x] === 'Kota Tegal')];
+const pilihD = d => { S.d = +d; gambar(); };
+const pilihK = k => { S.k = k; gambar(); };
+
+/* ---------- peta ---------- */
+const P = D.peta, sv = $('msv');
+const namaPeta = d => ND[d].replace(/^Kab\. /, '').replace(' (Solo)', '');
+const kodeWilayah = Object.fromEntries(DAERAH.map(d => [namaPeta(d), d]));
+const TITIK = Object.fromEntries(P.wilayah.filter(w => w.nama in kodeWilayah).map(w => [kodeWilayah[w.nama], w]));
+const VB0 = [-10, -10, P.lebar + 20, P.tinggi + 20];
+let vb = [...VB0], seretan = null, geserJauh = false;
+const HIJAU = [26,157,99], KUNING = [242,179,39], MERAH = [217,58,58];
+const warnaHarga = q => { const [a, b, f] = q < .5 ? [HIJAU, KUNING, q * 2] : [KUNING, MERAH, q * 2 - 1]; return `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * f))})`; };
+
+sv.innerHTML = P.wilayah.map(w => `<path d="${w.d}" class="${w.jenis === 'diy' ? 'diy' : ''}${w.nama in kodeWilayah ? ' data' : ''}"${w.nama in kodeWilayah ? ` data-d="${kodeWilayah[w.nama]}"` : ''}/>`).join('') + '<g id="pin"></g>';
+
+function pin() {
+  const nilai = DAERAH.map(d => W(d, S.k)[S.pekan]), ada = nilai.filter(x => x != null), lo = Math.min(...ada), hi = Math.max(...ada);
+  const skala = vb[2] / (sv.clientWidth || 900);  // satuan peta per piksel layar
+  const perbesar = VB0[2] / vb[2];
+  sv.querySelectorAll('path.data').forEach(p => {
+    const d = +p.dataset.d, v = W(d, S.k)[S.pekan];
+    p.style.fill = v == null ? 'var(--land)' : warnaHarga((v - lo) / (hi - lo || 1)); p.style.fillOpacity = d === S.d ? .55 : .26; p.classList.toggle('sel', d === S.d);
+  });
+  $('pin').innerHTML = DAERAH.map(d => {
+    const w = TITIK[d]; if (!w) return '';
+    const v = W(d, S.k)[S.pekan], besar = d === S.d;
+    return `<circle data-d="${d}" cx="${w.x}" cy="${w.y}" r="${(besar ? 11 : 8) * skala}" stroke-width="${(besar ? 3 : 2) * skala}" style="${besar ? 'stroke:var(--text);' : ''}fill:${v == null ? '#8a99a6' : warnaHarga((v - lo) / (hi - lo || 1))}"/>`;
+  }).join('') + DAERAH.filter(d => TITIK[d] && (d === S.d || perbesar > 1.6)).map(d => {
+    const w = TITIK[d];
+    return `<text x="${w.x}" y="${w.y - 17 * skala}" text-anchor="middle" style="font-size:${13 * skala}px;stroke-width:${4 * skala}px">${esc(namaPeta(d))} ${rp(W(d, S.k)[S.pekan])}</text>`;
+  }).join('');
+  $('skala').textContent = `${rp(lo)} – ${rp(hi)} per kg`;
+}
+function aturVB() { sv.setAttribute('viewBox', vb.join(' ')); pin(); }
+function zoom(f, x = vb[0] + vb[2] / 2, y = vb[1] + vb[3] / 2) {
+  const w = Math.max(160, Math.min(VB0[2], vb[2] * f)), r = w / vb[2];
+  vb = w === VB0[2] ? [...VB0] : [x - (x - vb[0]) * r, y - (y - vb[1]) * r, w, vb[3] * r]; aturVB();
+}
+const keSvg = e => { const m = new DOMPoint(e.clientX, e.clientY).matrixTransform(sv.getScreenCTM().inverse()); return [m.x, m.y]; };
+sv.addEventListener('wheel', e => { e.preventDefault(); zoom(e.deltaY < 0 ? .82 : 1 / .82, ...keSvg(e)); }, {passive:false});
+sv.addEventListener('pointerdown', e => { seretan = {x:e.clientX, y:e.clientY, vb:[...vb]}; geserJauh = false; });
+sv.addEventListener('pointermove', e => {
+  if (seretan) {
+    const per = seretan.vb[2] / sv.clientWidth, dx = e.clientX - seretan.x, dy = e.clientY - seretan.y;
+    if (Math.abs(dx) + Math.abs(dy) > 4) { geserJauh = true; sv.classList.add('drag'); tutupTip(); vb = [seretan.vb[0] - dx * per, seretan.vb[1] - dy * per, vb[2], vb[3]]; sv.setAttribute('viewBox', vb.join(' ')); }
+    return;
+  }
+  const d = e.target.dataset.d;
+  if (d) tampilTip(e, `${ND[d]}\n${NAMA[S.k]}: ${rp(W(+d, S.k)[S.pekan])}`); else tutupTip();
+});
+addEventListener('pointerup', () => { seretan = null; sv.classList.remove('drag'); });
+sv.addEventListener('pointerleave', tutupTip);
+sv.addEventListener('click', e => { if (!geserJauh && e.target.dataset.d) { tutupTip(); pilihD(e.target.dataset.d); } });
+$('zi').onclick = () => zoom(.7); $('zo').onclick = () => zoom(1 / .7); $('zr').onclick = () => { vb = [...VB0]; aturVB(); };
 
 /* ---------- halaman ---------- */
 const R = {
-ringkasan() {
-  const d = S.d, sr = saran(d, setelan), m = D.depan[d + '|com_14'][0], pakai = 100 * sr.total / (setelan.anggaran || 1);
-  $('hero').innerHTML = `<div class="sub">Saran belanja minggu mulai ${tgl(m)} · ${esc(ND[d])}</div><div class="big">${rp(sr.total)}</div>
-    <div class="sub">${ang(pakai, 0)}% dari anggaran ${rp(setelan.anggaran)}</div><div class="meter"><i class="${pakai > 100 ? 'over' : ''}" style="width:${Math.min(100, pakai)}%"></i></div>
-    <div class="sub">Beli sekarang: ${sr.baris.map(x => esc(NAMA[x.k].toLowerCase()) + ' ' + kg(x.awal)).join(' · ')}</div>`;
-  const al = DAERAH.flatMap(x => KODE.map(k => ({x, k, p: persen(W(x, k)[AKHIR], W(x, k)[AKHIR - 1])}))).filter(r => r.p != null).sort((a, b) => Math.abs(b.p) - Math.abs(a.p)).slice(0, 6);
-  $('alarm').innerHTML = al.map(r => `<li><span><i class="dot" style="background:${WARNA[r.k]}"></i> ${NAMA[r.k]} · ${esc(ND[r.x])}</span>${delta(r.p)}</li>`).join('');
-  $('kpi').innerHTML = KODE.map(k => { const a = W(d, k); return `<button class="card tile" data-k="${k}" style="text-align:left${k === S.k ? ';border-color:var(--brand)' : ''}">
-    <span class="nm"><i class="dot" style="background:${WARNA[k]}"></i>${NAMA[k]}</span><b>${rp(a[AKHIR])}</b><div>${delta(persen(a[AKHIR], a[AKHIR-1]))} <span class="sub">minggu</span></div>
-    <div class="sub">4 mgg ${delta(persen(a[AKHIR], a[AKHIR-4]))} · 1 thn ${delta(persen(a[AKHIR], a[AKHIR-52]))}</div>${spark(a.slice(-26), WARNA[k])}</button>`; }).join('');
-  $('kpi').querySelectorAll('button').forEach(b => b.onclick = () => { S.k = b.dataset.k; gambar(); });
-  $('ringSub').textContent = NAMA[S.k] + ', ' + ND[d] + ', rupiah per kg';
-  garis('ringChart', D.pekan.slice(-26), [{nama: ND[d], warna:'var(--s1)', nilai: W(d, S.k).slice(-26)}, {nama:'Rata-rata 12 daerah', warna:'var(--s2)', nilai: D.pekan.map((_, i) => semuaD(S.k, i)).slice(-26), putus:true}], {tinggi:240});
-  tabel('ujung', ['Bahan','Termurah','Harga','Termahal','Harga'], KODE.map(k => { const u = DAERAH.map(x => [ND[x], W(x, k)[AKHIR]]).filter(r => r[1] != null).sort((a, b) => a[1] - b[1]);
-    return `<tr><td>${NAMA[k]}</td><td>${esc(u[0][0])}</td><td class="down">${rp(u[0][1])}</td><td>${esc(u.at(-1)[0])}</td><td class="up">${rp(u.at(-1)[1])}</td></tr>`; }));
-},
 peta() {
-  const k = S.k, i = S.pekan, mode = S.petaMode, avg = semuaD(k, i);
-  seg('petaMode', [['harga','Harga'],['rata','Vs rata-rata'],['ubah','Perubahan minggu']], mode, v => { S.petaMode = v; gambar(); });
+  const d = S.d, k = S.k, i = S.pekan, v = W(d, k)[i], p = persen(v, W(d, k)[i - 1]);
+  $('petaJudul').innerHTML = `${NAMA[k]} di ${esc(ND[d])} ${rp(v)}/kg, <span class="${arah(p)}">${kalimat(p)}</span>`;
   $('geser').max = AKHIR; $('geser').value = i; $('petaPekan').textContent = 'Minggu ' + tgl(D.pekan[i]);
-  const nilai = d => mode === 'harga' ? W(d, k)[i] : mode === 'rata' ? persen(W(d, k)[i], avg) : persen(W(d, k)[i], W(d, k)[i-1]);
-  const semua = DAERAH.map(nilai).filter(x => x != null), lo = Math.min(...semua), hi = Math.max(...semua), maks = Math.max(...semua.map(Math.abs)) || 1;
-  const warna = v => { if (v == null) return ['var(--mid)','var(--text)'];
-    if (mode === 'harga') { const q = (v - lo) / (hi - lo || 1); return [`color-mix(in srgb,#1757ac ${15 + q * 85}%,var(--card))`, q > .45 ? '#fff' : 'var(--text)']; }
-    const q = Math.abs(v) / maks; return [`color-mix(in srgb,${v > 0 ? '#dc3c3d' : '#257de0'} ${q * 85}%,var(--mid))`, q > .55 ? '#fff' : 'var(--text)']; };
-  const teks = v => v == null ? '–' : mode === 'harga' ? rp(v) : (v > 0 ? '+' : '') + ang(v) + '%';
-  $('tiles').innerHTML = DAERAH.map(d => { const v = nilai(d), [bg, fg] = warna(v), p = POS[ND[d]] || [2, 1];
-    return `<button data-d="${d}" class="${d === S.d ? 'sel' : ''}" style="grid-column:${p[0]};grid-row:${p[1]};background:${bg};color:${fg}" data-tip="${esc(ND[d])}\n${NAMA[k]}: ${rp(W(d, k)[i])}"><small>${esc(ND[d].replace(/^(Kab\.|Kota) /, '').replace(' (Solo)', ''))}</small><b>${teks(v)}</b></button>`; }).join('');
-  $('tiles').querySelectorAll('button').forEach(b => b.onclick = () => { S.d = +b.dataset.d; $('selD').value = S.d; $('tip').style.display = 'none'; gambar(); });
-  $('petaKet').textContent = mode === 'harga' ? `Makin gelap makin mahal: ${rp(lo)} sampai ${rp(hi)} per kg.` : 'Merah: di atas nol. Biru: di bawah nol. Abu-abu: mendekati nol.';
-  const u = DAERAH.map(d => [d, W(d, k)[i]]).filter(r => r[1] != null).sort((a, b) => b[1] - a[1]), top = u[0]?.[1] || 1;
-  $('rankSub').textContent = NAMA[k] + ', minggu ' + tgl(D.pekan[i]);
-  $('rank').innerHTML = u.map(([d, v]) => `<div><span>${d === S.d ? '<b>' + esc(ND[d]) + '</b>' : esc(ND[d])}</span><span><i style="width:${100 * v / top}%"></i></span><em>${rp(v)}</em></div>`).join('');
+  aturVB();
+  $('pilihan').innerHTML = `<div class="row" style="justify-content:space-between"><h2>${esc(ND[d])}</h2><button class="btn" id="keBelanja">Lihat saran belanja →</button></div>
+    <div class="muted">Harga rata-rata minggu ${tgl(D.pekan[i])}. Klik bahan untuk mewarnai peta.</div>
+    <div class="mini">${KODE.map(x => `<button data-k="${x}" class="${x === k ? 'on' : ''}">${dot(x)} ${NAMA[x]}<b>${rp(W(d, x)[i])}</b>${delta(persen(W(d, x)[i], W(d, x)[i - 1]))}</button>`).join('')}</div>`;
+  $('pilihan').querySelectorAll('.mini button').forEach(b => b.onclick = () => pilihK(b.dataset.k));
+  $('keBelanja').onclick = () => { location.hash = 'belanja'; };
+  const u = DAERAH.map(x => [x, W(x, k)[i]]).filter(r => r[1] != null).sort((a, b) => b[1] - a[1]), lo = u.at(-1)[1], hi = u[0][1];
+  $('rankSub').textContent = `${NAMA[k]}, minggu ${tgl(D.pekan[i])}`;
+  $('rank').innerHTML = u.map(([x, val]) => `<button data-d="${x}" class="${x === d ? 'on' : ''}"><span>${esc(ND[x])}</span><span><i style="width:${100 * val / hi}%;background:${warnaHarga((val - lo) / (hi - lo || 1))}"></i></span><b>${rp(val)}</b></button>`).join('');
+  $('rank').querySelectorAll('button').forEach(b => b.onclick = () => { pilihD(b.dataset.d); $('map').scrollIntoView({block:'center'}); });
 },
-papan() {
+harga() {
   const d = S.d, b = S.b;
-  $('selB').innerHTML = '<option value="0">Rata-rata 12 daerah</option>' + D.daerah.map(r => `<option value="${r[0]}">${esc(r[1])}</option>`).join(''); $('selB').value = b;
-  tabel('papan', ['Bahan','Harga/kg','Minggu','4 minggu','1 tahun','26 minggu','Gejolak','Vs pembanding'], KODE.map(k => { const a = W(d, k), lain = b ? W(b, k)[AKHIR] : semuaD(k, AKHIR), g = gejolak(a);
-    return `<tr class="pick ${k === S.k ? 'sel' : ''}" data-k="${k}"><td><i class="dot" style="background:${WARNA[k]}"></i> ${NAMA[k]}</td><td><b>${rp(a[AKHIR])}</b></td><td>${delta(persen(a[AKHIR], a[AKHIR-1]))}</td><td>${delta(persen(a[AKHIR], a[AKHIR-4]))}</td><td>${delta(persen(a[AKHIR], a[AKHIR-52]))}</td><td>${spark(a.slice(-26), WARNA[k])}</td><td><span class="badge">${g > 8 ? 'tinggi' : g > 4 ? 'sedang' : 'rendah'} ${ang(g)}%</span></td><td>${delta(persen(a[AKHIR], lain))}</td></tr>`; }));
-  $('papan').querySelectorAll('tr.pick').forEach(t => t.onclick = () => { S.k = t.dataset.k; $('selK').value = S.k; gambar(); });
-  const cari = $('cari').value.toLowerCase(), [kol, arah] = S.urut;
-  let baris = DAERAH.filter(x => ND[x].toLowerCase().includes(cari)).map(x => [x, ...KODE.map(k => persen(W(x, k)[AKHIR], semuaD(k, AKHIR)))]);
-  baris.sort((u, v) => arah * (kol ? (u[kol] ?? 0) - (v[kol] ?? 0) : ND[u[0]].localeCompare(ND[v[0]])));
-  $('matriks').innerHTML = '<tr>' + ['Daerah', ...KODE.map(k => NAMA[k])].map((h, i) => `<th data-sort="${i}">${h}${kol === i ? (arah > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('') + '</tr>' +
-    baris.map(r => `<tr><td>${esc(ND[r[0]])}</td>` + KODE.map((k, i) => { const p = r[i + 1], q = Math.min(1, Math.abs(p || 0) / 25);
-      return `<td style="background:color-mix(in srgb,${p > 0 ? '#dc3c3d' : '#257de0'} ${q * 80}%,var(--mid));color:${q > .6 ? '#fff' : 'var(--text)'}" data-tip="${esc(ND[r[0]])}\n${NAMA[k]}: ${rp(W(r[0], k)[AKHIR])}">${p > 0 ? '+' : ''}${ang(p)}</td>`; }).join('') + '</tr>').join('');
-  $('matriks').querySelectorAll('th').forEach(t => t.onclick = () => { const i = +t.dataset.sort; S.urut = [i, S.urut[0] === i ? -S.urut[1] : 1]; R.papan(); });
+  $('hargaJudul').textContent = `Harga minggu ini di ${ND[d]}`;
+  $('selB').innerHTML = '<option value="0">rata-rata 12 daerah</option>' + D.daerah.map(r => `<option value="${r[0]}">${esc(r[1])}</option>`).join(''); $('selB').value = b;
+  $('hargaKartu').innerHTML = KODE.map(k => { const a = W(d, k), lain = b ? W(b, k)[AKHIR] : semuaD(k, AKHIR), s = a[AKHIR] - lain, p = persen(a[AKHIR], a[AKHIR - 1]);
+    return `<button class="card" data-k="${k}"><span class="name">${dot(k)}${NAMA[k]}</span><div class="big">${rp(a[AKHIR])}<span class="muted">/kg</span></div>
+      <span class="tag ${arah(p)}">${kalimat(p)} dari minggu lalu</span>${spark(a.slice(-26), WARNA[k])}
+      <div class="muted">${Math.abs(s) < 250 ? 'Setara dengan' : `<b class="${s > 0 ? 'up' : 'down'}">${rp(Math.abs(s))}</b> lebih ${s > 0 ? 'mahal' : 'murah'} dari`} ${b ? esc(ND[b]) : 'rata-rata'}</div></button>`; }).join('');
+  $('hargaKartu').querySelectorAll('button').forEach(t => t.onclick = () => { S.trMode = 'bahan'; S.trK = [t.dataset.k]; S.k = t.dataset.k; location.hash = 'tren'; });
+  $('matriks').innerHTML = '<tr><th>Daerah</th>' + KODE.map(k => `<th>${NAMA[k]}</th>`).join('') + '</tr>' + DAERAH.map(x => `<tr><td>${esc(ND[x])}</td>` + KODE.map(k => {
+    const p = persen(W(x, k)[AKHIR], semuaD(k, AKHIR)), q = Math.min(1, Math.abs(p || 0) / 25);
+    return `<td style="background:color-mix(in srgb,${p > 0 ? '#d93a3a' : '#2374d8'} ${q * 75}%,var(--mid));color:${q > .6 ? '#fff' : 'var(--text)'}" title="${rp(W(x, k)[AKHIR])}">${p > 0 ? '+' : ''}${ang(p)}%</td>`; }).join('') + '</tr>').join('');
 },
 tren() {
-  seg('trMode', [['bahan','Banding bahan'],['daerah','Banding daerah']], S.trMode, v => { S.trMode = v; gambar(); });
-  seg('trRentang', [['13','3 bln'],['26','6 bln'],['52','1 thn'],['0','Semua']], S.rentang, v => { S.rentang = v; gambar(); });
-  seg('trFrek', [['m','Mingguan'],['h','Harian']], S.frek, v => { S.frek = v; gambar(); });
   const bahan = S.trMode === 'bahan';
-  $('trPilih').innerHTML = bahan ? KODE.map(k => `<label><input type="checkbox" value="${k}" ${S.trK.includes(k) ? 'checked' : ''}><i class="dot" style="background:${WARNA[k]}"></i>${NAMA[k]}</label>`).join('')
-    : `<span class="sub" style="margin:0">${NAMA[S.k]}, pilih paling banyak 4:</span>` + DAERAH.map(d => `<label><input type="checkbox" value="${d}" ${S.trD.includes(d) ? 'checked' : ''}>${esc(ND[d])}</label>`).join('');
-  $('trPilih').querySelectorAll('input').forEach(c => c.onchange = () => {
-    const v = bahan ? c.value : +c.value, a = bahan ? S.trK : S.trD;
-    const baru = c.checked ? [...a, v] : a.filter(x => x !== v);
-    if (bahan) S.trK = baru; else S.trD = baru.slice(-4);
-    gambar(); });
-  const sumber = S.frek === 'm' ? D.pekan : D.tanggal;
-  const pekanMulai = +S.rentang ? D.pekan[Math.max(0, NP - +S.rentang)] : D.pekan[0];
-  const mulai = Math.max(0, sumber.findIndex(x => x >= pekanMulai)), label = sumber.slice(mulai);
-  const ambil = (d, k) => (S.frek === 'm' ? W(d, k) : H(d, k));
+  pil('trMode', [['bahan', 'Bandingkan bahan'], ['daerah', 'Bandingkan daerah']], S.trMode, v => { S.trMode = v; gambar(); });
+  pil('trRentang', [['13', '3 bulan'], ['26', '6 bulan'], ['52', '1 tahun'], ['0', 'Semua']], S.rentang, v => { S.rentang = v; gambar(); });
+  if (bahan) pil('trPilih', KODE.map(k => [k, NAMA[k], WARNA[k]]), S.trK, v => { S.trK = S.trK.includes(v) ? S.trK.filter(x => x !== v) : [...S.trK, v]; gambar(); });
+  else pil('trPilih', DAERAH.map(d => [d, ND[d], S.trD.includes(d) ? SERI[S.trD.indexOf(d)] : null]), S.trD, v => { const x = +v; S.trD = S.trD.includes(x) ? S.trD.filter(y => y !== x) : [...S.trD, x].slice(-4); gambar(); });
+  const harian = $('trHarian').checked, sumber = harian ? D.tanggal : D.pekan;
+  const awalRentang = +S.rentang ? D.pekan[Math.max(0, NP - +S.rentang)] : D.pekan[0];
+  const mulai = Math.max(0, sumber.findIndex(x => x >= awalRentang)), label = sumber.slice(mulai);
+  const ambil = (d, k) => harian ? H(d, k) : W(d, k);
   const daftar = bahan ? KODE.filter(k => S.trK.includes(k)).map(k => ({nama: NAMA[k], warna: WARNA[k], a: ambil(S.d, k)}))
     : S.trD.map((d, i) => ({nama: ND[d], warna: SERI[i], a: ambil(d, S.k)}));
-  const jendela = S.frek === 'm' ? 4 : 20;
+  const jendela = harian ? 20 : 4;
   const deret = daftar.map(s => { let n = $('trMA').checked ? s.a.map((_, i) => rata(s.a.slice(Math.max(0, i - jendela + 1), i + 1))) : s.a; n = n.slice(mulai);
     if ($('trIndeks').checked) { const dasar = n.find(x => x != null); n = n.map(x => x == null ? null : 100 * x / dasar); }
     return {nama: s.nama, warna: s.warna, nilai: n}; });
-  garis('trChart', label, deret, {tinggi:340, indeks: $('trIndeks').checked, libur: $('trLibur').checked});
+  garis('trChart', label, deret, {indeks: $('trIndeks').checked, libur: $('trLibur').checked, tinggi: 320});
   S.trUnduh = [['tanggal', ...daftar.map(s => s.nama)], ...label.map((t, i) => [t, ...daftar.map(s => s.a[mulai + i])])];
-  tabel('trStat', ['Deret','Awal','Akhir','Perubahan','Terendah','Tertinggi','Rata-rata','Gejolak'], daftar.map(s => { const a = s.a.slice(mulai), v = a.filter(x => x != null);
-    return `<tr><td><i class="dot" style="background:${s.warna}"></i> ${esc(s.nama)}</td><td>${rp(v[0])}</td><td>${rp(v.at(-1))}</td><td>${delta(persen(v.at(-1), v[0]))}</td><td>${rp(Math.min(...v))}</td><td>${rp(Math.max(...v))}</td><td>${rp(rata(v))}</td><td>${ang(gejolak(a))}%</td></tr>`; }));
+  $('trStat').innerHTML = daftar.map(s => { const v = s.a.slice(mulai).filter(x => x != null), p = persen(v.at(-1), v[0]);
+    return `<div class="card"><span class="name"><i class="dot" style="background:${s.warna}"></i>${esc(s.nama)}</span><div class="big">${rp(v.at(-1))}</div><span class="tag ${arah(p)}">${kalimat(p)} di rentang ini</span><div class="muted" style="margin-top:8px">Terendah ${rp(Math.min(...v))} · tertinggi ${rp(Math.max(...v))}</div></div>`; }).join('');
 },
-mengapa() {
-  const d = S.d, k = S.k;
-  const cari = (rows, n, kel) => rows.find(r => r[0] === n && r[1] === kel);
-  const nama = [...new Set(D.g2.map(r => r[0]))];
-  const pasang = (rows, a, b, kolom) => { const maks = Math.max(...rows.map(r => r[kolom])) || 1;
-    return nama.map(n => [a, b].map((kel, i) => { const v = cari(rows, n, kel)?.[kolom] ?? 0; return `<div><span>${i ? '' : esc(n.replace(' Ukuran Sedang', '').replace(' Ras Segar', ''))}</span><span class="${i ? 'b2' : ''}"><i style="width:${100 * v / maks}%"></i></span><em>${ang(v)}%</em></div>`; }).join('')).join(''); };
-  $('g2').innerHTML = pasang(D.g2, 'Daerah acuan naik >10%', 'Daerah acuan tidak naik >10%', 3);
-  $('g1').innerHTML = pasang(D.g1, 'Menjelang atau saat libur', 'Minggu lain', 5);
-  $('kalSub').textContent = `${NAMA[k]}, ${ND[d]}: perubahan rata-rata bulanan terhadap bulan sebelumnya. Merah naik, biru turun.`;
+kenapa() {
+  const d = S.d, k = S.k, penuh = D.bahan.find(r => r[0] === k)[1], kecil = NAMA[k].toLowerCase();
+  const cari = (rows, kel, kolom) => rows.find(r => r[0] === penuh && r[1] === kel)?.[kolom] ?? 0;
+  $('kenapaJudul').textContent = `Kenapa harga ${kecil} bisa melonjak?`;
+  const ikut = cari(D.g2, 'Daerah acuan naik >10%', 3), tidak = cari(D.g2, 'Daerah acuan tidak naik >10%', 3);
+  const libur = cari(D.g1, 'Menjelang atau saat libur', 5), biasa = cari(D.g1, 'Minggu lain', 5);
+  const duo = (a, ta, b, tb, maks) => `<div class="duo">${[[a, ta], [b, tb]].map(([x, t]) => `<div><b>${ang(x, 0)}%</b>${t}<span class="bar"><i style="width:${100 * x / maks}%"></i></span></div>`).join('')}</div>`;
+  $('cerita1').innerHTML = `<h2>${ikut > tidak * 2 ? 'Lonjakan jarang datang sendirian' : 'Lonjakan tidak banyak menular'}</h2><p class="lead">Lonjakan berarti naik lebih dari 10% dalam seminggu. Angka di bawah: berapa persen daerah lain yang ikut melonjak.</p>${duo(ikut, 'saat satu daerah melonjak', tidak, 'saat daerah itu tidak melonjak', 100)}`;
+  const vonis = libur > biasa + 2 ? 'Menjelang libur lebih sering melonjak' : libur < biasa - 2 ? 'Menjelang libur justru lebih jarang melonjak' : 'Menjelang libur ternyata tidak banyak bedanya';
+  $('cerita2').innerHTML = `<h2>${vonis}</h2><p class="lead">Berapa persen minggu yang melonjak, di semua daerah.</p>${duo(libur, 'minggu menjelang atau saat libur', biasa, 'minggu lainnya', Math.max(libur, biasa, 1))}`;
+  $('kalSub').textContent = `${NAMA[k]} di ${ND[d]}: perubahan rata-rata dari bulan sebelumnya, dalam persen. Merah naik, biru turun.`;
   const bulan = {}; D.tanggal.forEach((t, i) => (bulan[t.slice(0, 7)] ||= []).push(H(d, k)[i]));
   const rb = Object.fromEntries(Object.entries(bulan).map(([b, a]) => [b, rata(a)])), kunci = Object.keys(rb).sort();
-  const tahun = [...new Set(kunci.map(x => x.slice(0, 4)))];
-  $('kalender').innerHTML = '<tr><th>Tahun</th>' + BLN.map(b => `<th>${b}</th>`).join('') + '</tr>' + tahun.map(y => `<tr><td>${y}</td>` + BLN.map((_, i) => {
-    const key = y + '-' + String(i + 1).padStart(2, '0'), p = persen(rb[key], rb[kunci[kunci.indexOf(key) - 1]]);
-    if (rb[key] == null) return '<td></td>';
-    const q = Math.min(1, Math.abs(p || 0) / 30);
-    return `<td style="background:color-mix(in srgb,${p > 0 ? '#dc3c3d' : '#257de0'} ${q * 85}%,var(--mid));color:${q > .55 ? '#fff' : 'var(--text)'}" data-tip="${BLN[i]} ${y}\nRata-rata ${rp(rb[key])}">${p == null ? '·' : (p > 0 ? '+' : '') + ang(p, 0)}</td>`; }).join('') + '</tr>').join('');
+  $('kalender').innerHTML = '<tr><th>Tahun</th>' + BLN.map(b => `<th>${b}</th>`).join('') + '</tr>' + [...new Set(kunci.map(x => x.slice(0, 4)))].map(y => `<tr><td>${y}</td>` + BLN.map((_, i) => {
+    const key = y + '-' + String(i + 1).padStart(2, '0'); if (rb[key] == null) return '<td></td>';
+    const p = persen(rb[key], rb[kunci[kunci.indexOf(key) - 1]]), q = Math.min(1, Math.abs(p || 0) / 30);
+    return `<td style="background:color-mix(in srgb,${p > 0 ? '#d93a3a' : '#2374d8'} ${q * 80}%,var(--mid));color:${q > .55 ? '#fff' : 'var(--text)'}" title="${BLN[i]} ${y}: rata-rata ${rp(rb[key])}">${p == null ? '·' : (p > 0 ? '+' : '') + ang(p, 0)}</td>`; }).join('') + '</tr>').join('');
+  const lon = D.pekan.map((t, i) => ({t, i, p: persen(W(d, k)[i], W(d, k)[i - 1])})).filter(r => r.p > 10).reverse();
+  $('lonSub').textContent = `${NAMA[k]} di ${ND[d]} melonjak ${lon.length} kali sejak Januari 2025.`;
+  tabel('lonjak', ['Minggu', 'Harga', 'Kenaikan', 'Daerah lain ikut', 'Libur dekat minggu itu'], lon.map(r => {
+    const n = DAERAH.filter(x => x !== d && persen(W(x, k)[r.i], W(x, k)[r.i - 1]) > 10).length;
+    const akhir = new Date(r.t + 'T00:00:00Z'); akhir.setUTCDate(akhir.getUTCDate() + 13);
+    const lib = [...new Set(D.libur.filter(l => l[0] >= r.t && l[0] <= akhir.toISOString().slice(0, 10)).map(l => l[1]))];
+    return `<tr><td>${tgl(r.t)}</td><td>${rp(W(d, k)[r.i])}</td><td>${delta(r.p)}</td><td>${n} dari ${DAERAH.length - 1}</td><td>${esc(lib.join(', ') || 'tidak ada')}</td></tr>`; }));
   const ubah = Object.fromEntries(KODE.map(x => { const a = W(d, x); return [x, a.map((v, i) => persen(v, a[i - 1]))]; }));
   const korel = (a, b) => { const p = a.map((x, i) => [x, b[i]]).filter(r => r[0] != null && r[1] != null), ma = rata(p.map(r => r[0])), mb = rata(p.map(r => r[1]));
     let s = 0, sa = 0, sb = 0; for (const [x, y] of p) { s += (x - ma) * (y - mb); sa += (x - ma) ** 2; sb += (y - mb) ** 2; } return s / Math.sqrt(sa * sb || 1); };
   $('korel').innerHTML = '<tr><th></th>' + KODE.map(x => `<th>${NAMA[x]}</th>`).join('') + '</tr>' + KODE.map(a => `<tr><td>${NAMA[a]}</td>` + KODE.map(b => { const r = korel(ubah[a], ubah[b]), q = Math.abs(r);
-    return `<td style="background:color-mix(in srgb,${r > 0 ? '#dc3c3d' : '#257de0'} ${q * 80}%,var(--mid));color:${q > .6 ? '#fff' : 'var(--text)'}">${ang(r, 2)}</td>`; }).join('') + '</tr>').join('');
-  const lon = D.pekan.map((t, i) => ({t, i, p: persen(W(d, k)[i], W(d, k)[i - 1])})).filter(r => r.p > 10).reverse();
-  $('lonSub').textContent = `${NAMA[k]} di ${ND[d]} naik di atas 10% dalam seminggu: ${lon.length} kali`;
-  tabel('lonjak', ['Minggu','Harga','Kenaikan','Daerah lain ikut','Libur minggu itu atau berikutnya'], lon.map(r => {
-    const ikut = DAERAH.filter(x => x !== d && persen(W(x, k)[r.i], W(x, k)[r.i - 1]) > 10).length;
-    const akhir = new Date(r.t + 'T00:00:00Z'); akhir.setUTCDate(akhir.getUTCDate() + 13);
-    const lib = [...new Set(D.libur.filter(l => l[0] >= r.t && l[0] <= akhir.toISOString().slice(0, 10)).map(l => l[1]))];
-    return `<tr><td>${tgl(r.t)}</td><td>${rp(W(d, k)[r.i])}</td><td>${delta(r.p)}</td><td>${ikut} dari ${DAERAH.length - 1}</td><td>${esc(lib.join(', ') || 'tidak ada')}</td></tr>`; }));
+    return `<td style="background:color-mix(in srgb,${r > 0 ? '#d93a3a' : '#2374d8'} ${q * 75}%,var(--mid));color:${q > .6 ? '#fff' : 'var(--text)'}">${ang(r, 2)}</td>`; }).join('') + '</tr>').join('');
 },
 depan() {
-  const d = S.d, k = S.k, semua = KODE.map(x => ({x, p: D.depan[d + '|' + x]}));
-  $('depanSub').textContent = `Minggu mulai ${tgl(semua[0].p[0])}, ${ND[d]}. Sumbu: persen terhadap harga minggu terakhir (garis tegak). Batang = kisaran, titik = perkiraan.`;
-  const lebar = Math.max(320, $('kisaran').clientWidth || 520), rel = (v, r) => persen(v, r.p[1]);
-  const lo = Math.min(-2, ...semua.map(r => rel(r.p[3], r))) - 2, hi = Math.max(2, ...semua.map(r => rel(r.p[4], r))) + 2;
-  const X = v => 140 + (v - lo) / (hi - lo) * (lebar - 225), tinggi = semua.length * 46;
-  $('kisaran').innerHTML = `<svg viewBox="0 0 ${lebar} ${tinggi + 18}">` + [Math.round(lo + 1), 0, Math.round(hi - 1)].map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="0" y2="${tinggi}" stroke="${v ? 'var(--grid)' : 'var(--text)'}"/><text x="${X(v)}" y="${tinggi + 14}" text-anchor="middle">${v > 0 ? '+' : ''}${v}%</text>`).join('') +
-    semua.map((r, i) => { const [_, akhir, pred, bawah, atas, metode] = r.p, y = i * 46 + 22;
-    return `<g data-tip="${NAMA[r.x]}\nPerkiraan ${rp(pred)}\nKisaran ${rp(bawah)} – ${rp(atas)}\nMinggu terakhir ${rp(akhir)}\nCara: ${metode === 'model' ? 'model' : 'harga minggu ini'}"><rect x="0" y="${y - 20}" width="${lebar}" height="40" fill="transparent"/>
-      <text x="0" y="${y + 4}">${NAMA[r.x]}</text><rect x="${X(rel(bawah, r))}" y="${y - 5}" width="${X(rel(atas, r)) - X(rel(bawah, r))}" height="10" rx="4" fill="${WARNA[r.x]}" opacity=".4"/>
-      <circle cx="${X(rel(pred, r))}" cy="${y}" r="5" fill="${WARNA[r.x]}" stroke="var(--card)" stroke-width="2"/>
-      <text x="${lebar}" y="${y + 4}" text-anchor="end">${rp(pred)}</text></g>`; }).join('') + '</svg>';
-  tabel('mae', ['Bahan','Pembanding','Model','Lebih baik','Dipakai'], KODE.map(x => { const e = D.evaluasi[d + '|' + x];
-    return `<tr class="pick ${x === k ? 'sel' : ''}" data-k="${x}"><td>${NAMA[x]}</td><td>${rp(e?.[1])}</td><td>${rp(e?.[2])}</td><td><span class="badge">${e && e[2] < e[1] ? '✓ model' : '✗ pembanding'}</span></td><td>${D.depan[d + '|' + x][5] === 'model' ? 'model' : 'harga minggu ini'}</td></tr>`; }));
-  $('mae').querySelectorAll('tr.pick').forEach(t => t.onclick = () => { S.k = t.dataset.k; $('selK').value = S.k; gambar(); });
-  const u = D.uji[d + '|' + k] || [];
-  $('ujiJudul').textContent = `Uji 20 minggu: ${NAMA[k]}, ${ND[d]}`;
-  garis('ujiChart', u.map(r => r[0]), [{nama:'Kenyataan', warna:'var(--s1)', nilai:u.map(r => r[1])}, {nama:'Model', warna:'var(--s2)', nilai:u.map(r => r[3])}, {nama:'Pembanding', warna:'var(--s3)', nilai:u.map(r => r[2]), putus:true}]);
-  tabel('ulang', ['Minggu','Bahan','MAE model','MAE pembanding','Lebih baik','Catatan'], [...D.ulang].reverse().map(r => `<tr><td>${tgl(r[0])}</td><td>${NAMA[r[1]]}</td><td>${rp(r[2])}</td><td>${rp(r[3])}</td><td>${r[2] < r[3] ? '✓ model' : '✗ pembanding'}</td><td>${esc(r[4] || '-')}</td></tr>`));
+  const d = S.d, k = S.k;
+  $('depanJudul').textContent = `Perkiraan minggu ${tgl(D.depan[d + '|' + k][0])} di ${ND[d]}`;
+  $('depanKartu').innerHTML = KODE.map(x => { const [_, akhir, pred, bawah, atas, metode] = D.depan[d + '|' + x], p = persen(pred, akhir), e = D.evaluasi[d + '|' + x];
+    const lo = Math.min(bawah, akhir), hi = Math.max(atas, akhir), Q = v => 100 * (v - lo) / (hi - lo || 1);
+    return `<button class="card ${x === k ? 'sel' : ''}" data-k="${x}"><span class="name">${dot(x)}${NAMA[x]}</span><div class="big">${rp(pred)}</div>
+      <span class="tag ${p > 2 ? 'up' : p < -2 ? 'down' : ''}">${p > 2 ? 'Diperkirakan naik' : p < -2 ? 'Diperkirakan turun' : 'Hampir sama dengan minggu lalu'}</span>
+      <div class="kisar"><i style="left:${Q(bawah)}%;width:${Q(atas) - Q(bawah)}%;background:${WARNA[x]}"></i><s style="left:${Q(akhir)}%"></s><b style="left:${Q(pred)}%;background:${WARNA[x]}"></b></div>
+      <div class="ujung"><span>${rp(bawah)}</span><span>${rp(atas)}</span></div>
+      <div class="muted" style="margin-top:8px">Saat diuji, meleset rata-rata ${rp(metode === 'model' ? e?.[2] : e?.[1])}${metode === 'model' ? '' : ' (memakai harga minggu lalu)'}</div></button>`; }).join('');
+  $('depanKartu').querySelectorAll('button').forEach(b => b.onclick = () => pilihK(b.dataset.k));
+  const u = D.uji[d + '|' + k] || [], e = D.evaluasi[d + '|' + k];
+  $('ujiJudul').textContent = `Seberapa bisa dipercaya untuk ${NAMA[k].toLowerCase()}?`;
+  $('ujiSub').textContent = `Selama 20 minggu uji, model meleset ${rp(e[2])}, ${e[2] < e[1] ? 'lebih kecil daripada' : 'tidak lebih baik daripada'} sekadar memakai harga minggu sebelumnya (${rp(e[1])}).`;
+  garis('ujiChart', u.map(r => r[0]), [{nama:'Harga sebenarnya', warna:'var(--s1)', nilai:u.map(r => r[1])}, {nama:'Perkiraan model', warna:'var(--s2)', nilai:u.map(r => r[3])}], {tinggi:250});
+  tabel('mae', ['Bahan', 'Harga minggu lalu', 'Model', 'Lebih baik'], KODE.map(x => { const v = D.evaluasi[d + '|' + x]; return `<tr><td>${NAMA[x]}</td><td>${rp(v[1])}</td><td>${rp(v[2])}</td><td>${v[2] < v[1] ? 'model' : 'harga minggu lalu'}</td></tr>`; }));
+  tabel('ulang', ['Minggu', 'Bahan', 'Model', 'Pembanding', 'Catatan'], [...D.ulang].reverse().map(r => `<tr><td>${tgl(r[0])}</td><td>${NAMA[r[1]]}</td><td>${rp(r[2])}</td><td>${rp(r[3])}</td><td>${esc(r[4] || '-')}</td></tr>`));
 },
-saran() {
-  $('anggaran').value = setelan.anggaran; $('ambang').value = setelan.ambang;
-  tabel('kalk', ['Bahan','Butuh kg/minggu','Tahan (hari)','Perkiraan naik','Beli awal','Beli tengah','Dikurangi','Biaya'], KODE.map(k => `<tr><td><i class="dot" style="background:${WARNA[k]}"></i> ${NAMA[k]}</td><td><input type="number" data-f="butuh" data-k="${k}" min="0" step="0.25" value="${setelan.butuh[k]}"></td><td><input type="number" data-f="simpan" data-k="${k}" min="0" step="1" value="${setelan.simpan[k]}"></td>${['ubah','awal','tunda','kurang','biaya'].map(f => `<td id="h-${f}-${k}"></td>`).join('')}</tr>`));
-  $('kalk').querySelectorAll('input').forEach(i => i.oninput = () => { setelan[i.dataset.f][i.dataset.k] = Math.max(0, +i.value || 0); tulis('setelan', setelan); hitung(); });
-  hitung();
+belanja() {
+  const d = S.d;
+  $('belanjaJudul').textContent = `Belanja minggu ${tgl(D.depan[d + '|com_14'][0])} untuk warung di ${ND[d]}`;
+  $('anggaran').value = setelan.anggaran; $('geserAng').value = setelan.anggaran; $('ambang').value = setelan.ambang;
+  $('simpanHari').innerHTML = KODE.map(k => `<label>${NAMA[k]} tahan <input type="number" data-k="${k}" min="0" step="1" value="${setelan.simpan[k]}" style="width:78px"> hari</label>`).join('');
+  $('simpanHari').querySelectorAll('input').forEach(i => i.oninput = () => { setelan.simpan[i.dataset.k] = Math.max(0, +i.value || 0); tulis('setelan', setelan); hitung(); });
+  hitung(); pedagang();
 },
-saya() {
+data() {
+  $('dataSub').textContent = `${D.baris.toLocaleString('id-ID')} harga harian, ${tgl(D.tanggal[0])} sampai ${tgl(D.tanggal.at(-1))}. ${D.log.length} kali pembaruan tercatat.`;
+  tabel('log', ['Waktu (WIB)', 'Baris baru', 'Direvisi', 'Ganda', 'Kosong', 'MAE model / pembanding', 'Status'], [...D.log].reverse().map(r => '<tr>' + r.map(x => `<td>${esc(x)}</td>`).join('') + '</tr>'));
+  tabel('janggal', ['Tanggal', 'Daerah', 'Bahan', 'Harga'], D.janggal.map(r => `<tr><td>${tgl(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${rp(r[3])}</td></tr>`));
+  $('sumberPeta').textContent = 'Batas wilayah: ' + D.peta.sumber;
+}};
+
+function hitung() {
+  const d = S.d, sr = saran(d, setelan), pakai = 100 * sr.total / (setelan.anggaran || 1), sisa = setelan.anggaran - sr.total;
+  const potong = sr.baris.filter(x => x.kurang > 0);
+  $('total').textContent = rp(sr.total);
+  $('meter').style.width = Math.min(100, pakai) + '%'; $('meter').className = potong.length ? 'over' : '';
+  $('sisa').textContent = potong.length ? `Anggaran tidak cukup, jadi ${potong.map(x => NAMA[x.k].toLowerCase() + ' dikurangi ' + kg(x.kurang)).join(', ')}.` : `Sisa anggaran ${rp(sisa)}.`;
+  $('daftar').innerHTML = sr.baris.map(x => `<div class="item"><div><span class="name">${dot(x.k)}${NAMA[x.k]}</span><div class="muted">${rp(x.awal * x.pa + x.tunda * x.pt)} · perkiraan ${kalimat(100 * x.ubah)}</div></div>
+    <div><b style="font-size:1.35rem">${kg(x.awal)}</b> sekarang<div class="muted">${kg(x.tunda)} di tengah minggu</div></div>
+    <div class="step"><button data-k="${x.k}" data-s="-1" aria-label="Kurangi ${NAMA[x.k]}">−</button><span>${kg(setelan.butuh[x.k])}</span><button data-k="${x.k}" data-s="1" aria-label="Tambah ${NAMA[x.k]}">+</button></div></div>`).join('');
+  $('daftar').querySelectorAll('button').forEach(b => b.onclick = () => { setelan.butuh[b.dataset.k] = Math.max(0, setelan.butuh[b.dataset.k] + .5 * +b.dataset.s); tulis('setelan', setelan); hitung(); pedagang(); });
+  S.teks = `Belanja ${ND[d]}, minggu ${tgl(D.depan[d + '|com_14'][0])}\n` + sr.baris.map(x => `- ${NAMA[x.k]}: ${kg(x.awal)} sekarang, ${kg(x.tunda)} tengah minggu`).join('\n') + `\nPerkiraan total ${rp(sr.total)}`;
+}
+function pedagang() {
   const d = S.d, isi = baca('isian', {});
-  tabel('saya', ['Bahan','PIHPS (minggu terakhir)','Harga pedagang','Selisih/kg','Selisih seminggu'], KODE.map(k => `<tr><td>${NAMA[k]}</td><td>${rp(W(d, k)[AKHIR])}</td><td><input type="number" data-k="${k}" min="0" step="500" value="${isi[d + '|' + k] ?? ''}" placeholder="Rp/kg"></td><td id="s-${k}">–</td><td id="t-${k}">–</td></tr>`));
-  const perbarui = () => KODE.map(k => { const v = +isi[d + '|' + k] || 0, s = v ? v - W(d, k)[AKHIR] : null;
-    $('s-' + k).innerHTML = s == null ? '–' : `<span class="${s > 0 ? 'up' : 'down'}">${s > 0 ? '+' : '−'}${rp(Math.abs(s))}</span>`;
-    $('t-' + k).textContent = s == null ? '–' : (s > 0 ? '+' : '−') + rp(Math.abs(s * setelan.butuh[k])); });
+  tabel('saya', ['Bahan', 'PIHPS', 'Pedagang saya (Rp/kg)', 'Selisih seminggu'], KODE.map(k => `<tr><td>${NAMA[k]}</td><td>${rp(W(d, k)[AKHIR])}</td><td><input type="number" data-k="${k}" min="0" step="500" value="${isi[d + '|' + k] ?? ''}"></td><td id="t-${k}">–</td></tr>`));
+  const perbarui = () => KODE.forEach(k => { const v = +isi[d + '|' + k] || 0, s = v ? (v - W(d, k)[AKHIR]) * setelan.butuh[k] : null;
+    $('t-' + k).innerHTML = s == null ? '–' : `<span class="${s > 0 ? 'up' : 'down'}">${s > 0 ? '+' : '−'}${rp(Math.abs(s))}</span>`; });
   $('saya').querySelectorAll('input').forEach(i => i.oninput = () => { isi[d + '|' + i.dataset.k] = i.value; tulis('isian', isi); perbarui(); });
   perbarui();
-  const riw = baca('riwayat', []);
-  tabel('riwayat', ['Tanggal','Daerah','Bahan','Pedagang','PIHPS','Selisih'], [...riw].reverse().map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${rp(r[3])}</td><td>${rp(r[4])}</td><td>${delta(persen(r[3], r[4]))}</td></tr>`));
-},
-sistem() {
-  const k = [['Baris harga', D.baris.toLocaleString('id-ID')], ['Data sampai', tgl(D.tanggal.at(-1))], ['Daerah × bahan', DAERAH.length + ' × ' + KODE.length], ['Baris janggal', D.janggal.length], ['Jalan pembaruan tercatat', D.log.length]];
-  $('sisKpi').innerHTML = k.map(r => `<div class="card tile"><span class="nm">${r[0]}</span><b>${r[1]}</b></div>`).join('');
-  tabel('log', ['Waktu (WIB)','Baris baru','Direvisi','Ganda','Kosong','MAE model / pembanding','Status'], [...D.log].reverse().map(r => '<tr>' + r.map(x => `<td>${esc(x)}</td>`).join('') + '</tr>'));
-  tabel('janggal', ['Tanggal','Daerah','Bahan','Harga'], D.janggal.map(r => `<tr><td>${tgl(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${rp(r[3])}</td></tr>`));
-}};
-function hitung() {
-  const sr = saran(S.d, setelan), pakai = 100 * sr.total / (setelan.anggaran || 1);
-  for (const x of sr.baris) {
-    $('h-ubah-' + x.k).innerHTML = delta(100 * x.ubah); $('h-awal-' + x.k).innerHTML = `<b>${kg(x.awal)}</b>`; $('h-tunda-' + x.k).textContent = kg(x.tunda);
-    $('h-kurang-' + x.k).textContent = x.kurang ? kg(x.kurang) : '–'; $('h-biaya-' + x.k).textContent = rp(x.awal * x.pa + x.tunda * x.pt);
-  }
-  $('dafSub').textContent = `${ND[S.d]}, minggu mulai ${tgl(D.depan[S.d + '|com_14'][0])}`;
-  $('dafTotal').innerHTML = `<b style="font-size:1.8rem">${rp(sr.total)}</b><div class="meter"><i class="${pakai > 100 ? 'over' : ''}" style="width:${Math.min(100, pakai)}%"></i></div><div class="sub">${ang(pakai, 0)}% dari anggaran ${rp(setelan.anggaran)}</div>`;
-  $('daftar').innerHTML = sr.baris.map(x => `<li><span>${NAMA[x.k]}</span><span><b>${kg(x.awal)}</b> sekarang, ${kg(x.tunda)} tengah minggu</span></li>`).join('');
-  S.teks = `Belanja ${ND[S.d]}, minggu ${tgl(D.depan[S.d + '|com_14'][0])}\n` + sr.baris.map(x => `- ${NAMA[x.k]}: ${kg(x.awal)} sekarang, ${kg(x.tunda)} tengah minggu`).join('\n') + `\nPerkiraan total ${rp(sr.total)}`;
+  tabel('riwayat', ['Tanggal', 'Daerah', 'Bahan', 'Pedagang', 'PIHPS'], [...baca('riwayat', [])].reverse().map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${rp(r[3])}</td><td>${rp(r[4])}</td></tr>`));
 }
 
 /* ---------- kerangka ---------- */
 function gambar() {
-  $('tip').style.display = 'none';
+  tutupTip();
   $('nav').querySelectorAll('button').forEach(b => b.setAttribute('aria-current', b.dataset.h === S.hal ? 'page' : 'false'));
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('on', p.id === 'p-' + S.hal));
-  $('judul').textContent = HAL.find(h => h[0] === S.hal)[2];
+  const bahan = S.hal === 'peta' || S.hal === 'kenapa' || (S.hal === 'tren' && S.trMode === 'daerah');
+  $('filter').innerHTML = (bahan ? KODE.map(k => `<button class="pill ${k === S.k ? 'on' : ''}" data-k="${k}">${dot(k)}${NAMA[k]}</button>`).join('') : '') +
+    (S.hal === 'data' ? '' : `<select id="selD" aria-label="Daerah" style="${bahan ? 'margin-left:auto' : ''}">${D.daerah.map(r => `<option value="${r[0]}" ${r[0] === S.d ? 'selected' : ''}>📍 ${esc(r[1])}</option>`).join('')}</select>`);
+  $('filter').querySelectorAll('button').forEach(b => b.onclick = () => pilihK(b.dataset.k));
+  if ($('selD')) $('selD').onchange = e => pilihD(e.target.value);
   R[S.hal]();
 }
-function pindah() { const h = location.hash.slice(1); S.hal = HAL.some(x => x[0] === h) ? h : 'ringkasan'; gambar(); scrollTo(0, 0); }
-$('nav').innerHTML = `<div class="logo"><i>🌶</i><span>Dapur Data<small>Belanja warung Jawa Tengah</small></span></div>` +
-  HAL.map(h => `<button data-h="${h[0]}"><span aria-hidden="true">${h[1]}</span>${h[2]}</button>`).join('') +
-  `<div class="foot">Data PIHPS sampai ${tgl(D.tanggal.at(-1))}<br>Kelompok 5 · Lab Sains Data</div>`;
+function pindah() { const h = location.hash.slice(1); S.hal = HAL.some(x => x[0] === h) ? h : 'peta'; gambar(); scrollTo({top:0, behavior:'instant'}); }
+$('nav').innerHTML = HAL.map(h => `<button data-h="${h[0]}">${h[1]}</button>`).join('');
 $('nav').onclick = e => { const b = e.target.closest('button'); if (b) location.hash = b.dataset.h; };
-$('selD').innerHTML = D.daerah.map(r => `<option value="${r[0]}">${esc(r[1])}</option>`).join(''); $('selD').value = S.d;
-$('selK').innerHTML = KODE.map(k => `<option value="${k}">${NAMA[k]}</option>`).join(''); $('selK').value = S.k;
-$('selD').onchange = e => { S.d = +e.target.value; gambar(); };
-$('selK').onchange = e => { S.k = e.target.value; gambar(); };
+$('kaki').textContent = `Data PIHPS sampai ${tgl(D.tanggal.at(-1))} · Kelompok 5 Lab Sains Data · Batas wilayah: geoBoundaries (CC BY 3.0 IGO)`;
+$('daftarDaerah').innerHTML = D.daerah.map(r => `<option value="${esc(r[1])}">`).join('');
+$('cari').oninput = e => { const q = e.target.value.toLowerCase(), d = DAERAH.find(x => ND[x].toLowerCase() === q); if (!d) return;
+  const w = TITIK[d], h = 360 * VB0[3] / VB0[2]; vb = [w.x - 180, w.y - h / 2, 360, h]; e.target.value = ''; pilihD(d); $('map').scrollIntoView({block:'center'}); };
 $('selB').onchange = e => { S.b = +e.target.value; gambar(); };
-$('cari').oninput = () => R.papan();
-for (const id of ['trIndeks','trMA','trLibur']) $(id).onchange = gambar;
+for (const id of ['trHarian', 'trIndeks', 'trMA', 'trLibur']) $(id).onchange = gambar;
 $('geser').oninput = e => { S.pekan = +e.target.value; R.peta(); };
 let putar = null;
-function henti() { clearInterval(putar); putar = null; $('putar').textContent = '▶ Putar'; }
-$('putar').onclick = () => { if (putar) return henti(); if (S.pekan >= AKHIR) S.pekan = Math.max(0, NP - 26); $('putar').textContent = '❚❚ Jeda';
-  putar = setInterval(() => { if (S.hal !== 'peta' || S.pekan >= AKHIR) return henti(); S.pekan++; R.peta(); }, 450); };
-$('anggaran').oninput = e => { setelan.anggaran = Math.max(0, +e.target.value || 0); tulis('setelan', setelan); hitung(); };
+function henti() { clearInterval(putar); putar = null; $('putar').textContent = '▶ Putar 26 minggu'; }
+$('putar').onclick = () => { if (putar) return henti(); if (S.pekan >= AKHIR) S.pekan = Math.max(0, NP - 26); $('putar').textContent = '❚❚ Jeda'; R.peta();
+  putar = setInterval(() => { if (S.hal !== 'peta' || S.pekan >= AKHIR) return henti(); S.pekan++; R.peta(); }, 500); };
+const aturAnggaran = v => { setelan.anggaran = Math.max(0, +v || 0); tulis('setelan', setelan); hitung(); };
+$('anggaran').oninput = e => { $('geserAng').value = e.target.value; aturAnggaran(e.target.value); };
+$('geserAng').oninput = e => { $('anggaran').value = e.target.value; aturAnggaran(e.target.value); };
 $('ambang').oninput = e => { setelan.ambang = +e.target.value || 0; tulis('setelan', setelan); hitung(); };
 $('reset').onclick = () => { setelan = structuredClone(AWAL); tulis('setelan', setelan); gambar(); };
-$('salin').onclick = async () => { try { await navigator.clipboard.writeText(S.teks); $('salinKet').textContent = 'Tersalin. Bisa ditempel ke WhatsApp.'; } catch { prompt('Salin teks ini:', S.teks); } };
+$('salin').onclick = async () => { try { await navigator.clipboard.writeText(S.teks); $('salinKet').textContent = 'Tersalin.'; } catch { prompt('Salin teks ini:', S.teks); } };
 $('simpan').onclick = () => { const isi = baca('isian', {}), hari = new Date().toLocaleDateString('id-ID'), riw = baca('riwayat', []);
   for (const k of KODE) if (+isi[S.d + '|' + k]) riw.push([hari, ND[S.d], NAMA[k], +isi[S.d + '|' + k], W(S.d, k)[AKHIR]]);
-  tulis('riwayat', riw); gambar(); };
-$('hapus').onclick = () => { if (confirm('Hapus semua catatan harga di peramban ini?')) { tulis('riwayat', []); gambar(); } };
+  tulis('riwayat', riw); pedagang(); };
+$('hapus').onclick = () => { if (confirm('Hapus semua catatan harga di peramban ini?')) { tulis('riwayat', []); pedagang(); } };
 $('csvSaya').onclick = () => unduh('harga-pedagang.csv', [['tanggal','daerah','bahan','harga_pedagang','harga_pihps'], ...baca('riwayat', [])]);
 $('csvTren').onclick = () => unduh('tren.csv', S.trUnduh);
 $('csvPapan').onclick = () => unduh('harga-semua-daerah.csv', [['daerah', ...KODE.map(k => NAMA[k])], ...DAERAH.map(d => [ND[d], ...KODE.map(k => W(d, k)[AKHIR])])]);
 $('csvHarian').onclick = () => unduh('harga-harian.csv', [['tanggal', ...KODE.map(k => NAMA[k])], ...D.tanggal.map((t, i) => [t, ...KODE.map(k => H(S.d, k)[i])])]);
-$('tema').onclick = () => { const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; tulis('tema', t); gambar(); };
-document.documentElement.dataset.theme = baca('tema', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-let tunda; addEventListener('resize', () => { clearTimeout(tunda); tunda = setTimeout(gambar, 150); });
+$('tema').onclick = () => { const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = t; tulis('tema2', t); gambar(); };
+document.documentElement.dataset.theme = baca('tema2', 'dark');
+let tunda, lebarLama = innerWidth;
+addEventListener('resize', () => { if (innerWidth === lebarLama) return; lebarLama = innerWidth; clearTimeout(tunda); tunda = setTimeout(gambar, 150); });
 addEventListener('hashchange', pindah);
 pindah();
 </script>

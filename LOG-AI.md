@@ -2,6 +2,13 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 14 Des 2026, Kelompok 5: peta wilayah dan desain ulang dasbor
+- Perintah: peta tiru tampilan contoh; halaman lain jangan kaku dan jangan bikin pusing. Unduhan batas wilayah geoBoundaries (11 MB, CC BY 3.0 IGO) disetujui pengguna.
+- Hasil: `etl/siapkan_peta.py`, `data/sumber/peta-jateng.json`, `dasbor/templat.html` ditulis ulang. Cara kerja peta mengikuti contoh; kode dan data contoh tidak disalin.
+- Diperbaiki: memo, laporan, dan slide 14 Desember tidak menyebut bahwa cabai rawit sudah dikurangi 0,5 kg agar muat di anggaran. Sekarang disebut.
+- Pemeriksaan otomatis oleh AI: 420 kombinasi tanpa nilai rusak; klik, cari, dan perbesar peta berfungsi; total saran sama dengan memo.
+- Dicek manusia: `[ ] coba peta dan tiap halaman` `[ ] baca ulang memo`
+
 ## 14 Des 2026, Kelompok 5: dasbor versi baru
 - Perintah: dasbor lama kurang bagus; buat yang lebih canggih dan lebih banyak fitur, dengan satu berkas HTML contoh dari luar repo sebagai acuan.
 - Hasil: `dasbor/app.py`, `dasbor/data.py`, `dasbor/templat.html`. Rancangan dan kode ditulis baru; data, peta, dan kode contoh tidak disalin.

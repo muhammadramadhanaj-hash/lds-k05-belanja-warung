@@ -44,6 +44,8 @@ def main():
         total_daerah, anggaran, awal_minggu, perubahan_persen FROM saran WHERE kode_daerah = ?""", (d,)).fetchall()
     saran.sort(key=lambda r: list(PENDEK).index(r[0]))
     minggu = saran[0][7]
+    potong = [f"{PENDEK[k].lower()} {kg(x)} kg" for k, x in con.execute(
+        "SELECT kode_komoditas, dikurangi_kg FROM saran WHERE kode_daerah = ? AND dikurangi_kg > 0", (d,))]
     akhir_minggu = (date.fromisoformat(minggu) + timedelta(days=6)).isoformat()
     total, anggaran = saran[0][5], saran[0][6]
 
@@ -76,7 +78,9 @@ def main():
                         f"Data harga sampai {tgl(sampai)}. Dari: Kelompok 5 Lab Sains Data.", isi),
               Paragraph("Saran minggu ini", sub),
               Paragraph(f"Perkiraan belanja lima bahan <b>{rp(total)}</b>, "
-                        f"{'masih di bawah' if total <= anggaran else 'melebihi'} anggaran {rp(anggaran)}.", isi)]
+                        f"{'masih di bawah' if total <= anggaran else 'melebihi'} anggaran {rp(anggaran)}."
+                        + (f" <b>Agar muat di anggaran, jumlahnya sudah dikurangi dari kebutuhan seminggu: {', '.join(potong)}.</b>"
+                           if potong else ""), isi)]
     baris = [["Bahan", "Beli di awal minggu", "Beli di tengah minggu", "Perkiraan biaya"]]
     for k, awal, tunda, ha, ht, *_ in saran:
         baris.append([PENDEK[k], f"{kg(awal)} kg", f"{kg(tunda)} kg", rp(awal * ha + tunda * ht)])

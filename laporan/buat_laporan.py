@@ -110,6 +110,8 @@ def muat():
     x["saran"] = {r[0]: r[1:] for r in q("SELECT kode_komoditas, beli_awal_kg, beli_tunda_kg, "
                                          "beli_awal_kg * harga_awal + beli_tunda_kg * harga_tunda, total_daerah, anggaran "
                                          "FROM saran WHERE kode_daerah = ?", d)}
+    x["potong"] = [f"{BAHAN[r[0]].lower()} {r[1]:g} kg".replace(".", ",") for r in q(
+        "SELECT kode_komoditas, dikurangi_kg FROM saran WHERE kode_daerah = ? AND dikurangi_kg > 0", d)]
     con.close()
     log = (AKAR / "log" / "pembaruan.md").read_text(encoding="utf-8").splitlines()
     x["log"] = [[s.strip() for s in b.strip().strip("|").split("|")] for b in log if b.startswith("| 20")]
@@ -141,6 +143,8 @@ def isi_tabel(x):
          "model" if x["depan"][k][4] == "model" else "harga minggu ini"] for k in BAHAN]
     t["saran"] = [["Bahan", "Awal minggu", "Tengah minggu", "Perkiraan biaya"]] + [
         [BAHAN[k], koma(x["saran"][k][0]) + " kg", koma(x["saran"][k][1]) + " kg", rp(x["saran"][k][2])] for k in BAHAN]
+    t["potong"] = (f"Agar muat di anggaran, jumlahnya sudah dikurangi dari kebutuhan seminggu: {', '.join(x['potong'])}."
+                   if x["potong"] else "Seluruh kebutuhan seminggu masih muat di anggaran.")
     t["total"], t["anggaran"] = x["saran"]["com_16"][3], x["saran"]["com_16"][4]
     nyata = {k: dict(x["mingguan"][k])["2026-12-07"] for k in BAHAN}
     t["cek"] = [["Bahan", "Perkiraan", "Kisaran", "Kenyataan", "Dalam kisaran"]] + [
@@ -215,6 +219,7 @@ def laporan(x, t):
         tabel(t["saran"], [6 * cm, 3.5 * cm, 3.5 * cm, 4 * cm]),
         P(f"Total {rp(t['total'])} dari anggaran {rp(t['anggaran'])}. Pada simulasi 20 minggu, aturan ini hanya 0,02% lebih "
           "murah daripada belanja bertahap; selisih itu tidak cukup untuk menyatakan ada penghematan."),
+        P(t["potong"]),
         KeepTogether([
             P("9. Memo keputusan diuji kenyataan", H2),
             P("Memo minggu 7 sampai 11 Desember (data sampai 3 Desember) dibandingkan dengan rata-rata harga Kota Semarang "
@@ -320,6 +325,7 @@ def slide(x, t):
     halaman("Saran belanja, sesuai anggaran", [
         tbl("saran", [0.34, 0.22, 0.22, 0.22], 15), Spacer(1, 16),
         P(f"Total <b>{rp(t['total'])}</b> dari anggaran {rp(t['anggaran'])}."),
+        P(t["potong"]),
         P("Simulasi 20 minggu: hanya 0,02% lebih murah daripada belanja bertahap. Penghematan belum terbukti.")])
     akhir = max(r[0] for r in x["ulang"])
     ulang = {(r[0], r[1]): f"{ribu(r[2])} / {ribu(r[3])}" for r in x["ulang"]}
