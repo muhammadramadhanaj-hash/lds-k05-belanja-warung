@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa. Centang diisi Muhammad Ramadhan; tulisan nama di belakang centang ditambahkan dengan bantuan AI atas permintaannya (14 Des 2026).
 
+## 14 Des 2026, Kelompok 5: dasbor online
+- Perintah: dasbor bisa diakses tanpa laptop menyala dan lewat HP; repo publik disetujui pengguna.
+- Hasil: repo publik `dapur-warung` berisi `index.html` (hasil ekspor dasbor) dan README, dengan GitHub Pages.
+- Pemeriksaan otomatis oleh AI: berkas yang diunggah tidak memuat nama anggota, NIM, email, token, atau path laptop.
+- Dicek manusia: `[ ] buka alamatnya di HP`
+
 ## 14 Des 2026, Kelompok 5: dua fitur masuk laporan dan slide
 - Perintah: "Ya, tambahkan".
 - Hasil: `laporan.pdf` dan `slide.pdf` (13 halaman) memuat modal per porsi dan rapor perkiraan; pembagian bicara di slide tetap usulan AI.

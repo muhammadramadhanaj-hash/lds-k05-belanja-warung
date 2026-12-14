@@ -77,6 +77,8 @@ Angka ini bertambah setiap pembaruan. Catatan: `data/mentah/` tidak ada di repo;
 
 **Menyala sendiri (Windows):** `py scripts/pasang_otomatis.py` membuat dasbor berjalan tersembunyi di http://127.0.0.1:8501 setiap kali masuk Windows. Untuk melepasnya: `py scripts/pasang_otomatis.py --lepas`. Alamat itu hanya bisa dibuka dari laptop yang sama.
 
+**Versi online:** https://muhammadramadhanaj-hash.github.io/dapur-warung/ (repo publik terpisah, hanya berisi dasbor). Versi ini salinan: sesudah data berubah, perlu diunggah ulang.
+
 ## Pembaruan data terjadwal
 `etl/perbarui.py` mengambil data PIHPS (tanpa kunci API), memeriksa mutu, memuat, menilai ulang model, menyusun saran, lalu menambah satu baris di [log/pembaruan.md](log/pembaruan.md).
 
