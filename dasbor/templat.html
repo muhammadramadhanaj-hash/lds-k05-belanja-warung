@@ -317,8 +317,8 @@ function saran(d, st) {
 const kg = x => (Math.round(x * 100) / 100).toLocaleString('id-ID') + ' kg';
 
 /* ---------- keadaan ---------- */
-const HAL = [['belanja','Belanja minggu ini'],['porsi','Modal per porsi'],['harga','Harga'],['peta','Daerah'],['tren','Tren'],['depan','Perkiraan'],['kenapa','Kenapa naik?'],['data','Data']];
-const S = {hal:'belanja', d: DAERAH.find(x => ND[x] === 'Kota Semarang') ?? DAERAH[0], k:'com_14', b:0, pekan:AKHIR, trMode:'bahan', rentang:'26', trK:['com_16','com_14'], trD:[]};
+const HAL = [['harga','Harga'],['peta','Daerah'],['belanja','Belanja minggu ini'],['porsi','Modal per porsi'],['depan','Perkiraan'],['tren','Tren'],['kenapa','Kenapa naik?'],['data','Data']];
+const S = {hal:'harga', d: DAERAH.find(x => ND[x] === 'Kota Semarang') ?? DAERAH[0], k:'com_14', b:0, pekan:AKHIR, trMode:'bahan', rentang:'26', trK:['com_16','com_14'], trD:[]};
 S.trD = [S.d, DAERAH.find(x => ND[x] === 'Kota Tegal')];
 const pilihD = d => { S.d = +d; gambar(); };
 const pilihK = k => { S.k = k; gambar(); };
@@ -566,7 +566,7 @@ function gambar() {
   if ($('selD')) $('selD').onchange = e => pilihD(e.target.value);
   R[S.hal]();
 }
-function pindah() { const h = location.hash.slice(1); S.hal = HAL.some(x => x[0] === h) ? h : 'belanja'; gambar(); scrollTo({top:0, behavior:'instant'}); }
+function pindah() { const h = location.hash.slice(1); S.hal = HAL.some(x => x[0] === h) ? h : 'harga'; gambar(); scrollTo({top:0, behavior:'instant'}); }
 $('nav').innerHTML = HAL.map(h => `<button data-h="${h[0]}">${h[1]}</button>`).join('');
 $('nav').onclick = e => { const b = e.target.closest('button'); if (b) location.hash = b.dataset.h; };
 $('kaki').textContent = `Data PIHPS sampai ${tgl(D.tanggal.at(-1))} · Kelompok 5 Lab Sains Data · Batas wilayah: geoBoundaries (CC BY 3.0 IGO)`;
