@@ -4,10 +4,15 @@ python dasbor/app.py            lalu buka http://127.0.0.1:8501
 python dasbor/app.py --ekspor   tulis dasbor.html yang bisa dibuka langsung tanpa server
 """
 import argparse
+import os
 import sqlite3
+import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from data import AKAR, DB, halaman
+
+if sys.stderr is None:  # dijalankan tersembunyi dengan pythonw: tidak ada jendela untuk catatan
+    sys.stdout = sys.stderr = open(os.devnull, "w")
 
 
 class Penangan(BaseHTTPRequestHandler):

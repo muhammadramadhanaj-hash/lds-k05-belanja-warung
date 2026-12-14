@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa.
 
+## 14 Des 2026, Kelompok 5: dasbor menyala otomatis
+- Perintah: buat dasbor bisa menyala terus.
+- Hasil: `scripts/pasang_otomatis.py`, dipasang di laptop anggota (berkas `Dasbor Warung.cmd` di folder Startup Windows); `dasbor/app.py` bisa jalan tanpa jendela.
+- Pemeriksaan otomatis oleh AI: dasbor tetap terbuka setelah terminal ditutup. Nyala sesudah laptop dihidupkan ulang belum diuji.
+- Dicek manusia: `[ ] hidupkan ulang laptop lalu buka alamatnya`
+
 ## 14 Des 2026, Kelompok 5: tampilan baru dan dua fitur
 - Perintah: buat banyak perbedaan dengan dasbor kelompok lain, lebih bagus, dan tambah dua fitur.
 - Hasil: tema buku dapur, urutan halaman Harga, Daerah, Belanja, Modal per porsi, Perkiraan (urutan dipilih pengguna), peta blok warna tanpa titik, halaman "Modal per porsi" (resep ke daftar belanja), dan "Rapor perkiraan". Resep, harga jual, dan porsi awal adalah contoh buatan AI.
