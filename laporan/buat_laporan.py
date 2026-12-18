@@ -265,7 +265,7 @@ def laporan(x, t):
         P("Perbandingan biaya dan fitur ada di KENAPA-KAMI.md.", KECIL),
         P("11. Keterbatasan", H2),
         P("Profil warung belum diuji ke pemilik warung. Harga PIHPS adalah rata-rata pasar tradisional, bukan harga pedagang "
-          "langganan. Masa pembaruan baru 12 hari dan baru dua minggu yang dinilai ulang. Cakupan kisaran perkiraan belum "
+          "langganan. Masa pembaruan baru 16 hari dan baru dua minggu yang dinilai ulang. Cakupan kisaran perkiraan belum "
           "diuji. README belum diuji orang di luar kelompok."),
         P("12. Penggunaan AI dan kontribusi", H2),
         P("Sebagian besar kode, query, dan dokumen disusun dengan Claude Code dan di-commit dari satu akun anggota. "

@@ -26,8 +26,8 @@ Tautan memakai versi tag tiap tugas. Uji tiap tautan setelah Release terbit.
 | TK3 | [preskriptif/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/preskriptif) | Kelompok 5 | Draf; batasan masih asumsi simulasi |
 | TK3 | [dasbor/](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/tree/tugas-3/dasbor) | Kelompok 5 | Versi pertama, dijalankan lokal |
 | TK3 | [KENAPA-KAMI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/KENAPA-KAMI.md) v3, [LOG-AI.md](https://github.com/muhammadramadhanaj-hash/lds-k05-belanja-warung/blob/tugas-3/LOG-AI.md) | Semua | Saat rilis belum diisi; centang sesudahnya ada di [LOG-AI.md](LOG-AI.md) |
-| TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Data sampai 11 Desember; jalan terjadwal terbukti dua kali (7 dan 14 Desember) |
-| TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Memo minggu 14–20 Desember; perlu dicocokkan ulang sesudah rujukan halaman diperbaiki |
+| TB | [pembaruan terjadwal](.github/workflows/perbarui.yml), [log](log/pembaruan.md), [evaluasi ulang](model/evaluasi-ulang.csv) | Kelompok 5 | Data sampai 17 Desember; jalan terjadwal terbukti dua kali (7 dan 14 Desember) |
+| TB | [dasbor](dasbor/app.py), [memo-keputusan.pdf](memo-keputusan.pdf) | Kelompok 5 | Memo minggu 21–27 Desember; perlu dicocokkan ulang anggota |
 | TB | [KENAPA-KAMI.md](KENAPA-KAMI.md) final, [laporan.pdf](laporan.pdf), [slide.pdf](slide.pdf) | Semua | Disusun AI; centang pemeriksaan ada di [LOG-AI.md](LOG-AI.md) |
 | TB | README diuji orang di luar kelompok | Semua | Belum |
 
@@ -58,15 +58,15 @@ Buka http://127.0.0.1:8501. Tekan Ctrl+C untuk berhenti.
 
 Dasbor berisi delapan halaman: harga, daerah (peta), belanja minggu ini, modal per porsi, perkiraan beserta rapornya, tren, kenapa naik, dan data. Batas wilayah peta berasal dari geoBoundaries (BPS, WFP, OCHA; CC BY 3.0 IGO) dan disiapkan oleh `etl/siapkan_peta.py`. Untuk membukanya tanpa server, jalankan `python dasbor/app.py --ekspor` lalu buka `dasbor.html` yang dibuatnya.
 
-`python etl/bangun.py` membangun database, melatih model, menilai ulang, dan menyusun saran. Untuk memeriksa jumlah baris, jalankan `python etl/muat.py`. Dengan data sampai 11 Desember 2026 hasilnya:
+`python etl/bangun.py` membangun database, melatih model, menilai ulang, dan menyusun saran. Untuk memeriksa jumlah baris, jalankan `python etl/muat.py`. Dengan data sampai 17 Desember 2026 hasilnya:
 
 ```
 daerah 12
 komoditas 5
 kalender 1095
 hari_libur 79
-harga_mentah 30330
-harga 30330
+harga_mentah 30585
+harga 30585
 ```
 
 Angka ini bertambah setiap pembaruan. Catatan: `data/mentah/` tidak ada di repo; sistem memakai `data/sumber/` yang tidak berisi data pribadi.

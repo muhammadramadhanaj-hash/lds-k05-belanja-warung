@@ -27,11 +27,11 @@ Bukti ulasan: [tangkapan layar 27 November 2026](00-admin/bukti/pihps-app-ulasan
 | Bantuan AI untuk membangun | [Claude Pro](https://claude.com/pricing) US$20 per bulan (US$17 bila bayar tahunan), belum termasuk pajak. Bukan biaya menjalankan sistem |
 | Waktu anggota | Memeriksa log tiap Senin dan mencocokkan memo. Belum diukur |
 
-## Bukti dari sistem (3 sampai 14 Desember 2026)
+## Bukti dari sistem (3 sampai 18 Desember 2026)
 
-Masa bukti ini baru 12 hari, lebih pendek daripada empat minggu yang diharapkan.
+Masa bukti ini baru 16 hari, lebih pendek daripada empat minggu yang diharapkan.
 
-**Pembaruan data** ([log](log/pembaruan.md)): data bertambah dari 26 November menjadi 11 Desember. Jalan terjadwal terbukti dua kali: Senin 7 Desember (sekitar 5 jam terlambat dari jadwal 06.00 WIB) dan Senin 14 Desember (sekitar 11,5 jam terlambat, tidak ada data baru karena sudah diambil manual paginya). Jalan lain dipicu manual. Belum ada peringatan mutu pada data asli; penolakan data ganda dan harga tidak wajar hanya diuji pada salinan repo.
+**Pembaruan data** ([log](log/pembaruan.md)): data bertambah dari 26 November menjadi 17 Desember (pembaruan manual 18 Desember menambah 255 baris). Jalan terjadwal terbukti dua kali: Senin 7 Desember (sekitar 5 jam terlambat dari jadwal 06.00 WIB) dan Senin 14 Desember (sekitar 11,5 jam terlambat, tidak ada data baru karena sudah diambil manual paginya). Jalan lain dipicu manual. Belum ada peringatan mutu pada data asli; penolakan data ganda dan harga tidak wajar hanya diuji pada salinan repo.
 
 **Evaluasi ulang model** ([berkas](model/evaluasi-ulang.csv)), rata-rata 12 daerah, MAE dalam Rp/kg (model / pembanding "harga sama dengan minggu ini"):
 

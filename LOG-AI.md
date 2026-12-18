@@ -2,6 +2,12 @@
 
 Bagian "Dicek manusia" hanya diisi anggota setelah benar-benar memeriksa. Centang diisi Muhammad Ramadhan; tulisan nama di belakang centang ditambahkan dengan bantuan AI atas permintaannya (14 Des 2026).
 
+## 18 Des 2026, Kelompok 5: pembaruan data dan memo minggu 21-27 Desember
+- Perintah: "Ya, perbarui" (data dan memo basi sejak 11 Desember).
+- Hasil: pembaruan data dijalankan manual di GitHub Actions (255 baris baru, data sampai 17 Desember); `memo-keputusan.pdf`, `laporan.pdf`, `slide.pdf` dibuat ulang; angka di README dan `KENAPA-KAMI.md` disesuaikan.
+- Pemeriksaan otomatis oleh AI: angka memo sama dengan halaman dasbor yang dirujuknya. Harga cabai merah keriting Kota Semarang naik 33,8% pada minggu yang belum penuh (data sampai Kamis).
+- Dicek manusia: `[ ] baca ulang memo`
+
 ## 14 Des 2026, Kelompok 5: pemeriksaan terhadap brief
 - Perintah: cek TK1 sampai tugas besar terhadap brief, lalu perbaiki yang salah.
 - Hasil: rujukan halaman dasbor di `memo-keputusan.pdf` diperbarui; catatan basi di README dan `KENAPA-KAMI.md` dibetulkan; `CLAUDE.md` tanpa label draf dan struktur foldernya dilengkapi.
