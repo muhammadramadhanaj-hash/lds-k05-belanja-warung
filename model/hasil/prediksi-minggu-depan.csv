@@ -1,61 +1,61 @@
 awal_minggu,daerah,komoditas,harga_terakhir,prediksi,batas_bawah,batas_atas,metode
-2026-12-14,Kab. Banyumas,Bawang Merah Ukuran Sedang,39250.0,39119.0,36720.0,41810.0,model
-2026-12-14,Kab. Banyumas,Bawang Putih Ukuran Sedang,42750.0,42750.0,41530.0,43676.0,baseline
-2026-12-14,Kab. Banyumas,Cabai Merah Keriting,75250.0,77758.0,66798.0,91752.0,model
-2026-12-14,Kab. Banyumas,Cabai Rawit Merah,75250.0,81608.0,70328.0,97106.0,model
-2026-12-14,Kab. Banyumas,Telur Ayam Ras Segar,27060.0,27060.0,26175.0,28099.0,baseline
-2026-12-14,Kab. Boyolali,Bawang Merah Ukuran Sedang,40750.0,40409.0,37931.0,43188.0,model
-2026-12-14,Kab. Boyolali,Bawang Putih Ukuran Sedang,36750.0,36750.0,35701.0,37546.0,baseline
-2026-12-14,Kab. Boyolali,Cabai Merah Keriting,70500.0,72679.0,62435.0,85759.0,model
-2026-12-14,Kab. Boyolali,Cabai Rawit Merah,75750.0,80227.0,69138.0,95464.0,model
-2026-12-14,Kab. Boyolali,Telur Ayam Ras Segar,27010.0,27010.0,26127.0,28047.0,baseline
-2026-12-14,Kab. Cilacap,Bawang Merah Ukuran Sedang,30750.0,30784.0,28896.0,32901.0,model
-2026-12-14,Kab. Cilacap,Bawang Putih Ukuran Sedang,36850.0,36850.0,35799.0,37648.0,baseline
-2026-12-14,Kab. Cilacap,Cabai Merah Keriting,63300.0,63942.0,54930.0,75450.0,model
-2026-12-14,Kab. Cilacap,Cabai Rawit Merah,69800.0,74631.0,64316.0,88805.0,model
-2026-12-14,Kab. Cilacap,Telur Ayam Ras Segar,27900.0,27900.0,26988.0,28971.0,baseline
-2026-12-14,Kab. Karanganyar,Bawang Merah Ukuran Sedang,35000.0,34983.0,32838.0,37389.0,model
-2026-12-14,Kab. Karanganyar,Bawang Putih Ukuran Sedang,35500.0,35500.0,34487.0,36269.0,baseline
-2026-12-14,Kab. Karanganyar,Cabai Merah Keriting,61900.0,64292.0,55230.0,75862.0,model
-2026-12-14,Kab. Karanganyar,Cabai Rawit Merah,77400.0,82472.0,71073.0,98135.0,model
-2026-12-14,Kab. Karanganyar,Telur Ayam Ras Segar,26320.0,26320.0,25459.0,27330.0,baseline
-2026-12-14,Kab. Klaten,Bawang Merah Ukuran Sedang,35250.0,34737.0,32607.0,37126.0,model
-2026-12-14,Kab. Klaten,Bawang Putih Ukuran Sedang,35400.0,35400.0,34390.0,36167.0,baseline
-2026-12-14,Kab. Klaten,Cabai Merah Keriting,61800.0,63704.0,54725.0,75169.0,model
-2026-12-14,Kab. Klaten,Cabai Rawit Merah,74450.0,78715.0,67836.0,93665.0,model
-2026-12-14,Kab. Klaten,Telur Ayam Ras Segar,26750.0,26750.0,25875.0,27777.0,baseline
-2026-12-14,Kab. Kudus,Bawang Merah Ukuran Sedang,32500.0,32425.0,30436.0,34654.0,model
-2026-12-14,Kab. Kudus,Bawang Putih Ukuran Sedang,38250.0,38250.0,37159.0,39079.0,baseline
-2026-12-14,Kab. Kudus,Cabai Merah Keriting,71000.0,73399.0,63054.0,86609.0,model
-2026-12-14,Kab. Kudus,Cabai Rawit Merah,86250.0,93573.0,80640.0,111344.0,model
-2026-12-14,Kab. Kudus,Telur Ayam Ras Segar,27650.0,27650.0,26746.0,28711.0,baseline
-2026-12-14,Kab. Sragen,Bawang Merah Ukuran Sedang,34500.0,34220.0,32121.0,36573.0,model
-2026-12-14,Kab. Sragen,Bawang Putih Ukuran Sedang,35750.0,35750.0,34730.0,36524.0,baseline
-2026-12-14,Kab. Sragen,Cabai Merah Keriting,59750.0,61415.0,52759.0,72468.0,model
-2026-12-14,Kab. Sragen,Cabai Rawit Merah,69750.0,74483.0,64188.0,88628.0,model
-2026-12-14,Kab. Sragen,Telur Ayam Ras Segar,25120.0,25120.0,24298.0,26084.0,baseline
-2026-12-14,Kab. Sukoharjo,Bawang Merah Ukuran Sedang,35000.0,34880.0,32741.0,37279.0,model
-2026-12-14,Kab. Sukoharjo,Bawang Putih Ukuran Sedang,36500.0,36500.0,35459.0,37291.0,baseline
-2026-12-14,Kab. Sukoharjo,Cabai Merah Keriting,63950.0,65492.0,56261.0,77278.0,model
-2026-12-14,Kab. Sukoharjo,Cabai Rawit Merah,73750.0,77893.0,67127.0,92687.0,model
-2026-12-14,Kab. Sukoharjo,Telur Ayam Ras Segar,26160.0,26160.0,25304.0,27164.0,baseline
-2026-12-14,Kab. Wonogiri,Bawang Merah Ukuran Sedang,32600.0,32304.0,30322.0,34525.0,model
-2026-12-14,Kab. Wonogiri,Bawang Putih Ukuran Sedang,33250.0,33250.0,32301.0,33970.0,baseline
-2026-12-14,Kab. Wonogiri,Cabai Merah Keriting,64750.0,66351.0,56999.0,78292.0,model
-2026-12-14,Kab. Wonogiri,Cabai Rawit Merah,77900.0,80928.0,69742.0,96297.0,model
-2026-12-14,Kab. Wonogiri,Telur Ayam Ras Segar,26350.0,26350.0,25488.0,27361.0,baseline
-2026-12-14,Kota Semarang,Bawang Merah Ukuran Sedang,30750.0,30929.0,29032.0,33056.0,model
-2026-12-14,Kota Semarang,Bawang Putih Ukuran Sedang,36400.0,36400.0,35361.0,37189.0,baseline
-2026-12-14,Kota Semarang,Cabai Merah Keriting,66000.0,67925.0,58352.0,80150.0,model
-2026-12-14,Kota Semarang,Cabai Rawit Merah,71650.0,76386.0,65828.0,90893.0,model
-2026-12-14,Kota Semarang,Telur Ayam Ras Segar,27280.0,27280.0,26388.0,28327.0,baseline
-2026-12-14,Kota Surakarta (Solo),Bawang Merah Ukuran Sedang,34500.0,34086.0,31996.0,36430.0,model
-2026-12-14,Kota Surakarta (Solo),Bawang Putih Ukuran Sedang,38000.0,38000.0,36916.0,38823.0,baseline
-2026-12-14,Kota Surakarta (Solo),Cabai Merah Keriting,58500.0,61113.0,52499.0,72111.0,model
-2026-12-14,Kota Surakarta (Solo),Cabai Rawit Merah,69700.0,73974.0,63749.0,88023.0,model
-2026-12-14,Kota Surakarta (Solo),Telur Ayam Ras Segar,27500.0,27500.0,26601.0,28555.0,baseline
-2026-12-14,Kota Tegal,Bawang Merah Ukuran Sedang,36750.0,36615.0,34369.0,39133.0,model
-2026-12-14,Kota Tegal,Bawang Putih Ukuran Sedang,36250.0,36250.0,35216.0,37035.0,baseline
-2026-12-14,Kota Tegal,Cabai Merah Keriting,71667.0,75829.0,65141.0,89476.0,model
-2026-12-14,Kota Tegal,Cabai Rawit Merah,78750.0,85092.0,73331.0,101253.0,model
-2026-12-14,Kota Tegal,Telur Ayam Ras Segar,27250.0,27250.0,26359.0,28296.0,baseline
+2026-12-21,Kab. Banyumas,Bawang Merah Ukuran Sedang,40000.0,39735.0,37298.0,42468.0,model
+2026-12-21,Kab. Banyumas,Bawang Putih Ukuran Sedang,42750.0,42750.0,41530.0,43676.0,baseline
+2026-12-21,Kab. Banyumas,Cabai Merah Keriting,95000.0,93372.0,80212.0,110176.0,model
+2026-12-21,Kab. Banyumas,Cabai Rawit Merah,87563.0,83990.0,72381.0,99941.0,model
+2026-12-21,Kab. Banyumas,Telur Ayam Ras Segar,28563.0,28563.0,27628.0,29659.0,baseline
+2026-12-21,Kab. Boyolali,Bawang Merah Ukuran Sedang,40750.0,40539.0,38053.0,43327.0,model
+2026-12-21,Kab. Boyolali,Bawang Putih Ukuran Sedang,36625.0,36625.0,35580.0,37418.0,baseline
+2026-12-21,Kab. Boyolali,Cabai Merah Keriting,83125.0,83174.0,71451.0,98142.0,model
+2026-12-21,Kab. Boyolali,Cabai Rawit Merah,79688.0,78257.0,67441.0,93120.0,model
+2026-12-21,Kab. Boyolali,Telur Ayam Ras Segar,28000.0,28000.0,27084.0,29075.0,baseline
+2026-12-21,Kab. Cilacap,Bawang Merah Ukuran Sedang,31688.0,31368.0,29444.0,33525.0,model
+2026-12-21,Kab. Cilacap,Bawang Putih Ukuran Sedang,36813.0,36813.0,35762.0,37610.0,baseline
+2026-12-21,Kab. Cilacap,Cabai Merah Keriting,81250.0,78880.0,67762.0,93076.0,model
+2026-12-21,Kab. Cilacap,Cabai Rawit Merah,71063.0,70374.0,60648.0,83740.0,model
+2026-12-21,Kab. Cilacap,Telur Ayam Ras Segar,29375.0,29375.0,28414.0,30502.0,baseline
+2026-12-21,Kab. Karanganyar,Bawang Merah Ukuran Sedang,35000.0,35067.0,32917.0,37479.0,model
+2026-12-21,Kab. Karanganyar,Bawang Putih Ukuran Sedang,35500.0,35500.0,34487.0,36269.0,baseline
+2026-12-21,Kab. Karanganyar,Cabai Merah Keriting,78563.0,77330.0,66430.0,91247.0,model
+2026-12-21,Kab. Karanganyar,Cabai Rawit Merah,79500.0,78546.0,67689.0,93463.0,model
+2026-12-21,Kab. Karanganyar,Telur Ayam Ras Segar,27388.0,27388.0,26492.0,28439.0,baseline
+2026-12-21,Kab. Klaten,Bawang Merah Ukuran Sedang,36250.0,35913.0,33711.0,38383.0,model
+2026-12-21,Kab. Klaten,Bawang Putih Ukuran Sedang,35563.0,35563.0,34548.0,36333.0,baseline
+2026-12-21,Kab. Klaten,Cabai Merah Keriting,84500.0,81443.0,69964.0,96100.0,model
+2026-12-21,Kab. Klaten,Cabai Rawit Merah,77563.0,76280.0,65737.0,90767.0,model
+2026-12-21,Kab. Klaten,Telur Ayam Ras Segar,27913.0,27913.0,27000.0,28984.0,baseline
+2026-12-21,Kab. Kudus,Bawang Merah Ukuran Sedang,32500.0,32709.0,30703.0,34958.0,model
+2026-12-21,Kab. Kudus,Bawang Putih Ukuran Sedang,37500.0,37500.0,36430.0,38312.0,baseline
+2026-12-21,Kab. Kudus,Cabai Merah Keriting,71000.0,74362.0,63881.0,87745.0,model
+2026-12-21,Kab. Kudus,Cabai Rawit Merah,85000.0,85045.0,73291.0,101197.0,model
+2026-12-21,Kab. Kudus,Telur Ayam Ras Segar,27650.0,27650.0,26746.0,28711.0,baseline
+2026-12-21,Kab. Sragen,Bawang Merah Ukuran Sedang,33375.0,33129.0,31097.0,35407.0,model
+2026-12-21,Kab. Sragen,Bawang Putih Ukuran Sedang,35750.0,35750.0,34730.0,36524.0,baseline
+2026-12-21,Kab. Sragen,Cabai Merah Keriting,68750.0,69131.0,59387.0,81573.0,model
+2026-12-21,Kab. Sragen,Cabai Rawit Merah,67813.0,67929.0,58540.0,80830.0,model
+2026-12-21,Kab. Sragen,Telur Ayam Ras Segar,26575.0,26575.0,25706.0,27595.0,baseline
+2026-12-21,Kab. Sukoharjo,Bawang Merah Ukuran Sedang,35000.0,34797.0,32663.0,37190.0,model
+2026-12-21,Kab. Sukoharjo,Bawang Putih Ukuran Sedang,36500.0,36500.0,35459.0,37291.0,baseline
+2026-12-21,Kab. Sukoharjo,Cabai Merah Keriting,79375.0,78165.0,67148.0,92232.0,model
+2026-12-21,Kab. Sukoharjo,Cabai Rawit Merah,76938.0,75648.0,65192.0,90014.0,model
+2026-12-21,Kab. Sukoharjo,Telur Ayam Ras Segar,27288.0,27288.0,26395.0,28335.0,baseline
+2026-12-21,Kab. Wonogiri,Bawang Merah Ukuran Sedang,32500.0,32290.0,30310.0,34511.0,model
+2026-12-21,Kab. Wonogiri,Bawang Putih Ukuran Sedang,34000.0,34000.0,33030.0,34737.0,baseline
+2026-12-21,Kab. Wonogiri,Cabai Merah Keriting,78000.0,77150.0,66276.0,91034.0,model
+2026-12-21,Kab. Wonogiri,Cabai Rawit Merah,75875.0,75809.0,65331.0,90206.0,model
+2026-12-21,Kab. Wonogiri,Telur Ayam Ras Segar,27813.0,27813.0,26903.0,28880.0,baseline
+2026-12-21,Kota Semarang,Bawang Merah Ukuran Sedang,31563.0,31496.0,29565.0,33662.0,model
+2026-12-21,Kota Semarang,Bawang Putih Ukuran Sedang,36125.0,36125.0,35094.0,36908.0,baseline
+2026-12-21,Kota Semarang,Cabai Merah Keriting,88313.0,85574.0,73512.0,100974.0,model
+2026-12-21,Kota Semarang,Cabai Rawit Merah,72563.0,71967.0,62020.0,85635.0,model
+2026-12-21,Kota Semarang,Telur Ayam Ras Segar,28550.0,28550.0,27616.0,29646.0,baseline
+2026-12-21,Kota Surakarta (Solo),Bawang Merah Ukuran Sedang,34750.0,34331.0,32226.0,36692.0,model
+2026-12-21,Kota Surakarta (Solo),Bawang Putih Ukuran Sedang,38000.0,38000.0,36916.0,38823.0,baseline
+2026-12-21,Kota Surakarta (Solo),Cabai Merah Keriting,77875.0,76118.0,65389.0,89817.0,model
+2026-12-21,Kota Surakarta (Solo),Cabai Rawit Merah,73063.0,71737.0,61822.0,85361.0,model
+2026-12-21,Kota Surakarta (Solo),Telur Ayam Ras Segar,28850.0,28850.0,27906.0,29957.0,baseline
+2026-12-21,Kota Tegal,Bawang Merah Ukuran Sedang,35313.0,35121.0,32967.0,37536.0,model
+2026-12-21,Kota Tegal,Bawang Putih Ukuran Sedang,36250.0,36250.0,35216.0,37035.0,baseline
+2026-12-21,Kota Tegal,Cabai Merah Keriting,90000.0,89743.0,77094.0,105894.0,model
+2026-12-21,Kota Tegal,Cabai Rawit Merah,82500.0,81074.0,69869.0,96472.0,model
+2026-12-21,Kota Tegal,Telur Ayam Ras Segar,27825.0,27825.0,26915.0,28893.0,baseline
